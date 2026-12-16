@@ -1,2 +1,0 @@
-untitled/crash_dut/MATLAB Function --> crash_dut_ip_src_MATLAB_Function
-untitled/crash_dut --> crash_dut_ip_src_crash_dut
