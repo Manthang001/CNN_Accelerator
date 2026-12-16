@@ -1,0 +1,438 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Wed Nov 18 15:01:12 2026
+# Process ID         : 13384
+# Current directory  : C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/synth_1
+# Command line       : vivado.exe -log design_1_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_wrapper.tcl
+# Log file           : C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/synth_1/design_1_wrapper.vds
+# Journal file       : C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/synth_1\vivado.jou
+# Running On         : KRISH
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26300
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-1360P
+# CPU Frequency      : 2611 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 16
+# Host memory        : 16849 MB
+# Swap memory        : 10609 MB
+# Total Virtual      : 27459 MB
+# Available Virtual  : 7340 MB
+#-----------------------------------------------------------
+source design_1_wrapper.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/krish/FPGA/conv_layer/conv_layer/hls/impl/ip'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/xilinx/2025.1/Vivado/data/ip'.
+Command: read_checkpoint -auto_incremental -incremental C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.srcs/utils_1/imports/synth_1/design_1_wrapper.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.srcs/utils_1/imports/synth_1/design_1_wrapper.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top design_1_wrapper -part xc7z020clg400-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 28020
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1380.133 ; gain = 493.496
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'design_1_wrapper' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v:13]
+INFO: [Synth 8-6157] synthesizing module 'design_1' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:13]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_mem_intercon_1' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:665]
+INFO: [Synth 8-6157] synthesizing module 'm00_couplers_imp_1R706YB' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:1462]
+INFO: [Synth 8-6155] done synthesizing module 'm00_couplers_imp_1R706YB' (0#1) [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:1462]
+INFO: [Synth 8-6157] synthesizing module 's00_couplers_imp_7HNO1D' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:1703]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_mem_intercon_imp_auto_pc_0' [C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/synth_1/.Xil/Vivado-13384-KRISH/realtime/design_1_axi_mem_intercon_imp_auto_pc_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_mem_intercon_imp_auto_pc_0' (0#1) [C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/synth_1/.Xil/Vivado-13384-KRISH/realtime/design_1_axi_mem_intercon_imp_auto_pc_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_mem_intercon_imp_auto_us_0' [C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/synth_1/.Xil/Vivado-13384-KRISH/realtime/design_1_axi_mem_intercon_imp_auto_us_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_mem_intercon_imp_auto_us_0' (0#1) [C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/synth_1/.Xil/Vivado-13384-KRISH/realtime/design_1_axi_mem_intercon_imp_auto_us_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 's00_couplers_imp_7HNO1D' (0#1) [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:1703]
+INFO: [Synth 8-6157] synthesizing module 's01_couplers_imp_1W60HW0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:1907]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_mem_intercon_imp_auto_pc_1' [C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/synth_1/.Xil/Vivado-13384-KRISH/realtime/design_1_axi_mem_intercon_imp_auto_pc_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_mem_intercon_imp_auto_pc_1' (0#1) [C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/synth_1/.Xil/Vivado-13384-KRISH/realtime/design_1_axi_mem_intercon_imp_auto_pc_1_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_mem_intercon_imp_auto_us_1' [C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/synth_1/.Xil/Vivado-13384-KRISH/realtime/design_1_axi_mem_intercon_imp_auto_us_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_mem_intercon_imp_auto_us_1' (0#1) [C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/synth_1/.Xil/Vivado-13384-KRISH/realtime/design_1_axi_mem_intercon_imp_auto_us_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 's01_couplers_imp_1W60HW0' (0#1) [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:1907]
+INFO: [Synth 8-6157] synthesizing module 's02_couplers_imp_8NCF02' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:2111]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_mem_intercon_imp_auto_pc_2' [C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/synth_1/.Xil/Vivado-13384-KRISH/realtime/design_1_axi_mem_intercon_imp_auto_pc_2_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_mem_intercon_imp_auto_pc_2' (0#1) [C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/synth_1/.Xil/Vivado-13384-KRISH/realtime/design_1_axi_mem_intercon_imp_auto_pc_2_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 's02_couplers_imp_8NCF02' (0#1) [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:2111]
+INFO: [Synth 8-6157] synthesizing module 's03_couplers_imp_1UQ1PUB' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:2269]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_mem_intercon_imp_auto_pc_3' [C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/synth_1/.Xil/Vivado-13384-KRISH/realtime/design_1_axi_mem_intercon_imp_auto_pc_3_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_mem_intercon_imp_auto_pc_3' (0#1) [C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/synth_1/.Xil/Vivado-13384-KRISH/realtime/design_1_axi_mem_intercon_imp_auto_pc_3_stub.v:6]
+WARNING: [Synth 8-7071] port 'm_axi_wid' of module 'design_1_axi_mem_intercon_imp_auto_pc_3' is unconnected for instance 'auto_pc' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:2419]
+WARNING: [Synth 8-7023] instance 'auto_pc' of module 'design_1_axi_mem_intercon_imp_auto_pc_3' has 44 connections declared, but only 43 given [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:2419]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_mem_intercon_imp_auto_us_2' [C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/synth_1/.Xil/Vivado-13384-KRISH/realtime/design_1_axi_mem_intercon_imp_auto_us_2_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_mem_intercon_imp_auto_us_2' (0#1) [C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/synth_1/.Xil/Vivado-13384-KRISH/realtime/design_1_axi_mem_intercon_imp_auto_us_2_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 's03_couplers_imp_1UQ1PUB' (0#1) [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:2269]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_mem_intercon_imp_xbar_1' [C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/synth_1/.Xil/Vivado-13384-KRISH/realtime/design_1_axi_mem_intercon_imp_xbar_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_mem_intercon_imp_xbar_1' (0#1) [C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/synth_1/.Xil/Vivado-13384-KRISH/realtime/design_1_axi_mem_intercon_imp_xbar_1_stub.v:6]
+WARNING: [Synth 8-689] width (3) of port connection 's_axi_arready' does not match port width (4) of module 'design_1_axi_mem_intercon_imp_xbar_1' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:1431]
+WARNING: [Synth 8-689] width (192) of port connection 's_axi_rdata' does not match port width (256) of module 'design_1_axi_mem_intercon_imp_xbar_1' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:1448]
+WARNING: [Synth 8-689] width (9) of port connection 's_axi_rid' does not match port width (12) of module 'design_1_axi_mem_intercon_imp_xbar_1' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:1449]
+WARNING: [Synth 8-689] width (3) of port connection 's_axi_rlast' does not match port width (4) of module 'design_1_axi_mem_intercon_imp_xbar_1' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:1450]
+WARNING: [Synth 8-689] width (6) of port connection 's_axi_rresp' does not match port width (8) of module 'design_1_axi_mem_intercon_imp_xbar_1' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:1452]
+WARNING: [Synth 8-689] width (3) of port connection 's_axi_rvalid' does not match port width (4) of module 'design_1_axi_mem_intercon_imp_xbar_1' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:1453]
+WARNING: [Synth 8-7071] port 's_axi_bid' of module 'design_1_axi_mem_intercon_imp_xbar_1' is unconnected for instance 'xbar' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:1382]
+WARNING: [Synth 8-7023] instance 'xbar' of module 'design_1_axi_mem_intercon_imp_xbar_1' has 78 connections declared, but only 77 given [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:1382]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_mem_intercon_1' (0#1) [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:665]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_smc_0' [C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/synth_1/.Xil/Vivado-13384-KRISH/realtime/design_1_axi_smc_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_smc_0' (0#1) [C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/synth_1/.Xil/Vivado-13384-KRISH/realtime/design_1_axi_smc_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'M00_AXI_awprot' of module 'design_1_axi_smc_0' is unconnected for instance 'axi_smc' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:377]
+WARNING: [Synth 8-7071] port 'M00_AXI_arprot' of module 'design_1_axi_smc_0' is unconnected for instance 'axi_smc' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:377]
+WARNING: [Synth 8-7023] instance 'axi_smc' of module 'design_1_axi_smc_0' has 59 connections declared, but only 57 given [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:377]
+INFO: [Synth 8-6157] synthesizing module 'design_1_conv_layer_0_0' [C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/synth_1/.Xil/Vivado-13384-KRISH/realtime/design_1_conv_layer_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_conv_layer_0_0' (0#1) [C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/synth_1/.Xil/Vivado-13384-KRISH/realtime/design_1_conv_layer_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'interrupt' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_AWADDR' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_AWBURST' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_AWCACHE' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_AWID' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_AWLEN' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_AWLOCK' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_AWPROT' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_AWQOS' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_AWREGION' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_AWSIZE' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_AWVALID' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_BREADY' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_WDATA' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_WID' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_WLAST' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_WSTRB' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_WVALID' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_AWADDR' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_AWBURST' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_AWCACHE' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_AWID' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_AWLEN' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_AWLOCK' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_AWPROT' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_AWQOS' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_AWREGION' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_AWSIZE' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_AWVALID' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_BREADY' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_WDATA' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_WID' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_WLAST' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_WSTRB' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_WVALID' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem2_AWADDR' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem2_AWBURST' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem2_AWCACHE' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem2_AWID' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem2_AWLEN' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem2_AWLOCK' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem2_AWPROT' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem2_AWQOS' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem2_AWREGION' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem2_AWSIZE' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem2_AWVALID' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem2_BREADY' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem2_WDATA' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem2_WID' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem2_WLAST' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem2_WSTRB' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem2_WVALID' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem3_ARADDR' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem3_ARBURST' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem3_ARCACHE' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem3_ARID' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem3_ARLEN' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem3_ARLOCK' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem3_ARPROT' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem3_ARQOS' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem3_ARREGION' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem3_ARSIZE' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem3_ARVALID' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem3_RREADY' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7071] port 'm_axi_gmem3_WID' of module 'design_1_conv_layer_0_0' is unconnected for instance 'conv_layer_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+WARNING: [Synth 8-7023] instance 'conv_layer_0' of module 'design_1_conv_layer_0_0' has 180 connections declared, but only 115 given [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:435]
+INFO: [Synth 8-6157] synthesizing module 'design_1_processing_system7_0_0' [C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/synth_1/.Xil/Vivado-13384-KRISH/realtime/design_1_processing_system7_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_processing_system7_0_0' (0#1) [C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/synth_1/.Xil/Vivado-13384-KRISH/realtime/design_1_processing_system7_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'USB0_PORT_INDCTL' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:551]
+WARNING: [Synth 8-7071] port 'USB0_VBUS_PWRSELECT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:551]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_RCOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:551]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_WCOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:551]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_RACOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:551]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_WACOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:551]
+WARNING: [Synth 8-7023] instance 'processing_system7_0' of module 'design_1_processing_system7_0_0' has 110 connections declared, but only 104 given [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:551]
+INFO: [Synth 8-6157] synthesizing module 'design_1_rst_ps7_0_100M_0' [C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/synth_1/.Xil/Vivado-13384-KRISH/realtime/design_1_rst_ps7_0_100M_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_rst_ps7_0_100M_0' (0#1) [C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/synth_1/.Xil/Vivado-13384-KRISH/realtime/design_1_rst_ps7_0_100M_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'mb_reset' of module 'design_1_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:656]
+WARNING: [Synth 8-7071] port 'bus_struct_reset' of module 'design_1_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:656]
+WARNING: [Synth 8-7071] port 'peripheral_reset' of module 'design_1_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:656]
+WARNING: [Synth 8-7071] port 'interconnect_aresetn' of module 'design_1_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:656]
+WARNING: [Synth 8-7023] instance 'rst_ps7_0_100M' of module 'design_1_rst_ps7_0_100M_0' has 10 connections declared, but only 6 given [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:656]
+INFO: [Synth 8-6155] done synthesizing module 'design_1' (0#1) [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/synth/design_1.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_wrapper' (0#1) [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v:13]
+WARNING: [Synth 8-7129] Port M_ACLK in module s03_couplers_imp_1UQ1PUB is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module s03_couplers_imp_1UQ1PUB is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_awlock[1] in module s03_couplers_imp_1UQ1PUB is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module s02_couplers_imp_8NCF02 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module s02_couplers_imp_8NCF02 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_AXI_rid[2] in module s02_couplers_imp_8NCF02 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_AXI_rid[1] in module s02_couplers_imp_8NCF02 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_arlock[1] in module s02_couplers_imp_8NCF02 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module s01_couplers_imp_1W60HW0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module s01_couplers_imp_1W60HW0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_arlock[1] in module s01_couplers_imp_1W60HW0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module s00_couplers_imp_7HNO1D is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module s00_couplers_imp_7HNO1D is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_arlock[1] in module s00_couplers_imp_7HNO1D is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module m00_couplers_imp_1R706YB is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module m00_couplers_imp_1R706YB is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module m00_couplers_imp_1R706YB is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module m00_couplers_imp_1R706YB is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ACLK in module design_1_axi_mem_intercon_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ARESETN in module design_1_axi_mem_intercon_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ACLK in module design_1_axi_mem_intercon_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ARESETN in module design_1_axi_mem_intercon_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S01_ACLK in module design_1_axi_mem_intercon_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S01_ARESETN in module design_1_axi_mem_intercon_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S02_ACLK in module design_1_axi_mem_intercon_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S02_ARESETN in module design_1_axi_mem_intercon_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S03_ACLK in module design_1_axi_mem_intercon_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S03_ARESETN in module design_1_axi_mem_intercon_1 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1501.770 ; gain = 615.133
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 1501.770 ; gain = 615.133
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 1501.770 ; gain = 615.133
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.028 . Memory (MB): peak = 1501.770 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/ip/design_1_processing_system7_0_0/design_1_processing_system7_0_0/design_1_processing_system7_0_0_in_context.xdc] for cell 'design_1_i/processing_system7_0'
+Finished Parsing XDC File [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/ip/design_1_processing_system7_0_0/design_1_processing_system7_0_0/design_1_processing_system7_0_0_in_context.xdc] for cell 'design_1_i/processing_system7_0'
+Parsing XDC File [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/ip/design_1_conv_layer_0_0/design_1_conv_layer_0_0/design_1_conv_layer_0_0_in_context.xdc] for cell 'design_1_i/conv_layer_0'
+Finished Parsing XDC File [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/ip/design_1_conv_layer_0_0/design_1_conv_layer_0_0/design_1_conv_layer_0_0_in_context.xdc] for cell 'design_1_i/conv_layer_0'
+Parsing XDC File [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/ip/design_1_axi_smc_0/design_1_axi_smc_0/design_1_axi_smc_0_in_context.xdc] for cell 'design_1_i/axi_smc'
+Finished Parsing XDC File [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/ip/design_1_axi_smc_0/design_1_axi_smc_0/design_1_axi_smc_0_in_context.xdc] for cell 'design_1_i/axi_smc'
+Parsing XDC File [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/ip/design_1_rst_ps7_0_100M_0/design_1_rst_ps7_0_100M_0/design_1_rst_ps7_0_100M_0_in_context.xdc] for cell 'design_1_i/rst_ps7_0_100M'
+Finished Parsing XDC File [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/ip/design_1_rst_ps7_0_100M_0/design_1_rst_ps7_0_100M_0/design_1_rst_ps7_0_100M_0_in_context.xdc] for cell 'design_1_i/rst_ps7_0_100M'
+Parsing XDC File [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/ip/design_1_axi_mem_intercon_imp_xbar_1/design_1_axi_mem_intercon_imp_xbar_1/design_1_axi_mem_intercon_imp_xbar_1_in_context.xdc] for cell 'design_1_i/axi_mem_intercon/xbar'
+Finished Parsing XDC File [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/ip/design_1_axi_mem_intercon_imp_xbar_1/design_1_axi_mem_intercon_imp_xbar_1/design_1_axi_mem_intercon_imp_xbar_1_in_context.xdc] for cell 'design_1_i/axi_mem_intercon/xbar'
+Parsing XDC File [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/ip/design_1_axi_mem_intercon_imp_auto_pc_0/design_1_axi_mem_intercon_imp_auto_pc_0/design_1_axi_mem_intercon_imp_auto_pc_4_in_context.xdc] for cell 'design_1_i/axi_mem_intercon/s00_couplers/auto_pc'
+Finished Parsing XDC File [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/ip/design_1_axi_mem_intercon_imp_auto_pc_0/design_1_axi_mem_intercon_imp_auto_pc_0/design_1_axi_mem_intercon_imp_auto_pc_4_in_context.xdc] for cell 'design_1_i/axi_mem_intercon/s00_couplers/auto_pc'
+Parsing XDC File [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/ip/design_1_axi_mem_intercon_imp_auto_us_0/design_1_axi_mem_intercon_imp_auto_us_0/design_1_axi_mem_intercon_imp_auto_us_3_in_context.xdc] for cell 'design_1_i/axi_mem_intercon/s00_couplers/auto_us'
+Finished Parsing XDC File [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/ip/design_1_axi_mem_intercon_imp_auto_us_0/design_1_axi_mem_intercon_imp_auto_us_0/design_1_axi_mem_intercon_imp_auto_us_3_in_context.xdc] for cell 'design_1_i/axi_mem_intercon/s00_couplers/auto_us'
+Parsing XDC File [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/ip/design_1_axi_mem_intercon_imp_auto_pc_1/design_1_axi_mem_intercon_imp_auto_pc_1/design_1_axi_mem_intercon_imp_auto_pc_4_in_context.xdc] for cell 'design_1_i/axi_mem_intercon/s01_couplers/auto_pc'
+Finished Parsing XDC File [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/ip/design_1_axi_mem_intercon_imp_auto_pc_1/design_1_axi_mem_intercon_imp_auto_pc_1/design_1_axi_mem_intercon_imp_auto_pc_4_in_context.xdc] for cell 'design_1_i/axi_mem_intercon/s01_couplers/auto_pc'
+Parsing XDC File [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/ip/design_1_axi_mem_intercon_imp_auto_us_1/design_1_axi_mem_intercon_imp_auto_us_1/design_1_axi_mem_intercon_imp_auto_us_3_in_context.xdc] for cell 'design_1_i/axi_mem_intercon/s01_couplers/auto_us'
+Finished Parsing XDC File [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/ip/design_1_axi_mem_intercon_imp_auto_us_1/design_1_axi_mem_intercon_imp_auto_us_1/design_1_axi_mem_intercon_imp_auto_us_3_in_context.xdc] for cell 'design_1_i/axi_mem_intercon/s01_couplers/auto_us'
+Parsing XDC File [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/ip/design_1_axi_mem_intercon_imp_auto_pc_2/design_1_axi_mem_intercon_imp_auto_pc_2/design_1_axi_mem_intercon_imp_auto_pc_6_in_context.xdc] for cell 'design_1_i/axi_mem_intercon/s02_couplers/auto_pc'
+Finished Parsing XDC File [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/ip/design_1_axi_mem_intercon_imp_auto_pc_2/design_1_axi_mem_intercon_imp_auto_pc_2/design_1_axi_mem_intercon_imp_auto_pc_6_in_context.xdc] for cell 'design_1_i/axi_mem_intercon/s02_couplers/auto_pc'
+Parsing XDC File [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/ip/design_1_axi_mem_intercon_imp_auto_pc_3/design_1_axi_mem_intercon_imp_auto_pc_3/design_1_axi_mem_intercon_imp_auto_pc_7_in_context.xdc] for cell 'design_1_i/axi_mem_intercon/s03_couplers/auto_pc'
+Finished Parsing XDC File [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/ip/design_1_axi_mem_intercon_imp_auto_pc_3/design_1_axi_mem_intercon_imp_auto_pc_3/design_1_axi_mem_intercon_imp_auto_pc_7_in_context.xdc] for cell 'design_1_i/axi_mem_intercon/s03_couplers/auto_pc'
+Parsing XDC File [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/ip/design_1_axi_mem_intercon_imp_auto_us_2/design_1_axi_mem_intercon_imp_auto_us_2/design_1_axi_mem_intercon_imp_auto_us_5_in_context.xdc] for cell 'design_1_i/axi_mem_intercon/s03_couplers/auto_us'
+Finished Parsing XDC File [c:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.gen/sources_1/bd/design_1/ip/design_1_axi_mem_intercon_imp_auto_us_2/design_1_axi_mem_intercon_imp_auto_us_2/design_1_axi_mem_intercon_imp_auto_us_5_in_context.xdc] for cell 'design_1_i/axi_mem_intercon/s03_couplers/auto_us'
+Parsing XDC File [C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1510.020 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 1510.020 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 1510.020 ; gain = 623.383
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 1510.020 ; gain = 623.383
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 1510.020 ; gain = 623.383
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 1510.020 ; gain = 623.383
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port M00_ACLK in module design_1_axi_mem_intercon_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ARESETN in module design_1_axi_mem_intercon_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_AXI_bid[5] in module design_1_axi_mem_intercon_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_AXI_bid[4] in module design_1_axi_mem_intercon_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_AXI_bid[3] in module design_1_axi_mem_intercon_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_AXI_rid[5] in module design_1_axi_mem_intercon_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_AXI_rid[4] in module design_1_axi_mem_intercon_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_AXI_rid[3] in module design_1_axi_mem_intercon_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ACLK in module design_1_axi_mem_intercon_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ARESETN in module design_1_axi_mem_intercon_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_AXI_arlock[1] in module design_1_axi_mem_intercon_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S01_ACLK in module design_1_axi_mem_intercon_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S01_ARESETN in module design_1_axi_mem_intercon_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S01_AXI_arlock[1] in module design_1_axi_mem_intercon_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S02_ACLK in module design_1_axi_mem_intercon_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S02_ARESETN in module design_1_axi_mem_intercon_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S02_AXI_arlock[1] in module design_1_axi_mem_intercon_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S03_ACLK in module design_1_axi_mem_intercon_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S03_ARESETN in module design_1_axi_mem_intercon_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S03_AXI_awlock[1] in module design_1_axi_mem_intercon_1 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 1514.723 ; gain = 628.086
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 1691.035 ; gain = 804.398
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 1692.590 ; gain = 805.953
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 1703.793 ; gain = 817.156
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1936.984 ; gain = 1050.348
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1936.984 ; gain = 1050.348
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1936.984 ; gain = 1050.348
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1936.984 ; gain = 1050.348
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1936.984 ; gain = 1050.348
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1936.984 ; gain = 1050.348
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+----------------------------------------+----------+
+|      |BlackBox name                           |Instances |
++------+----------------------------------------+----------+
+|1     |design_1_axi_mem_intercon_imp_xbar_1    |         1|
+|2     |design_1_axi_mem_intercon_imp_auto_pc_0 |         1|
+|3     |design_1_axi_mem_intercon_imp_auto_us_0 |         1|
+|4     |design_1_axi_mem_intercon_imp_auto_pc_1 |         1|
+|5     |design_1_axi_mem_intercon_imp_auto_us_1 |         1|
+|6     |design_1_axi_mem_intercon_imp_auto_pc_2 |         1|
+|7     |design_1_axi_mem_intercon_imp_auto_pc_3 |         1|
+|8     |design_1_axi_mem_intercon_imp_auto_us_2 |         1|
+|9     |design_1_axi_smc_0                      |         1|
+|10    |design_1_conv_layer_0_0                 |         1|
+|11    |design_1_processing_system7_0_0         |         1|
+|12    |design_1_rst_ps7_0_100M_0               |         1|
++------+----------------------------------------+----------+
+
+Report Cell Usage: 
++------+--------------------------------------+------+
+|      |Cell                                  |Count |
++------+--------------------------------------+------+
+|1     |design_1_axi_mem_intercon_imp_auto_pc |     4|
+|5     |design_1_axi_mem_intercon_imp_auto_us |     3|
+|8     |design_1_axi_mem_intercon_imp_xbar    |     1|
+|9     |design_1_axi_smc                      |     1|
+|10    |design_1_conv_layer_0                 |     1|
+|11    |design_1_processing_system7_0         |     1|
+|12    |design_1_rst_ps7_0_100M               |     1|
++------+--------------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1936.984 ; gain = 1050.348
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 21 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:16 ; elapsed = 00:00:23 . Memory (MB): peak = 1936.984 ; gain = 1042.098
+Synthesis Optimization Complete : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1936.984 ; gain = 1050.348
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.026 . Memory (MB): peak = 1936.984 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1947.562 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 490c2190
+INFO: [Common 17-83] Releasing license: Synthesis
+61 Infos, 140 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:27 ; elapsed = 00:00:32 . Memory (MB): peak = 1951.578 ; gain = 1294.246
+INFO: [Common 17-1381] The checkpoint 'C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/synth_1/design_1_wrapper.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file design_1_wrapper_utilization_synth.rpt -pb design_1_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed Nov 18 15:01:57 2026...

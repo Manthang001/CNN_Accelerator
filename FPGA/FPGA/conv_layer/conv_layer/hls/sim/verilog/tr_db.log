@@ -1,0 +1,6 @@
+  CREATE_STREAM @0 {NAME:conv_layer_subsys_test_sequence_lib T:Transactions SCOPE:uvm_test_top.top_env.conv_layer_virtual_sqr STREAM:7292}
+  CREATE_STREAM @116000 {NAME:conv_layer_subsys_test_sequence_lib T:Transactions SCOPE:uvm_test_top.top_env.axi_master_gmem0.vsqr STREAM:7770}
+  CREATE_STREAM @116000 {NAME:conv_layer_subsys_test_sequence_lib T:Transactions SCOPE:uvm_test_top.top_env.axi_master_gmem1.vsqr STREAM:7779}
+  CREATE_STREAM @116000 {NAME:conv_layer_subsys_test_sequence_lib T:Transactions SCOPE:uvm_test_top.top_env.axi_master_gmem2.vsqr STREAM:7788}
+  CREATE_STREAM @116000 {NAME:conv_layer_subsys_test_sequence_lib T:Transactions SCOPE:uvm_test_top.top_env.axi_master_gmem3.vsqr STREAM:7797}
+  CREATE_STREAM @116000 {NAME:conv_layer_subsys_test_sequence_lib T:Transactions SCOPE:uvm_test_top.top_env.axi_lite_control.vsqr STREAM:7806}

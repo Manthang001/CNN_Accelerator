@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_drone_rth_behav/xsimk.exe -simmode gui -wdb tb_drone_rth_behav.wdb -simrunnum 0 -socket 59328
+Design successfully loaded
+Design Loading Memory Usage: 12208 KB (Peak: 12208 KB)
+Design Loading CPU Usage: 46 ms
+Simulation completed
+Simulation Memory Usage: 13404 KB (Peak: 13404 KB)
+Simulation CPU Usage: 139 ms

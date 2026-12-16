@@ -1,0 +1,6 @@
+   Build using "D:/xilinx/2025.1/Vitis/win64/tools/vcxx/libexec/clang++"
+   Compiling tb_conv.cpp_pre.cpp.tb.cpp
+   Compiling conv_layer.cpp_pre.cpp.tb.cpp
+   Compiling apatb_conv_layer.cpp
+   Compiling apatb_conv_layer_ir.ll
+   Generating cosim.tv.exe

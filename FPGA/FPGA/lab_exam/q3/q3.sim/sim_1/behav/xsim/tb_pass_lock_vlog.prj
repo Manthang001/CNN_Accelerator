@@ -1,0 +1,10 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "D:/xilinx/2025.1/Vivado/data/rsb/busdef" \
+"../../../../../../FPGA_Lab_Exam/Q03_pass_lock/pass_lock.v" \
+"../../../../../../FPGA_Lab_Exam/Q03_pass_lock/tb_pass_lock.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

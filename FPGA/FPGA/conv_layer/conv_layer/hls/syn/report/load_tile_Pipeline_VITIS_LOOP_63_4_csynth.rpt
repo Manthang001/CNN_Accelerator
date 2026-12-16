@@ -1,0 +1,176 @@
+
+
+================================================================
+== Vitis HLS Report for 'load_tile_Pipeline_VITIS_LOOP_63_4'
+================================================================
+* Date:           Tue Nov 17 23:18:01 2026
+
+* Version:        2025.1 (Build 6135595 on May 21 2025)
+* Project:        conv_layer
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+---------+----------+------------+
+    |  Clock |  Target | Estimated| Uncertainty|
+    +--------+---------+----------+------------+
+    |ap_clk  |  8.00 ns|  5.728 ns|     2.16 ns|
+    +--------+---------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+------------------------------------------------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                    |
+    |   min   |   max   |    min   |    max   | min | max |                      Type                      |
+    +---------+---------+----------+----------+-----+-----+------------------------------------------------+
+    |       16|       29|  0.128 us|  0.232 us|   14|   27|  loop auto-rewind stp (delay=0 clock cycles(s))|
+    +---------+---------+----------+----------+-----+-----+------------------------------------------------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +-------------------+---------+---------+----------+-----------+-----------+---------+----------+
+        |                   |  Latency (cycles) | Iteration|  Initiation Interval  |   Trip  |          |
+        |     Loop Name     |   min   |   max   |  Latency |  achieved |   target  |  Count  | Pipelined|
+        +-------------------+---------+---------+----------+-----------+-----------+---------+----------+
+        |- VITIS_LOOP_63_4  |       14|       27|         3|          1|          1|  13 ~ 26|       yes|
+        +-------------------+---------+---------+----------+-----------+-----------+---------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    -|       -|      -|    -|
+|Expression       |        -|    -|       0|     87|    -|
+|FIFO             |        -|    -|       -|      -|    -|
+|Instance         |        -|    -|       -|      -|    -|
+|Memory           |        -|    -|       -|      -|    -|
+|Multiplexer      |        -|    -|       0|     36|    -|
+|Register         |        -|    -|      35|      -|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |        0|    0|      35|    123|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |        0|    0|      ~0|     ~0|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    N/A
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +---------------------+----------+----+---+----+------------+------------+
+    |    Variable Name    | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +---------------------+----------+----+---+----+------------+------------+
+    |add_ln63_fu_218_p2   |         +|   0|  0|  13|          10|           1|
+    |add_ln67_fu_265_p2   |         +|   0|  0|  13|          10|          10|
+    |sub_ln66_fu_247_p2   |         -|   0|  0|  20|          15|          15|
+    |icmp_ln63_fu_202_p2  |      icmp|   0|  0|  39|          32|          32|
+    |ap_enable_pp0        |       xor|   0|  0|   2|           1|           2|
+    +---------------------+----------+----+---+----+------------+------------+
+    |Total                |          |   0|  0|  87|          68|          60|
+    +---------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +-------------------------+----+-----------+-----+-----------+
+    |           Name          | LUT| Input Size| Bits| Total Bits|
+    +-------------------------+----+-----------+-----+-----------+
+    |ap_done_int              |   9|          2|    1|          2|
+    |ap_enable_reg_pp0_iter1  |   9|          2|    1|          2|
+    |ap_sig_allocacmp_r_1     |   9|          2|   10|         20|
+    |r_fu_60                  |   9|          2|   10|         20|
+    +-------------------------+----+-----------+-----+-----------+
+    |Total                    |  36|          8|   22|         44|
+    +-------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +----------------------------------+----+----+-----+-----------+
+    |               Name               | FF | LUT| Bits| Const Bits|
+    +----------------------------------+----+----+-----+-----------+
+    |add_ln67_reg_303                  |  10|   0|   10|          0|
+    |ap_CS_fsm                         |   1|   0|    1|          0|
+    |ap_done_reg                       |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter1           |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter2           |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter1_reg  |   1|   0|    1|          0|
+    |r_1_reg_293                       |  10|   0|   10|          0|
+    |r_fu_60                           |  10|   0|   10|          0|
+    +----------------------------------+----+----+-----+-----------+
+    |Total                             |  35|   0|   35|          0|
+    +----------------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++---------------+-----+-----+------------+------------------------------------+--------------+
+|   RTL Ports   | Dir | Bits|  Protocol  |            Source Object           |    C Type    |
++---------------+-----+-----+------------+------------------------------------+--------------+
+|ap_clk         |   in|    1|  ap_ctrl_hs|  load_tile_Pipeline_VITIS_LOOP_63_4|  return value|
+|ap_rst         |   in|    1|  ap_ctrl_hs|  load_tile_Pipeline_VITIS_LOOP_63_4|  return value|
+|ap_start       |   in|    1|  ap_ctrl_hs|  load_tile_Pipeline_VITIS_LOOP_63_4|  return value|
+|ap_done        |  out|    1|  ap_ctrl_hs|  load_tile_Pipeline_VITIS_LOOP_63_4|  return value|
+|ap_idle        |  out|    1|  ap_ctrl_hs|  load_tile_Pipeline_VITIS_LOOP_63_4|  return value|
+|ap_ready       |  out|    1|  ap_ctrl_hs|  load_tile_Pipeline_VITIS_LOOP_63_4|  return value|
+|sub36          |   in|   32|     ap_none|                               sub36|        scalar|
+|ib_0_address0  |  out|   10|   ap_memory|                                ib_0|         array|
+|ib_0_ce0       |  out|    1|   ap_memory|                                ib_0|         array|
+|ib_0_we0       |  out|    1|   ap_memory|                                ib_0|         array|
+|ib_0_d0        |  out|   16|   ap_memory|                                ib_0|         array|
+|ib_0_address1  |  out|   10|   ap_memory|                                ib_0|         array|
+|ib_0_ce1       |  out|    1|   ap_memory|                                ib_0|         array|
+|ib_0_we1       |  out|    1|   ap_memory|                                ib_0|         array|
+|ib_0_d1        |  out|   16|   ap_memory|                                ib_0|         array|
+|idxprom59      |   in|   10|     ap_none|                           idxprom59|        scalar|
+|ib_1_address0  |  out|   10|   ap_memory|                                ib_1|         array|
+|ib_1_ce0       |  out|    1|   ap_memory|                                ib_1|         array|
+|ib_1_we0       |  out|    1|   ap_memory|                                ib_1|         array|
+|ib_1_d0        |  out|   16|   ap_memory|                                ib_1|         array|
+|ib_1_address1  |  out|   10|   ap_memory|                                ib_1|         array|
+|ib_1_ce1       |  out|    1|   ap_memory|                                ib_1|         array|
+|ib_1_we1       |  out|    1|   ap_memory|                                ib_1|         array|
+|ib_1_d1        |  out|   16|   ap_memory|                                ib_1|         array|
+|ib_2_address0  |  out|   10|   ap_memory|                                ib_2|         array|
+|ib_2_ce0       |  out|    1|   ap_memory|                                ib_2|         array|
+|ib_2_we0       |  out|    1|   ap_memory|                                ib_2|         array|
+|ib_2_d0        |  out|   16|   ap_memory|                                ib_2|         array|
+|ib_2_address1  |  out|   10|   ap_memory|                                ib_2|         array|
+|ib_2_ce1       |  out|    1|   ap_memory|                                ib_2|         array|
+|ib_2_we1       |  out|    1|   ap_memory|                                ib_2|         array|
+|ib_2_d1        |  out|   16|   ap_memory|                                ib_2|         array|
+|ib_3_address0  |  out|   10|   ap_memory|                                ib_3|         array|
+|ib_3_ce0       |  out|    1|   ap_memory|                                ib_3|         array|
+|ib_3_we0       |  out|    1|   ap_memory|                                ib_3|         array|
+|ib_3_d0        |  out|   16|   ap_memory|                                ib_3|         array|
+|ib_3_address1  |  out|   10|   ap_memory|                                ib_3|         array|
+|ib_3_ce1       |  out|    1|   ap_memory|                                ib_3|         array|
+|ib_3_we1       |  out|    1|   ap_memory|                                ib_3|         array|
+|ib_3_d1        |  out|   16|   ap_memory|                                ib_3|         array|
+|empty          |   in|    2|     ap_none|                               empty|        scalar|
++---------------+-----+-----+------------+------------------------------------+--------------+
+

@@ -1,0 +1,1082 @@
+  **** HLS Build v2025.1 6135595
+INFO: [HLS 200-2005] Using work_dir C:/Users/krish/FPGA/conv_layer/conv_layer 
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Users/krish/FPGA/conv_layer/conv_layer/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'C:/Users/krish/FPGA/conv_layer/conv_layer'.
+INFO: [HLS 200-1611] Setting target device to 'xc7z020-clg400-1'
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-2174] Applying component config ini file C:/Users/krish/FPGA/conv_layer/hls_config.cfg
+INFO: [HLS 200-1465] Applying config ini 'syn.file=C:/Users/krish/darknet/hls/conv_layer.cpp' from C:/Users/krish/FPGA/conv_layer/hls_config.cfg(8)
+INFO: [HLS 200-10] Adding design file 'C:/Users/krish/darknet/hls/conv_layer.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=C:/Users/krish/darknet/hls/tb_conv.cpp' from C:/Users/krish/FPGA/conv_layer/hls_config.cfg(9)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/krish/darknet/hls/tb_conv.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.top=conv_layer' from C:/Users/krish/FPGA/conv_layer/hls_config.cfg(7)
+INFO: [HLS 200-1465] Applying config ini 'flow_target=vivado' from C:/Users/krish/FPGA/conv_layer/hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying config ini 'part=xc7z020clg400-1' from C:/Users/krish/FPGA/conv_layer/hls_config.cfg(1)
+INFO: [HLS 200-1465] Applying config ini 'clock=8ns' from C:/Users/krish/FPGA/conv_layer/hls_config.cfg(10)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 8ns.
+INFO: [HLS 200-1465] Applying config ini 'cosim.argv=tiny' from C:/Users/krish/FPGA/conv_layer/hls_config.cfg(13)
+INFO: [HLS 200-1465] Applying config ini 'csim.argv=tiny' from C:/Users/krish/FPGA/conv_layer/hls_config.cfg(12)
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from C:/Users/krish/FPGA/conv_layer/hls_config.cfg(5)
+INFO: [HLS 200-1465] Applying config ini 'sim.O=1' from C:/Users/krish/FPGA/conv_layer/hls_config.cfg(11)
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Users/krish/FPGA/conv_layer/conv_layer/vitis-comp.json
+INFO: [COSIM 212-47] Using XSIM for RTL simulation.
+INFO: [COSIM 212-14] Instrumenting C test bench ...
+   Build using "D:/xilinx/2025.1/Vitis/win64/tools/vcxx/libexec/clang++"
+   Compiling tb_conv.cpp_pre.cpp.tb.cpp
+   Compiling conv_layer.cpp_pre.cpp.tb.cpp
+   Compiling apatb_conv_layer.cpp
+   Compiling apatb_conv_layer_ir.ll
+   Generating cosim.tv.exe
+INFO: [COSIM 212-302] Starting C TB testing ... 
+tiny C=6 M=16 12x12 K=3 pool=1 leaky=1: 0 mismatches of 576 -> PASS
+tiny C=5 M=20 9x9 K=1 pool=0 leaky=0: 0 mismatches of 1620 -> PASS
+tiny C=3 M=5 30x30 K=3 pool=0 leaky=1: 0 mismatches of 4500 -> PASS
+tiny C=3 M=4 30x30 K=3 pool=1 leaky=1: 0 mismatches of 900 -> PASS
+TINY: PASS
+INFO: [COSIM 212-333] Generating C post check test bench ...
+INFO: [COSIM 212-12] Generating RTL test bench ...
+INFO: [COSIM 212-1] *** C/RTL co-simulation file generation completed. ***
+INFO: [COSIM 212-323] Starting verilog simulation. 
+INFO: [COSIM 212-15] Starting XSIM ...
+
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\sim\verilog>set PATH= 
+
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\sim\verilog>call D:/xilinx/2025.1/Vivado/bin/xelab xil_defaultlib.apatb_conv_layer_top xil_defaultlib.glbl -Oenable_linking_all_libraries -prj conv_layer.prj -L smartconnect_v1_0 -L axi_protocol_checker_v1_1_12 -L axi_protocol_checker_v1_1_13 -L axis_protocol_checker_v1_1_11 -L axis_protocol_checker_v1_1_12 -L xil_defaultlib -L unisims_ver -L xpm  -L floating_point_v7_1_20 -L floating_point_v7_0_25 --lib "ieee_proposed=./ieee_proposed" -L uvm -relax -i ./svr -i ./axivip -i ./svtb -i ./file_agent -i ./conv_layer_subsystem  -s conv_layer  
+Vivado Simulator v2025.1.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/xilinx/2025.1/Vivado/bin/unwrapped/win64.o/xelab.exe xil_defaultlib.apatb_conv_layer_top xil_defaultlib.glbl -Oenable_linking_all_libraries -prj conv_layer.prj -L smartconnect_v1_0 -L axi_protocol_checker_v1_1_12 -L axi_protocol_checker_v1_1_13 -L axis_protocol_checker_v1_1_11 -L axis_protocol_checker_v1_1_12 -L xil_defaultlib -L unisims_ver -L xpm -L floating_point_v7_1_20 -L floating_point_v7_0_25 --lib ieee_proposed=./ieee_proposed -L uvm -relax -i ./svr -i ./axivip -i ./svtb -i ./file_agent -i ./conv_layer_subsystem -s conv_layer 
+Multi-threading is on. Using 14 slave threads.
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/AESL_deadlock_detection_unit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_deadlock_detect_unit
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/AESL_deadlock_detector.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_deadlock_detector
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/AESL_deadlock_report_unit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_deadlock_report_unit
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer.autotb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module apatb_conv_layer_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_compute_stage3.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_compute_stage3
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_compute_stage3_Pipeline_VITIS_LOOP_160_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_compute_stage3_Pipeline_VITIS_LOOP_160_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_compute_stage3_Pipeline_VITIS_LOOP_165_2_VITIS_LOOP_166_3.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_compute_stage3_Pipeline_VITIS_LOOP_165_2_VITIS_LOOP_166_3
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_compute_stage3_Pipeline_VITIS_LOOP_174_5_VITIS_LOOP_176_6_VITIS_LOOP_178_7_VITIS.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_compute_stage3_Pipeline_VITIS_LOOP_174_5_VITIS_LOOP_176_6_VITIS_LOOP_178_7_VITIS
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_compute_stage3_Pipeline_VITIS_LOOP_198_11_VITIS_LOOP_199_12_VITIS_LOOP_201_13.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_compute_stage3_Pipeline_VITIS_LOOP_198_11_VITIS_LOOP_199_12_VITIS_LOOP_201_13
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_compute_stage3_Pipeline_VITIS_LOOP_212_14_VITIS_LOOP_213_15_VITIS_LOOP_215_16.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_compute_stage3_Pipeline_VITIS_LOOP_212_14_VITIS_LOOP_213_15_VITIS_LOOP_215_16
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_compute_stage3_p_ZZL13compute_stagePA28_A28_sPA4_A3_A3_sPKxPsiiiiiiiiiiiiiiiEbkb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_compute_stage3_p_ZZL13compute_stagePA28_A28_sPA4_A3_A3_sPKxPsiiiiiiiiiiiiiiiEbkb
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_control_s_axi.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_control_s_axi
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_dataflow_in_loop_VITIS_LOOP_279_4_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_dataflow_in_loop_VITIS_LOOP_279_4_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_dataflow_in_loop_VITIS_LOOP_279_4_1_ib_RAM_AUTO_1R1W.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_dataflow_in_loop_VITIS_LOOP_279_4_1_ib_RAM_AUTO_1R1W
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_dataflow_in_loop_VITIS_LOOP_279_4_1_ib_RAM_AUTO_1R1W_memcore.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_dataflow_in_loop_VITIS_LOOP_279_4_1_ib_RAM_AUTO_1R1W_memcore
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_dataflow_in_loop_VITIS_LOOP_279_4_1_wb_RAM_AUTO_1R1W.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_dataflow_in_loop_VITIS_LOOP_279_4_1_wb_RAM_AUTO_1R1W
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_dataflow_in_loop_VITIS_LOOP_279_4_1_wb_RAM_AUTO_1R1W_memcore.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_dataflow_in_loop_VITIS_LOOP_279_4_1_wb_RAM_AUTO_1R1W_memcore
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_dataflow_parent_loop_proc.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_dataflow_parent_loop_proc
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_fifo_w32_d2_S.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_fifo_w32_d2_S
+INFO: [VRFC 10-311] analyzing module conv_layer_fifo_w32_d2_S_ShiftReg
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_flow_control_loop_pipe_sequential_init.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_flow_control_loop_pipe_sequential_init
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_gmem0_m_axi.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem0_m_axi
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem0_m_axi_load
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem0_m_axi_read
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem0_m_axi_burst_converter
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem0_m_axi_burst_interleave
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem0_m_axi_burst_sequential
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem0_m_axi_reg_slice
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem0_m_axi_fifo
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem0_m_axi_srl
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem0_m_axi_mem
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_gmem1_m_axi.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem1_m_axi
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem1_m_axi_load
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem1_m_axi_read
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem1_m_axi_burst_converter
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem1_m_axi_burst_interleave
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem1_m_axi_burst_sequential
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem1_m_axi_reg_slice
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem1_m_axi_fifo
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem1_m_axi_srl
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem1_m_axi_mem
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_gmem2_m_axi.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem2_m_axi
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem2_m_axi_load
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem2_m_axi_read
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem2_m_axi_burst_converter
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem2_m_axi_burst_interleave
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem2_m_axi_burst_sequential
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem2_m_axi_reg_slice
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem2_m_axi_fifo
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem2_m_axi_srl
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem2_m_axi_mem
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_gmem3_m_axi.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem3_m_axi
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem3_m_axi_store
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem3_m_axi_write
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem3_m_axi_burst_converter
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem3_m_axi_burst_interleave
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem3_m_axi_burst_sequential
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem3_m_axi_throttle
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem3_m_axi_reg_slice
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem3_m_axi_fifo
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem3_m_axi_srl
+INFO: [VRFC 10-311] analyzing module conv_layer_gmem3_m_axi_mem
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_load_tile2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_load_tile2
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_load_tile2_Outline_VITIS_LOOP_114_10.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_load_tile2_Outline_VITIS_LOOP_114_10
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_load_tile2_Outline_VITIS_LOOP_48_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_load_tile2_Outline_VITIS_LOOP_48_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_load_tile2_Pipeline_VITIS_LOOP_118_11.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_load_tile2_Pipeline_VITIS_LOOP_118_11
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_load_tile2_Pipeline_VITIS_LOOP_124_12_VITIS_LOOP_126_13_VITIS_LOOP_127_14.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_load_tile2_Pipeline_VITIS_LOOP_124_12_VITIS_LOOP_126_13_VITIS_LOOP_127_14
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_load_tile2_Pipeline_VITIS_LOOP_54_2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_load_tile2_Pipeline_VITIS_LOOP_54_2
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_load_tile2_Pipeline_VITIS_LOOP_61_3.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_load_tile2_Pipeline_VITIS_LOOP_61_3
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_load_tile2_Pipeline_VITIS_LOOP_67_4.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_load_tile2_Pipeline_VITIS_LOOP_67_4
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_load_tile2_Pipeline_VITIS_LOOP_85_6.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_load_tile2_Pipeline_VITIS_LOOP_85_6
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_load_tile2_Pipeline_VITIS_LOOP_90_7.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_load_tile2_Pipeline_VITIS_LOOP_90_7
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_load_tile2_Pipeline_VITIS_LOOP_94_8.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_load_tile2_Pipeline_VITIS_LOOP_94_8
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_load_tile2_Pipeline_VITIS_LOOP_99_9.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_load_tile2_Pipeline_VITIS_LOOP_99_9
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_mac_muladd_16s_16s_32s_33_4_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_mac_muladd_16s_16s_32s_33_4_1_DSP48_0
+INFO: [VRFC 10-311] analyzing module conv_layer_mac_muladd_16s_16s_32s_33_4_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_mac_muladd_16s_16s_33s_33_4_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_mac_muladd_16s_16s_33s_33_4_1_DSP48_0
+INFO: [VRFC 10-311] analyzing module conv_layer_mac_muladd_16s_16s_33s_33_4_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_mac_muladd_16s_16s_33s_34_4_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_mac_muladd_16s_16s_33s_34_4_1_DSP48_0
+INFO: [VRFC 10-311] analyzing module conv_layer_mac_muladd_16s_16s_33s_34_4_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_mac_muladd_5ns_4ns_4ns_9_4_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_mac_muladd_5ns_4ns_4ns_9_4_1_DSP48_0
+INFO: [VRFC 10-311] analyzing module conv_layer_mac_muladd_5ns_4ns_4ns_9_4_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_mac_muladd_5ns_4ns_9ns_9_4_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_mac_muladd_5ns_4ns_9ns_9_4_1_DSP48_0
+INFO: [VRFC 10-311] analyzing module conv_layer_mac_muladd_5ns_4ns_9ns_9_4_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_mul_16s_16s_32_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_mul_16s_16s_32_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_mul_31ns_94ns_125_5_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_mul_31ns_94ns_125_5_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_mul_31s_31ns_62_3_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_mul_31s_31ns_62_3_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_mul_32ns_2ns_34_3_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_mul_32ns_2ns_34_3_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_mul_32ns_62ns_94_5_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_mul_32ns_62ns_94_5_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_mul_32s_31ns_63_3_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_mul_32s_31ns_63_3_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_mul_32s_32s_32_3_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_mul_32s_32s_32_3_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_mul_4ns_4ns_8_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_mul_4ns_4ns_8_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_mul_62s_31s_63_5_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_mul_62s_31s_63_5_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_mul_63s_32s_63_5_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_mul_63s_32s_63_5_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_sparsemux_33_4_48_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_sparsemux_33_4_48_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_srem_32ns_6ns_32_36_seq_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer_srem_32ns_6ns_32_36_seq_1_divseq
+INFO: [VRFC 10-311] analyzing module conv_layer_srem_32ns_6ns_32_36_seq_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/dataflow_monitor.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dataflow_monitor
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/file_agent/file_agent_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/axivip/axi_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/axivip/axi_if.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/conv_layer_subsystem/conv_layer_subsystem_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/svtb/misc_interface.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/krish/FPGA/conv_layer/conv_layer/hls/sim/verilog/svtb/sv_module_top.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sv_module_top
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "/proj/primebuilds/9999.0_PRIME_0428_0031/installs/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 4356. Module uvm_pkg doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/proj/primebuilds/9999.0_PRIME_0428_0031/installs/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 4356. Module uvm_pkg doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4468] File : /proj/primebuilds/9999.0_PRIME_0428_0031/installs/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv, Line : 25994, RANDC variable size more than 8 bits. This will be treated as a RAND variable instead.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package xil_defaultlib.$unit_sv_module_top_sv
+Compiling package uvm.uvm_pkg
+Compiling package std.std
+Compiling package xil_defaultlib.axi_pkg
+Compiling package xil_defaultlib.conv_layer_subsystem_pkg
+Compiling package xil_defaultlib.file_agent_pkg
+Compiling package xil_defaultlib.$unit_dataflow_monitor_sv
+Compiling module xil_defaultlib.conv_layer_dataflow_in_loop_VITI...
+Compiling module xil_defaultlib.conv_layer_dataflow_in_loop_VITI...
+Compiling module xil_defaultlib.conv_layer_dataflow_in_loop_VITI...
+Compiling module xil_defaultlib.conv_layer_dataflow_in_loop_VITI...
+Compiling module xil_defaultlib.conv_layer_flow_control_loop_pip...
+Compiling module xil_defaultlib.conv_layer_load_tile2_Pipeline_V...
+Compiling module xil_defaultlib.conv_layer_load_tile2_Pipeline_V...
+Compiling module xil_defaultlib.conv_layer_load_tile2_Pipeline_V...
+Compiling module xil_defaultlib.conv_layer_load_tile2_Pipeline_V...
+Compiling module xil_defaultlib.conv_layer_load_tile2_Pipeline_V...
+Compiling module xil_defaultlib.conv_layer_load_tile2_Pipeline_V...
+Compiling module xil_defaultlib.conv_layer_load_tile2_Pipeline_V...
+Compiling module xil_defaultlib.conv_layer_mul_32ns_2ns_34_3_1(N...
+Compiling module xil_defaultlib.conv_layer_load_tile2_Outline_VI...
+Compiling module xil_defaultlib.conv_layer_load_tile2_Pipeline_V...
+Compiling module xil_defaultlib.conv_layer_load_tile2_Pipeline_V...
+Compiling module xil_defaultlib.conv_layer_load_tile2_Outline_VI...
+Compiling module xil_defaultlib.conv_layer_mul_32s_32s_32_3_1(NU...
+Compiling module xil_defaultlib.conv_layer_load_tile2
+Compiling module xil_defaultlib.conv_layer_compute_stage3_p_ZZL1...
+Compiling module xil_defaultlib.conv_layer_compute_stage3_Pipeli...
+Compiling module xil_defaultlib.conv_layer_mac_muladd_5ns_4ns_4n...
+Compiling module xil_defaultlib.conv_layer_mac_muladd_5ns_4ns_4n...
+Compiling module xil_defaultlib.conv_layer_compute_stage3_Pipeli...
+Compiling module xil_defaultlib.conv_layer_mul_16s_16s_32_1_1(NU...
+Compiling module xil_defaultlib.conv_layer_mac_muladd_16s_16s_32...
+Compiling module xil_defaultlib.conv_layer_mac_muladd_16s_16s_32...
+Compiling module xil_defaultlib.conv_layer_mac_muladd_16s_16s_33...
+Compiling module xil_defaultlib.conv_layer_mac_muladd_16s_16s_33...
+Compiling module xil_defaultlib.conv_layer_mac_muladd_16s_16s_33...
+Compiling module xil_defaultlib.conv_layer_mac_muladd_16s_16s_33...
+Compiling module xil_defaultlib.conv_layer_compute_stage3_Pipeli...
+Compiling module xil_defaultlib.conv_layer_mul_31s_31ns_62_3_1(N...
+Compiling module xil_defaultlib.conv_layer_mul_62s_31s_63_5_1(NU...
+Compiling module xil_defaultlib.conv_layer_sparsemux_33_4_48_1_1...
+Compiling module xil_defaultlib.conv_layer_mac_muladd_5ns_4ns_9n...
+Compiling module xil_defaultlib.conv_layer_mac_muladd_5ns_4ns_9n...
+Compiling module xil_defaultlib.conv_layer_compute_stage3_Pipeli...
+Compiling module xil_defaultlib.conv_layer_mul_32s_31ns_63_3_1(N...
+Compiling module xil_defaultlib.conv_layer_mul_63s_32s_63_5_1(NU...
+Compiling module xil_defaultlib.conv_layer_compute_stage3_Pipeli...
+Compiling module xil_defaultlib.conv_layer_mul_31s_31ns_62_3_1(N...
+Compiling module xil_defaultlib.conv_layer_mul_31ns_94ns_125_5_1...
+Compiling module xil_defaultlib.conv_layer_mul_32ns_62ns_94_5_1(...
+Compiling module xil_defaultlib.conv_layer_mul_4ns_4ns_8_1_1(NUM...
+Compiling module xil_defaultlib.conv_layer_compute_stage3
+Compiling module xil_defaultlib.conv_layer_fifo_w32_d2_S_ShiftRe...
+Compiling module xil_defaultlib.conv_layer_fifo_w32_d2_S_default
+Compiling module xil_defaultlib.conv_layer_dataflow_in_loop_VITI...
+Compiling module xil_defaultlib.conv_layer_dataflow_parent_loop_...
+Compiling module xil_defaultlib.conv_layer_control_s_axi
+Compiling module xil_defaultlib.conv_layer_gmem0_m_axi_srl(DATA_...
+Compiling module xil_defaultlib.conv_layer_gmem0_m_axi_fifo(DATA...
+Compiling module xil_defaultlib.conv_layer_gmem0_m_axi_mem(MEM_S...
+Compiling module xil_defaultlib.conv_layer_gmem0_m_axi_fifo(MEM_...
+Compiling module xil_defaultlib.conv_layer_gmem0_m_axi_srl(DATA_...
+Compiling module xil_defaultlib.conv_layer_gmem0_m_axi_fifo(DATA...
+Compiling module xil_defaultlib.conv_layer_gmem0_m_axi_reg_slice...
+Compiling module xil_defaultlib.conv_layer_gmem0_m_axi_load(NUM_...
+Compiling module xil_defaultlib.conv_layer_gmem0_m_axi_reg_slice...
+Compiling module xil_defaultlib.conv_layer_gmem0_m_axi_burst_seq...
+Compiling module xil_defaultlib.conv_layer_gmem0_m_axi_reg_slice...
+Compiling module xil_defaultlib.conv_layer_gmem0_m_axi_srl(DATA_...
+Compiling module xil_defaultlib.conv_layer_gmem0_m_axi_fifo(DATA...
+Compiling module xil_defaultlib.conv_layer_gmem0_m_axi_read(C_US...
+Compiling module xil_defaultlib.conv_layer_gmem0_m_axi(C_M_AXI_A...
+Compiling module xil_defaultlib.conv_layer_gmem1_m_axi_srl(DATA_...
+Compiling module xil_defaultlib.conv_layer_gmem1_m_axi_fifo(DATA...
+Compiling module xil_defaultlib.conv_layer_gmem1_m_axi_mem(MEM_S...
+Compiling module xil_defaultlib.conv_layer_gmem1_m_axi_fifo(MEM_...
+Compiling module xil_defaultlib.conv_layer_gmem1_m_axi_srl(DATA_...
+Compiling module xil_defaultlib.conv_layer_gmem1_m_axi_fifo(DATA...
+Compiling module xil_defaultlib.conv_layer_gmem1_m_axi_reg_slice...
+Compiling module xil_defaultlib.conv_layer_gmem1_m_axi_load(NUM_...
+Compiling module xil_defaultlib.conv_layer_gmem1_m_axi_reg_slice...
+Compiling module xil_defaultlib.conv_layer_gmem1_m_axi_burst_seq...
+Compiling module xil_defaultlib.conv_layer_gmem1_m_axi_reg_slice...
+Compiling module xil_defaultlib.conv_layer_gmem1_m_axi_srl(DATA_...
+Compiling module xil_defaultlib.conv_layer_gmem1_m_axi_fifo(DATA...
+Compiling module xil_defaultlib.conv_layer_gmem1_m_axi_read(C_US...
+Compiling module xil_defaultlib.conv_layer_gmem1_m_axi(C_M_AXI_A...
+Compiling module xil_defaultlib.conv_layer_gmem2_m_axi_srl(DATA_...
+Compiling module xil_defaultlib.conv_layer_gmem2_m_axi_fifo(DATA...
+Compiling module xil_defaultlib.conv_layer_gmem2_m_axi_mem(MEM_S...
+Compiling module xil_defaultlib.conv_layer_gmem2_m_axi_fifo(MEM_...
+Compiling module xil_defaultlib.conv_layer_gmem2_m_axi_load(NUM_...
+Compiling module xil_defaultlib.conv_layer_gmem2_m_axi_reg_slice...
+Compiling module xil_defaultlib.conv_layer_gmem2_m_axi_burst_seq...
+Compiling module xil_defaultlib.conv_layer_gmem2_m_axi_reg_slice...
+Compiling module xil_defaultlib.conv_layer_gmem2_m_axi_srl(DATA_...
+Compiling module xil_defaultlib.conv_layer_gmem2_m_axi_fifo(DATA...
+Compiling module xil_defaultlib.conv_layer_gmem2_m_axi_read(C_US...
+Compiling module xil_defaultlib.conv_layer_gmem2_m_axi(C_M_AXI_A...
+Compiling module xil_defaultlib.conv_layer_gmem3_m_axi_srl(DATA_...
+Compiling module xil_defaultlib.conv_layer_gmem3_m_axi_fifo(DATA...
+Compiling module xil_defaultlib.conv_layer_gmem3_m_axi_srl(DATA_...
+Compiling module xil_defaultlib.conv_layer_gmem3_m_axi_fifo(DATA...
+Compiling module xil_defaultlib.conv_layer_gmem3_m_axi_srl(DATA_...
+Compiling module xil_defaultlib.conv_layer_gmem3_m_axi_fifo(DATA...
+Compiling module xil_defaultlib.conv_layer_gmem3_m_axi_srl(ADDR_...
+Compiling module xil_defaultlib.conv_layer_gmem3_m_axi_fifo(ADDR...
+Compiling module xil_defaultlib.conv_layer_gmem3_m_axi_srl(DATA_...
+Compiling module xil_defaultlib.conv_layer_gmem3_m_axi_fifo(DATA...
+Compiling module xil_defaultlib.conv_layer_gmem3_m_axi_srl(DATA_...
+Compiling module xil_defaultlib.conv_layer_gmem3_m_axi_fifo(DATA...
+Compiling module xil_defaultlib.conv_layer_gmem3_m_axi_srl(DATA_...
+Compiling module xil_defaultlib.conv_layer_gmem3_m_axi_fifo(DATA...
+Compiling module xil_defaultlib.conv_layer_gmem3_m_axi_store(CON...
+Compiling module xil_defaultlib.conv_layer_gmem3_m_axi_reg_slice...
+Compiling module xil_defaultlib.conv_layer_gmem3_m_axi_burst_seq...
+Compiling module xil_defaultlib.conv_layer_gmem3_m_axi_reg_slice...
+Compiling module xil_defaultlib.conv_layer_gmem3_m_axi_srl(DATA_...
+Compiling module xil_defaultlib.conv_layer_gmem3_m_axi_fifo(DATA...
+Compiling module xil_defaultlib.conv_layer_gmem3_m_axi_reg_slice...
+Compiling module xil_defaultlib.conv_layer_gmem3_m_axi_throttle(...
+Compiling module xil_defaultlib.conv_layer_gmem3_m_axi_reg_slice...
+Compiling module xil_defaultlib.conv_layer_gmem3_m_axi_write(CON...
+Compiling module xil_defaultlib.conv_layer_gmem3_m_axi(C_M_AXI_A...
+Compiling module xil_defaultlib.conv_layer_srem_32ns_6ns_32_36_s...
+Compiling module xil_defaultlib.conv_layer_srem_32ns_6ns_32_36_s...
+Compiling module xil_defaultlib.conv_layer
+Compiling module xil_defaultlib.misc_interface_default
+Compiling module xil_defaultlib.axi_if(ADDR_WIDTH=64,STRB_WIDTH=...
+Compiling module xil_defaultlib.axi_if(ADDR_WIDTH=64,LEN_WIDTH=8...
+Compiling module xil_defaultlib.axi_if(ADDR_WIDTH=8,STRB_WIDTH=4...
+Compiling module xil_defaultlib.sv_module_top
+Compiling module xil_defaultlib.AESL_deadlock_detect_unit(PROC_N...
+Compiling module xil_defaultlib.AESL_deadlock_detect_unit(PROC_N...
+Compiling module xil_defaultlib.AESL_deadlock_report_unit(PROC_N...
+Compiling module xil_defaultlib.AESL_deadlock_detector_2
+Compiling module xil_defaultlib.df_fifo_intf_default
+Compiling module xil_defaultlib.df_process_intf_default
+Compiling module xil_defaultlib.nodf_module_intf_default
+Compiling module xil_defaultlib.df_loop_intf_default
+Compiling module xil_defaultlib.seq_loop_intf(FSM_WIDTH=79)
+Compiling module xil_defaultlib.seq_loop_intf(FSM_WIDTH=37)
+Compiling module xil_defaultlib.seq_loop_intf(FSM_WIDTH=14)
+Compiling module xil_defaultlib.upc_loop_intf(FSM_WIDTH=1)
+Compiling module xil_defaultlib.dataflow_monitor_1
+Compiling module xil_defaultlib.apatb_conv_layer_top
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot conv_layer
+
+****** xsim v2025.1 (64-bit)
+  **** SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+  **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+  **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+  **** Start of session at: Tue Nov 17 21:57:01 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/conv_layer/xsim_script.tcl
+# xsim {conv_layer} -testplusarg UVM_VERBOSITY=UVM_NONE -testplusarg UVM_TESTNAME=conv_layer_test_lib -testplusarg UVM_TIMEOUT=20000000000000 -autoloadwcfg -tclbatch {conv_layer.tcl}
+Time resolution is 1 ps
+source conv_layer.tcl
+## run all
+UVM_INFO D:/xilinx/2025.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO D:/xilinx/2025.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18648) @ 0: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO D:/xilinx/2025.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18752) @ 0: reporter [UVMTOP] UVM testbench topology:
+--------------------------------------------------------------------------------------
+Name                         Type                              Size  Value            
+--------------------------------------------------------------------------------------
+uvm_test_top                 conv_layer_test_lib               -     @374             
+  top_env                    conv_layer_env                    -     @385             
+    axi_lite_control         uvm_env                           -     @534             
+      item_rtr_port          uvm_analysis_port                 -     @553             
+      item_wtr_port          uvm_analysis_port                 -     @543             
+      master                 uvm_agent                         -     @1006            
+        ardrv                uvm_driver #(REQ,RSP)             -     @1681            
+          item_read_imp      uvm_analysis_port                 -     @1710            
+          rsp_port           uvm_analysis_port                 -     @1700            
+          seq_item_port      uvm_seq_item_pull_port            -     @1690            
+          m_num_sent         integral                          32    'h0              
+        arsqr                axi_sequencer                     -     @1720            
+          rsp_export         uvm_analysis_export               -     @1729            
+          seq_item_export    uvm_seq_item_pull_imp             -     @1847            
+          arbitration_queue  array                             0     -                
+          lock_queue         array                             0     -                
+          num_last_reqs      integral                          32    'd1              
+          num_last_rsps      integral                          32    'd1              
+        awdrv                uvm_driver #(REQ,RSP)             -     @1153            
+          item_read_imp      uvm_analysis_port                 -     @1182            
+          rsp_port           uvm_analysis_port                 -     @1172            
+          seq_item_port      uvm_seq_item_pull_port            -     @1162            
+          m_num_sent         integral                          32    'h0              
+        awsqr                axi_sequencer                     -     @1192            
+          rsp_export         uvm_analysis_export               -     @1201            
+          seq_item_export    uvm_seq_item_pull_imp             -     @1319            
+          arbitration_queue  array                             0     -                
+          lock_queue         array                             0     -                
+          num_last_reqs      integral                          32    'd1              
+          num_last_rsps      integral                          32    'd1              
+        bdrv                 uvm_driver #(REQ,RSP)             -     @1505            
+          item_read_imp      uvm_analysis_port                 -     @1534            
+          rsp_port           uvm_analysis_port                 -     @1524            
+          seq_item_port      uvm_seq_item_pull_port            -     @1514            
+          m_num_sent         integral                          32    'h0              
+        bsqr                 axi_sequencer                     -     @1544            
+          rsp_export         uvm_analysis_export               -     @1553            
+          seq_item_export    uvm_seq_item_pull_imp             -     @1671            
+          arbitration_queue  array                             0     -                
+          lock_queue         array                             0     -                
+          num_last_reqs      integral                          32    'd1              
+          num_last_rsps      integral                          32    'd1              
+        rdrv                 uvm_driver #(REQ,RSP)             -     @1857            
+          item_read_imp      uvm_analysis_port                 -     @1886            
+          rsp_port           uvm_analysis_port                 -     @1876            
+          seq_item_port      uvm_seq_item_pull_port            -     @1866            
+          m_num_sent         integral                          32    'h0              
+        rsqr                 axi_sequencer                     -     @1896            
+          rsp_export         uvm_analysis_export               -     @1905            
+          seq_item_export    uvm_seq_item_pull_imp             -     @2023            
+          arbitration_queue  array                             0     -                
+          lock_queue         array                             0     -                
+          num_last_reqs      integral                          32    'd1              
+          num_last_rsps      integral                          32    'd1              
+        wdrv                 uvm_driver #(REQ,RSP)             -     @1329            
+          item_read_imp      uvm_analysis_port                 -     @1358            
+          rsp_port           uvm_analysis_port                 -     @1348            
+          seq_item_port      uvm_seq_item_pull_port            -     @1338            
+          m_num_sent         integral                          32    'h0              
+        wsqr                 axi_sequencer                     -     @1368            
+          rsp_export         uvm_analysis_export               -     @1377            
+          seq_item_export    uvm_seq_item_pull_imp             -     @1495            
+          arbitration_queue  array                             0     -                
+          lock_queue         array                             0     -                
+          num_last_reqs      integral                          32    'd1              
+          num_last_rsps      integral                          32    'd1              
+      monitor                uvm_monitor                       -     @828             
+        item_ar2r_port       uvm_analysis_port                 -     @897             
+        item_ar_port         uvm_analysis_port                 -     @867             
+        item_aw2b_port       uvm_analysis_port                 -     @887             
+        item_aw_port         uvm_analysis_port                 -     @837             
+        item_b_port          uvm_analysis_port                 -     @857             
+        item_r_port          uvm_analysis_port                 -     @877             
+        item_w_port          uvm_analysis_port                 -     @847             
+        checks_enable        integral                          1     'h1              
+        coverage_enable      integral                          1     'h1              
+      state                  axi_state                         -     @907             
+        ar2r_imp             uvm_analysis_imp_ar2r             -     @976             
+        ar_imp               uvm_analysis_imp_ar               -     @946             
+        aw2b_imp             uvm_analysis_imp_aw2b             -     @966             
+        aw_imp               uvm_analysis_imp_aw               -     @916             
+        b_imp                uvm_analysis_imp_b                -     @936             
+        item_rtr_port        uvm_analysis_port                 -     @996             
+        item_wtr_port        uvm_analysis_port                 -     @986             
+        r_imp                uvm_analysis_imp_r                -     @956             
+        w_imp                uvm_analysis_imp_w                -     @926             
+        avg_rate             integral                          32    'h0              
+        exp_rate             integral                          32    'h0              
+        win_size             integral                          32    'h0              
+        bqnum_for_slaseq     integral                          32    'h0              
+        rq_from_model_num    integral                          32    'h0              
+      vsqr                   axi_virtual_sequencer             -     @1015            
+        rsp_export           uvm_analysis_export               -     @1024            
+        seq_item_export      uvm_seq_item_pull_imp             -     @1142            
+        arbitration_queue    array                             0     -                
+        lock_queue           array                             0     -                
+        num_last_reqs        integral                          32    'd1              
+        num_last_rsps        integral                          32    'd1              
+      cfg                    axi_cfg                           -     @404             
+        has_checker          integral                          1     'h1              
+        has_coverage         integral                          1     'h1              
+        id_num               integral                          32    'h1              
+        reset_level          reset_level_enum                  32    RESET_LEVEL_LOW  
+        drv_type             drv_type_enum                     32    MASTER           
+        write_latency_mode   latency_mode_enum                 32    CHANNEL_FIRST    
+        read_latency_mode    latency_mode_enum                 32    CHANNEL_FIRST    
+        clatency             axi_latency                       -     @532             
+          wr_latency         integral                          32    'h0              
+          rd_latency         integral                          32    'h0              
+    axi_master_gmem0         uvm_env                           -     @410             
+      item_rtr_port          uvm_analysis_port                 -     @429             
+      item_wtr_port          uvm_analysis_port                 -     @419             
+      monitor                uvm_monitor                       -     @2106            
+        item_ar2r_port       uvm_analysis_port                 -     @2175            
+        item_ar_port         uvm_analysis_port                 -     @2145            
+        item_aw2b_port       uvm_analysis_port                 -     @2165            
+        item_aw_port         uvm_analysis_port                 -     @2115            
+        item_b_port          uvm_analysis_port                 -     @2135            
+        item_r_port          uvm_analysis_port                 -     @2155            
+        item_w_port          uvm_analysis_port                 -     @2125            
+        checks_enable        integral                          1     'h1              
+        coverage_enable      integral                          1     'h1              
+      slave                  uvm_agent                         -     @2284            
+        ardrv                uvm_driver #(REQ,RSP)             -     @2961            
+          item_read_imp      uvm_analysis_port                 -     @2990            
+          rsp_port           uvm_analysis_port                 -     @2980            
+          seq_item_port      uvm_seq_item_pull_port            -     @2970            
+          m_num_sent         integral                          32    'h0              
+        arsqr                axi_sequencer                     -     @3000            
+          rsp_export         uvm_analysis_export               -     @3009            
+          seq_item_export    uvm_seq_item_pull_imp             -     @3127            
+          arbitration_queue  array                             0     -                
+          lock_queue         array                             0     -                
+          num_last_reqs      integral                          32    'd1              
+          num_last_rsps      integral                          32    'd1              
+        awdrv                uvm_driver #(REQ,RSP)             -     @2433            
+          item_read_imp      uvm_analysis_port                 -     @2462            
+          rsp_port           uvm_analysis_port                 -     @2452            
+          seq_item_port      uvm_seq_item_pull_port            -     @2442            
+          m_num_sent         integral                          32    'h0              
+        awsqr                axi_sequencer                     -     @2472            
+          rsp_export         uvm_analysis_export               -     @2481            
+          seq_item_export    uvm_seq_item_pull_imp             -     @2599            
+          arbitration_queue  array                             0     -                
+          lock_queue         array                             0     -                
+          num_last_reqs      integral                          32    'd1              
+          num_last_rsps      integral                          32    'd1              
+        bdrv                 uvm_driver #(REQ,RSP)             -     @2785            
+          item_read_imp      uvm_analysis_port                 -     @2814            
+          rsp_port           uvm_analysis_port                 -     @2804            
+          seq_item_port      uvm_seq_item_pull_port            -     @2794            
+          m_num_sent         integral                          32    'h0              
+        bsqr                 axi_sequencer                     -     @2824            
+          rsp_export         uvm_analysis_export               -     @2833            
+          seq_item_export    uvm_seq_item_pull_imp             -     @2951            
+          arbitration_queue  array                             0     -                
+          lock_queue         array                             0     -                
+          num_last_reqs      integral                          32    'd1              
+          num_last_rsps      integral                          32    'd1              
+        rdrv                 uvm_driver #(REQ,RSP)             -     @3137            
+          item_read_imp      uvm_analysis_port                 -     @3166            
+          rsp_port           uvm_analysis_port                 -     @3156            
+          seq_item_port      uvm_seq_item_pull_port            -     @3146            
+          m_num_sent         integral                          32    'h0              
+        rsqr                 axi_sequencer                     -     @3176            
+          rsp_export         uvm_analysis_export               -     @3185            
+          seq_item_export    uvm_seq_item_pull_imp             -     @3303            
+          arbitration_queue  array                             0     -                
+          lock_queue         array                             0     -                
+          num_last_reqs      integral                          32    'd1              
+          num_last_rsps      integral                          32    'd1              
+        wdrv                 uvm_driver #(REQ,RSP)             -     @2609            
+          item_read_imp      uvm_analysis_port                 -     @2638            
+          rsp_port           uvm_analysis_port                 -     @2628            
+          seq_item_port      uvm_seq_item_pull_port            -     @2618            
+          m_num_sent         integral                          32    'h0              
+        wsqr                 axi_sequencer                     -     @2648            
+          rsp_export         uvm_analysis_export               -     @2657            
+          seq_item_export    uvm_seq_item_pull_imp             -     @2775            
+          arbitration_queue  array                             0     -                
+          lock_queue         array                             0     -                
+          num_last_reqs      integral                          32    'd1              
+          num_last_rsps      integral                          32    'd1              
+      state                  axi_state                         -     @2185            
+        ar2r_imp             uvm_analysis_imp_ar2r             -     @2254            
+        ar_imp               uvm_analysis_imp_ar               -     @2224            
+        aw2b_imp             uvm_analysis_imp_aw2b             -     @2244            
+        aw_imp               uvm_analysis_imp_aw               -     @2194            
+        b_imp                uvm_analysis_imp_b                -     @2214            
+        item_rtr_port        uvm_analysis_port                 -     @2274            
+        item_wtr_port        uvm_analysis_port                 -     @2264            
+        r_imp                uvm_analysis_imp_r                -     @2234            
+        w_imp                uvm_analysis_imp_w                -     @2204            
+        avg_rate             integral                          32    'h0              
+        exp_rate             integral                          32    'h0              
+        win_size             integral                          32    'h0              
+        bqnum_for_slaseq     integral                          32    'h0              
+        rq_from_model_num    integral                          32    'h0              
+      vsqr                   axi_virtual_sequencer             -     @2293            
+        rsp_export           uvm_analysis_export               -     @2302            
+        seq_item_export      uvm_seq_item_pull_imp             -     @2420            
+        arbitration_queue    array                             0     -                
+        lock_queue           array                             0     -                
+        num_last_reqs        integral                          32    'd1              
+        num_last_rsps        integral                          32    'd1              
+      cfg                    axi_cfg                           -     @400             
+        has_checker          integral                          1     'h1              
+        has_coverage         integral                          1     'h1              
+        id_num               integral                          32    'h1              
+        reset_level          reset_level_enum                  32    RESET_LEVEL_LOW  
+        drv_type             drv_type_enum                     32    SLAVE            
+        write_latency_mode   latency_mode_enum                 32    TRANSACTION_FIRST
+        read_latency_mode    latency_mode_enum                 32    TRANSACTION_FIRST
+        clatency             axi_latency                       -     @405             
+          wr_latency         integral                          32    'h0              
+          rd_latency         integral                          32    'h0              
+    axi_master_gmem1         uvm_env                           -     @441             
+      item_rtr_port          uvm_analysis_port                 -     @460             
+      item_wtr_port          uvm_analysis_port                 -     @450             
+      monitor                uvm_monitor                       -     @3384            
+        item_ar2r_port       uvm_analysis_port                 -     @3453            
+        item_ar_port         uvm_analysis_port                 -     @3423            
+        item_aw2b_port       uvm_analysis_port                 -     @3443            
+        item_aw_port         uvm_analysis_port                 -     @3393            
+        item_b_port          uvm_analysis_port                 -     @3413            
+        item_r_port          uvm_analysis_port                 -     @3433            
+        item_w_port          uvm_analysis_port                 -     @3403            
+        checks_enable        integral                          1     'h1              
+        coverage_enable      integral                          1     'h1              
+      slave                  uvm_agent                         -     @3562            
+        ardrv                uvm_driver #(REQ,RSP)             -     @4239            
+          item_read_imp      uvm_analysis_port                 -     @4268            
+          rsp_port           uvm_analysis_port                 -     @4258            
+          seq_item_port      uvm_seq_item_pull_port            -     @4248            
+          m_num_sent         integral                          32    'h0              
+        arsqr                axi_sequencer                     -     @4278            
+          rsp_export         uvm_analysis_export               -     @4287            
+          seq_item_export    uvm_seq_item_pull_imp             -     @4405            
+          arbitration_queue  array                             0     -                
+          lock_queue         array                             0     -                
+          num_last_reqs      integral                          32    'd1              
+          num_last_rsps      integral                          32    'd1              
+        awdrv                uvm_driver #(REQ,RSP)             -     @3711            
+          item_read_imp      uvm_analysis_port                 -     @3740            
+          rsp_port           uvm_analysis_port                 -     @3730            
+          seq_item_port      uvm_seq_item_pull_port            -     @3720            
+          m_num_sent         integral                          32    'h0              
+        awsqr                axi_sequencer                     -     @3750            
+          rsp_export         uvm_analysis_export               -     @3759            
+          seq_item_export    uvm_seq_item_pull_imp             -     @3877            
+          arbitration_queue  array                             0     -                
+          lock_queue         array                             0     -                
+          num_last_reqs      integral                          32    'd1              
+          num_last_rsps      integral                          32    'd1              
+        bdrv                 uvm_driver #(REQ,RSP)             -     @4063            
+          item_read_imp      uvm_analysis_port                 -     @4092            
+          rsp_port           uvm_analysis_port                 -     @4082            
+          seq_item_port      uvm_seq_item_pull_port            -     @4072            
+          m_num_sent         integral                          32    'h0              
+        bsqr                 axi_sequencer                     -     @4102            
+          rsp_export         uvm_analysis_export               -     @4111            
+          seq_item_export    uvm_seq_item_pull_imp             -     @4229            
+          arbitration_queue  array                             0     -                
+          lock_queue         array                             0     -                
+          num_last_reqs      integral                          32    'd1              
+          num_last_rsps      integral                          32    'd1              
+        rdrv                 uvm_driver #(REQ,RSP)             -     @4415            
+          item_read_imp      uvm_analysis_port                 -     @4444            
+          rsp_port           uvm_analysis_port                 -     @4434            
+          seq_item_port      uvm_seq_item_pull_port            -     @4424            
+          m_num_sent         integral                          32    'h0              
+        rsqr                 axi_sequencer                     -     @4454            
+          rsp_export         uvm_analysis_export               -     @4463            
+          seq_item_export    uvm_seq_item_pull_imp             -     @4581            
+          arbitration_queue  array                             0     -                
+          lock_queue         array                             0     -                
+          num_last_reqs      integral                          32    'd1              
+          num_last_rsps      integral                          32    'd1              
+        wdrv                 uvm_driver #(REQ,RSP)             -     @3887            
+          item_read_imp      uvm_analysis_port                 -     @3916            
+          rsp_port           uvm_analysis_port                 -     @3906            
+          seq_item_port      uvm_seq_item_pull_port            -     @3896            
+          m_num_sent         integral                          32    'h0              
+        wsqr                 axi_sequencer                     -     @3926            
+          rsp_export         uvm_analysis_export               -     @3935            
+          seq_item_export    uvm_seq_item_pull_imp             -     @4053            
+          arbitration_queue  array                             0     -                
+          lock_queue         array                             0     -                
+          num_last_reqs      integral                          32    'd1              
+          num_last_rsps      integral                          32    'd1              
+      state                  axi_state                         -     @3463            
+        ar2r_imp             uvm_analysis_imp_ar2r             -     @3532            
+        ar_imp               uvm_analysis_imp_ar               -     @3502            
+        aw2b_imp             uvm_analysis_imp_aw2b             -     @3522            
+        aw_imp               uvm_analysis_imp_aw               -     @3472            
+        b_imp                uvm_analysis_imp_b                -     @3492            
+        item_rtr_port        uvm_analysis_port                 -     @3552            
+        item_wtr_port        uvm_analysis_port                 -     @3542            
+        r_imp                uvm_analysis_imp_r                -     @3512            
+        w_imp                uvm_analysis_imp_w                -     @3482            
+        avg_rate             integral                          32    'h0              
+        exp_rate             integral                          32    'h0              
+        win_size             integral                          32    'h0              
+        bqnum_for_slaseq     integral                          32    'h0              
+        rq_from_model_num    integral                          32    'h0              
+      vsqr                   axi_virtual_sequencer             -     @3571            
+        rsp_export           uvm_analysis_export               -     @3580            
+        seq_item_export      uvm_seq_item_pull_imp             -     @3698            
+        arbitration_queue    array                             0     -                
+        lock_queue           array                             0     -                
+        num_last_reqs        integral                          32    'd1              
+        num_last_rsps        integral                          32    'd1              
+      cfg                    axi_cfg                           -     @401             
+        has_checker          integral                          1     'h1              
+        has_coverage         integral                          1     'h1              
+        id_num               integral                          32    'h1              
+        reset_level          reset_level_enum                  32    RESET_LEVEL_LOW  
+        drv_type             drv_type_enum                     32    SLAVE            
+        write_latency_mode   latency_mode_enum                 32    TRANSACTION_FIRST
+        read_latency_mode    latency_mode_enum                 32    TRANSACTION_FIRST
+        clatency             axi_latency                       -     @439             
+          wr_latency         integral                          32    'h0              
+          rd_latency         integral                          32    'h0              
+    axi_master_gmem2         uvm_env                           -     @472             
+      item_rtr_port          uvm_analysis_port                 -     @491             
+      item_wtr_port          uvm_analysis_port                 -     @481             
+      monitor                uvm_monitor                       -     @4662            
+        item_ar2r_port       uvm_analysis_port                 -     @4731            
+        item_ar_port         uvm_analysis_port                 -     @4701            
+        item_aw2b_port       uvm_analysis_port                 -     @4721            
+        item_aw_port         uvm_analysis_port                 -     @4671            
+        item_b_port          uvm_analysis_port                 -     @4691            
+        item_r_port          uvm_analysis_port                 -     @4711            
+        item_w_port          uvm_analysis_port                 -     @4681            
+        checks_enable        integral                          1     'h1              
+        coverage_enable      integral                          1     'h1              
+      slave                  uvm_agent                         -     @4840            
+        ardrv                uvm_driver #(REQ,RSP)             -     @5517            
+          item_read_imp      uvm_analysis_port                 -     @5546            
+          rsp_port           uvm_analysis_port                 -     @5536            
+          seq_item_port      uvm_seq_item_pull_port            -     @5526            
+          m_num_sent         integral                          32    'h0              
+        arsqr                axi_sequencer                     -     @5556            
+          rsp_export         uvm_analysis_export               -     @5565            
+          seq_item_export    uvm_seq_item_pull_imp             -     @5683            
+          arbitration_queue  array                             0     -                
+          lock_queue         array                             0     -                
+          num_last_reqs      integral                          32    'd1              
+          num_last_rsps      integral                          32    'd1              
+        awdrv                uvm_driver #(REQ,RSP)             -     @4989            
+          item_read_imp      uvm_analysis_port                 -     @5018            
+          rsp_port           uvm_analysis_port                 -     @5008            
+          seq_item_port      uvm_seq_item_pull_port            -     @4998            
+          m_num_sent         integral                          32    'h0              
+        awsqr                axi_sequencer                     -     @5028            
+          rsp_export         uvm_analysis_export               -     @5037            
+          seq_item_export    uvm_seq_item_pull_imp             -     @5155            
+          arbitration_queue  array                             0     -                
+          lock_queue         array                             0     -                
+          num_last_reqs      integral                          32    'd1              
+          num_last_rsps      integral                          32    'd1              
+        bdrv                 uvm_driver #(REQ,RSP)             -     @5341            
+          item_read_imp      uvm_analysis_port                 -     @5370            
+          rsp_port           uvm_analysis_port                 -     @5360            
+          seq_item_port      uvm_seq_item_pull_port            -     @5350            
+          m_num_sent         integral                          32    'h0              
+        bsqr                 axi_sequencer                     -     @5380            
+          rsp_export         uvm_analysis_export               -     @5389            
+          seq_item_export    uvm_seq_item_pull_imp             -     @5507            
+          arbitration_queue  array                             0     -                
+          lock_queue         array                             0     -                
+          num_last_reqs      integral                          32    'd1              
+          num_last_rsps      integral                          32    'd1              
+        rdrv                 uvm_driver #(REQ,RSP)             -     @5693            
+          item_read_imp      uvm_analysis_port                 -     @5722            
+          rsp_port           uvm_analysis_port                 -     @5712            
+          seq_item_port      uvm_seq_item_pull_port            -     @5702            
+          m_num_sent         integral                          32    'h0              
+        rsqr                 axi_sequencer                     -     @5732            
+          rsp_export         uvm_analysis_export               -     @5741            
+          seq_item_export    uvm_seq_item_pull_imp             -     @5859            
+          arbitration_queue  array                             0     -                
+          lock_queue         array                             0     -                
+          num_last_reqs      integral                          32    'd1              
+          num_last_rsps      integral                          32    'd1              
+        wdrv                 uvm_driver #(REQ,RSP)             -     @5165            
+          item_read_imp      uvm_analysis_port                 -     @5194            
+          rsp_port           uvm_analysis_port                 -     @5184            
+          seq_item_port      uvm_seq_item_pull_port            -     @5174            
+          m_num_sent         integral                          32    'h0              
+        wsqr                 axi_sequencer                     -     @5204            
+          rsp_export         uvm_analysis_export               -     @5213            
+          seq_item_export    uvm_seq_item_pull_imp             -     @5331            
+          arbitration_queue  array                             0     -                
+          lock_queue         array                             0     -                
+          num_last_reqs      integral                          32    'd1              
+          num_last_rsps      integral                          32    'd1              
+      state                  axi_state                         -     @4741            
+        ar2r_imp             uvm_analysis_imp_ar2r             -     @4810            
+        ar_imp               uvm_analysis_imp_ar               -     @4780            
+        aw2b_imp             uvm_analysis_imp_aw2b             -     @4800            
+        aw_imp               uvm_analysis_imp_aw               -     @4750            
+        b_imp                uvm_analysis_imp_b                -     @4770            
+        item_rtr_port        uvm_analysis_port                 -     @4830            
+        item_wtr_port        uvm_analysis_port                 -     @4820            
+        r_imp                uvm_analysis_imp_r                -     @4790            
+        w_imp                uvm_analysis_imp_w                -     @4760            
+        avg_rate             integral                          32    'h0              
+        exp_rate             integral                          32    'h0              
+        win_size             integral                          32    'h0              
+        bqnum_for_slaseq     integral                          32    'h0              
+        rq_from_model_num    integral                          32    'h0              
+      vsqr                   axi_virtual_sequencer             -     @4849            
+        rsp_export           uvm_analysis_export               -     @4858            
+        seq_item_export      uvm_seq_item_pull_imp             -     @4976            
+        arbitration_queue    array                             0     -                
+        lock_queue           array                             0     -                
+        num_last_reqs        integral                          32    'd1              
+        num_last_rsps        integral                          32    'd1              
+      cfg                    axi_cfg                           -     @402             
+        has_checker          integral                          1     'h1              
+        has_coverage         integral                          1     'h1              
+        id_num               integral                          32    'h1              
+        reset_level          reset_level_enum                  32    RESET_LEVEL_LOW  
+        drv_type             drv_type_enum                     32    SLAVE            
+        write_latency_mode   latency_mode_enum                 32    TRANSACTION_FIRST
+        read_latency_mode    latency_mode_enum                 32    TRANSACTION_FIRST
+        clatency             axi_latency                       -     @470             
+          wr_latency         integral                          32    'h0              
+          rd_latency         integral                          32    'h0              
+    axi_master_gmem3         uvm_env                           -     @503             
+      item_rtr_port          uvm_analysis_port                 -     @522             
+      item_wtr_port          uvm_analysis_port                 -     @512             
+      monitor                uvm_monitor                       -     @5940            
+        item_ar2r_port       uvm_analysis_port                 -     @6009            
+        item_ar_port         uvm_analysis_port                 -     @5979            
+        item_aw2b_port       uvm_analysis_port                 -     @5999            
+        item_aw_port         uvm_analysis_port                 -     @5949            
+        item_b_port          uvm_analysis_port                 -     @5969            
+        item_r_port          uvm_analysis_port                 -     @5989            
+        item_w_port          uvm_analysis_port                 -     @5959            
+        checks_enable        integral                          1     'h1              
+        coverage_enable      integral                          1     'h1              
+      slave                  uvm_agent                         -     @6118            
+        ardrv                uvm_driver #(REQ,RSP)             -     @6795            
+          item_read_imp      uvm_analysis_port                 -     @6824            
+          rsp_port           uvm_analysis_port                 -     @6814            
+          seq_item_port      uvm_seq_item_pull_port            -     @6804            
+          m_num_sent         integral                          32    'h0              
+        arsqr                axi_sequencer                     -     @6834            
+          rsp_export         uvm_analysis_export               -     @6843            
+          seq_item_export    uvm_seq_item_pull_imp             -     @6961            
+          arbitration_queue  array                             0     -                
+          lock_queue         array                             0     -                
+          num_last_reqs      integral                          32    'd1              
+          num_last_rsps      integral                          32    'd1              
+        awdrv                uvm_driver #(REQ,RSP)             -     @6267            
+          item_read_imp      uvm_analysis_port                 -     @6296            
+          rsp_port           uvm_analysis_port                 -     @6286            
+          seq_item_port      uvm_seq_item_pull_port            -     @6276            
+          m_num_sent         integral                          32    'h0              
+        awsqr                axi_sequencer                     -     @6306            
+          rsp_export         uvm_analysis_export               -     @6315            
+          seq_item_export    uvm_seq_item_pull_imp             -     @6433            
+          arbitration_queue  array                             0     -                
+          lock_queue         array                             0     -                
+          num_last_reqs      integral                          32    'd1              
+          num_last_rsps      integral                          32    'd1              
+        bdrv                 uvm_driver #(REQ,RSP)             -     @6619            
+          item_read_imp      uvm_analysis_port                 -     @6648            
+          rsp_port           uvm_analysis_port                 -     @6638            
+          seq_item_port      uvm_seq_item_pull_port            -     @6628            
+          m_num_sent         integral                          32    'h0              
+        bsqr                 axi_sequencer                     -     @6658            
+          rsp_export         uvm_analysis_export               -     @6667            
+          seq_item_export    uvm_seq_item_pull_imp             -     @6785            
+          arbitration_queue  array                             0     -                
+          lock_queue         array                             0     -                
+          num_last_reqs      integral                          32    'd1              
+          num_last_rsps      integral                          32    'd1              
+        rdrv                 uvm_driver #(REQ,RSP)             -     @6971            
+          item_read_imp      uvm_analysis_port                 -     @7000            
+          rsp_port           uvm_analysis_port                 -     @6990            
+          seq_item_port      uvm_seq_item_pull_port            -     @6980            
+          m_num_sent         integral                          32    'h0              
+        rsqr                 axi_sequencer                     -     @7010            
+          rsp_export         uvm_analysis_export               -     @7019            
+          seq_item_export    uvm_seq_item_pull_imp             -     @7137            
+          arbitration_queue  array                             0     -                
+          lock_queue         array                             0     -                
+          num_last_reqs      integral                          32    'd1              
+          num_last_rsps      integral                          32    'd1              
+        wdrv                 uvm_driver #(REQ,RSP)             -     @6443            
+          item_read_imp      uvm_analysis_port                 -     @6472            
+          rsp_port           uvm_analysis_port                 -     @6462            
+          seq_item_port      uvm_seq_item_pull_port            -     @6452            
+          m_num_sent         integral                          32    'h0              
+        wsqr                 axi_sequencer                     -     @6482            
+          rsp_export         uvm_analysis_export               -     @6491            
+          seq_item_export    uvm_seq_item_pull_imp             -     @6609            
+          arbitration_queue  array                             0     -                
+          lock_queue         array                             0     -                
+          num_last_reqs      integral                          32    'd1              
+          num_last_rsps      integral                          32    'd1              
+      state                  axi_state                         -     @6019            
+        ar2r_imp             uvm_analysis_imp_ar2r             -     @6088            
+        ar_imp               uvm_analysis_imp_ar               -     @6058            
+        aw2b_imp             uvm_analysis_imp_aw2b             -     @6078            
+        aw_imp               uvm_analysis_imp_aw               -     @6028            
+        b_imp                uvm_analysis_imp_b                -     @6048            
+        item_rtr_port        uvm_analysis_port                 -     @6108            
+        item_wtr_port        uvm_analysis_port                 -     @6098            
+        r_imp                uvm_analysis_imp_r                -     @6068            
+        w_imp                uvm_analysis_imp_w                -     @6038            
+        avg_rate             integral                          32    'h0              
+        exp_rate             integral                          32    'h0              
+        win_size             integral                          32    'h0              
+        bqnum_for_slaseq     integral                          32    'h0              
+        rq_from_model_num    integral                          32    'h0              
+      vsqr                   axi_virtual_sequencer             -     @6127            
+        rsp_export           uvm_analysis_export               -     @6136            
+        seq_item_export      uvm_seq_item_pull_imp             -     @6254            
+        arbitration_queue    array                             0     -                
+        lock_queue           array                             0     -                
+        num_last_reqs        integral                          32    'd1              
+        num_last_rsps        integral                          32    'd1              
+      cfg                    axi_cfg                           -     @403             
+        has_checker          integral                          1     'h1              
+        has_coverage         integral                          1     'h1              
+        id_num               integral                          32    'h1              
+        reset_level          reset_level_enum                  32    RESET_LEVEL_LOW  
+        drv_type             drv_type_enum                     32    SLAVE            
+        write_latency_mode   latency_mode_enum                 32    TRANSACTION_FIRST
+        read_latency_mode    latency_mode_enum                 32    TRANSACTION_FIRST
+        clatency             axi_latency                       -     @501             
+          wr_latency         integral                          32    'h0              
+          rd_latency         integral                          32    'h0              
+    conv_layer_virtual_sqr   conv_layer_virtual_sequencer      -     @685             
+      rsp_export             uvm_analysis_export               -     @694             
+      seq_item_export        uvm_seq_item_pull_imp             -     @812             
+      arbitration_queue      array                             0     -                
+      lock_queue             array                             0     -                
+      num_last_reqs          integral                          32    'd1              
+      num_last_rsps          integral                          32    'd1              
+    refm                     conv_layer_reference_model        -     @563             
+      trans_num_idx          integral                          32    'h0              
+    subsys_mon               conv_layer_subsystem_monitor      -     @576             
+      control_rtr_imp        uvm_analysis_imp_axi_rtr_control  -     @675             
+      control_wtr_imp        uvm_analysis_imp_axi_wtr_control  -     @665             
+      gmem0_rtr_imp          uvm_analysis_imp_axi_rtr_gmem0    -     @595             
+      gmem0_wtr_imp          uvm_analysis_imp_axi_wtr_gmem0    -     @585             
+      gmem1_rtr_imp          uvm_analysis_imp_axi_rtr_gmem1    -     @615             
+      gmem1_wtr_imp          uvm_analysis_imp_axi_wtr_gmem1    -     @605             
+      gmem2_rtr_imp          uvm_analysis_imp_axi_rtr_gmem2    -     @635             
+      gmem2_wtr_imp          uvm_analysis_imp_axi_wtr_gmem2    -     @625             
+      gmem3_rtr_imp          uvm_analysis_imp_axi_rtr_gmem3    -     @655             
+      gmem3_wtr_imp          uvm_analysis_imp_axi_wtr_gmem3    -     @645             
+      scbd                   conv_layer_scoreboard             -     @7226            
+        refm                 conv_layer_reference_model        -     @563             
+          trans_num_idx      integral                          32    'h0              
+    refm                     conv_layer_reference_model        -     @563             
+    conv_layer_virtual_sqr   conv_layer_virtual_sequencer      -     @685             
+    conv_layer_cfg           conv_layer_config                 -     @399             
+      gmem0_cfg              axi_cfg                           -     @400             
+        has_checker          integral                          1     'h1              
+        has_coverage         integral                          1     'h1              
+        id_num               integral                          32    'h1              
+        reset_level          reset_level_enum                  32    RESET_LEVEL_LOW  
+        drv_type             drv_type_enum                     32    SLAVE            
+        write_latency_mode   latency_mode_enum                 32    TRANSACTION_FIRST
+        read_latency_mode    latency_mode_enum                 32    TRANSACTION_FIRST
+        clatency             axi_latency                       -     @405             
+          wr_latency         integral                          32    'h0              
+          rd_latency         integral                          32    'h0              
+      gmem1_cfg              axi_cfg                           -     @401             
+        has_checker          integral                          1     'h1              
+        has_coverage         integral                          1     'h1              
+        id_num               integral                          32    'h1              
+        reset_level          reset_level_enum                  32    RESET_LEVEL_LOW  
+        drv_type             drv_type_enum                     32    SLAVE            
+        write_latency_mode   latency_mode_enum                 32    TRANSACTION_FIRST
+        read_latency_mode    latency_mode_enum                 32    TRANSACTION_FIRST
+        clatency             axi_latency                       -     @439             
+          wr_latency         integral                          32    'h0              
+          rd_latency         integral                          32    'h0              
+      gmem2_cfg              axi_cfg                           -     @402             
+        has_checker          integral                          1     'h1              
+        has_coverage         integral                          1     'h1              
+        id_num               integral                          32    'h1              
+        reset_level          reset_level_enum                  32    RESET_LEVEL_LOW  
+        drv_type             drv_type_enum                     32    SLAVE            
+        write_latency_mode   latency_mode_enum                 32    TRANSACTION_FIRST
+        read_latency_mode    latency_mode_enum                 32    TRANSACTION_FIRST
+        clatency             axi_latency                       -     @470             
+          wr_latency         integral                          32    'h0              
+          rd_latency         integral                          32    'h0              
+      gmem3_cfg              axi_cfg                           -     @403             
+        has_checker          integral                          1     'h1              
+        has_coverage         integral                          1     'h1              
+        id_num               integral                          32    'h1              
+        reset_level          reset_level_enum                  32    RESET_LEVEL_LOW  
+        drv_type             drv_type_enum                     32    SLAVE            
+        write_latency_mode   latency_mode_enum                 32    TRANSACTION_FIRST
+        read_latency_mode    latency_mode_enum                 32    TRANSACTION_FIRST
+        clatency             axi_latency                       -     @501             
+          wr_latency         integral                          32    'h0              
+          rd_latency         integral                          32    'h0              
+      control_cfg            axi_cfg                           -     @404             
+        has_checker          integral                          1     'h1              
+        has_coverage         integral                          1     'h1              
+        id_num               integral                          32    'h1              
+        reset_level          reset_level_enum                  32    RESET_LEVEL_LOW  
+        drv_type             drv_type_enum                     32    MASTER           
+        write_latency_mode   latency_mode_enum                 32    CHANNEL_FIRST    
+        read_latency_mode    latency_mode_enum                 32    CHANNEL_FIRST    
+        clatency             axi_latency                       -     @532             
+          wr_latency         integral                          32    'h0              
+          rd_latency         integral                          32    'h0              
+      check_ena              integral                          32    'h0              
+      cover_ena              integral                          32    'h0              
+--------------------------------------------------------------------------------------
+
+UVM_INFO D:/xilinx/2025.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+////////////////////////////////////////////////////////////////////////////////////
+// Inter-Transaction Progress: Completed Transaction / Total Transaction
+// Intra-Transaction Progress: Measured Latency / Latency Estimation * 100%
+//
+// RTL Simulation : "Inter-Transaction Progress" ["Intra-Transaction Progress"] @ "Simulation Time"
+////////////////////////////////////////////////////////////////////////////////////
+// RTL Simulation : 0 / 4 [0.00%] @ "116000"
+// RTL Simulation : 1 / 4 [100.00%] @ "46316000"
+// RTL Simulation : 2 / 4 [100.00%] @ "104276000"
+// RTL Simulation : 3 / 4 [100.00%] @ "395252000"
+// RTL Simulation : 4 / 4 [100.00%] @ "580748000"
+////////////////////////////////////////////////////////////////////////////////////
+$finish called at time : 580804 ns : File "D:/xilinx/2025.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 18699
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:00:14 . Memory (MB): peak = 184.887 ; gain = 0.000
+## quit
+INFO: xsimkernel Simulation Memory Usage: 838460 KB (Peak: 838460 KB), Simulation CPU Usage: 13764 ms
+INFO: [Common 17-206] Exiting xsim at Tue Nov 17 21:57:23 2026...
+INFO: [COSIM 212-316] Starting C post checking ...
+  mismatch at 0: hls 0  ref 255
+  mismatch at 1: hls 0  ref 323
+  mismatch at 2: hls 0  ref 500
+  mismatch at 3: hls 0  ref 437
+  mismatch at 4: hls 0  ref 993
+tiny C=6 M=16 12x12 K=3 pool=1 leaky=1: 575 mismatches of 576 -> FAIL
+  mismatch at 0: hls 0  ref 703
+  mismatch at 1: hls 0  ref -478
+  mismatch at 2: hls 0  ref 50
+  mismatch at 3: hls 0  ref -268
+  mismatch at 4: hls 0  ref 287
+tiny C=5 M=20 9x9 K=1 pool=0 leaky=0: 1620 mismatches of 1620 -> FAIL
+  mismatch at 12: hls 0  ref -30
+  mismatch at 13: hls 0  ref 316
+  mismatch at 14: hls 0  ref -9
+  mismatch at 15: hls 0  ref 280
+  mismatch at 16: hls 0  ref -44
+tiny C=3 M=5 30x30 K=3 pool=0 leaky=1: 3522 mismatches of 4500 -> FAIL
+  mismatch at 6: hls 0  ref 108
+  mismatch at 7: hls 0  ref 365
+  mismatch at 8: hls 0  ref 978
+  mismatch at 9: hls 0  ref 377
+  mismatch at 10: hls 0  ref 404
+tiny C=3 M=4 30x30 K=3 pool=1 leaky=1: 707 mismatches of 900 -> FAIL
+TINY: FAIL
+ERROR: [COSIM 212-361] C TB post check failed, nonzero return value '1'.
+ERROR: [COSIM 212-4] *** C/RTL co-simulation finished: FAIL ***
+ERROR: 
+INFO: [HLS 200-112] Total CPU user time: 7 seconds. Total CPU system time: 3 seconds. Total elapsed time: 119.85 seconds; peak allocated memory: 501.152 MB.

@@ -1,0 +1,249 @@
+
+*** Running vivado
+    with args -log design_1_drone_rth_0_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_drone_rth_0_0.tcl
+
+
+
+****** Vivado v2025.1 (64-bit)
+  **** SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+  **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+  **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+  **** Start of session at: Wed Nov 25 04:24:18 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source design_1_drone_rth_0_0.tcl -notrace
+create_project: Time (s): cpu = 00:00:23 ; elapsed = 00:00:19 . Memory (MB): peak = 605.938 ; gain = 211.805
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/xilinx/2025.1/Vivado/data/ip'.
+Command: synth_design -top design_1_drone_rth_0_0 -part xc7z020clg400-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 6296
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:16 ; elapsed = 00:00:21 . Memory (MB): peak = 1342.004 ; gain = 491.867
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'design_1_drone_rth_0_0' [c:/Users/krish/FPGA/lab_exam/q5/q5.gen/sources_1/bd/design_1/ip/design_1_drone_rth_0_0/synth/design_1_drone_rth_0_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'drone_rth' [C:/Users/krish/Downloads/FPGA_Lab_Exam2/FPGA_Lab_Exam/Q05_drone_rth/drone_rth.v:41]
+INFO: [Synth 8-6155] done synthesizing module 'drone_rth' (0#1) [C:/Users/krish/Downloads/FPGA_Lab_Exam2/FPGA_Lab_Exam/Q05_drone_rth/drone_rth.v:41]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_drone_rth_0_0' (0#1) [c:/Users/krish/FPGA/lab_exam/q5/q5.gen/sources_1/bd/design_1/ip/design_1_drone_rth_0_0/synth/design_1_drone_rth_0_0.v:53]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:20 ; elapsed = 00:00:26 . Memory (MB): peak = 1454.949 ; gain = 604.812
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:20 ; elapsed = 00:00:26 . Memory (MB): peak = 1454.949 ; gain = 604.812
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:20 ; elapsed = 00:00:26 . Memory (MB): peak = 1454.949 ; gain = 604.812
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 1454.949 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1473.199 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.098 . Memory (MB): peak = 1475.020 ; gain = 1.820
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:39 ; elapsed = 00:00:45 . Memory (MB): peak = 1475.020 ; gain = 624.883
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:39 ; elapsed = 00:00:45 . Memory (MB): peak = 1475.020 ; gain = 624.883
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:39 ; elapsed = 00:00:45 . Memory (MB): peak = 1475.020 ; gain = 624.883
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:39 ; elapsed = 00:00:46 . Memory (MB): peak = 1475.020 ; gain = 624.883
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 1     
++---Registers : 
+	               32 Bit    Registers := 2     
+	                1 Bit    Registers := 2     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+INFO: [Synth 8-3917] design design_1_drone_rth_0_0 has port bram_addr[31] driven by constant 0
+INFO: [Synth 8-3917] design design_1_drone_rth_0_0 has port bram_addr[30] driven by constant 0
+INFO: [Synth 8-3917] design design_1_drone_rth_0_0 has port bram_addr[29] driven by constant 0
+INFO: [Synth 8-3917] design design_1_drone_rth_0_0 has port bram_addr[28] driven by constant 0
+INFO: [Synth 8-3917] design design_1_drone_rth_0_0 has port bram_addr[27] driven by constant 0
+INFO: [Synth 8-3917] design design_1_drone_rth_0_0 has port bram_addr[26] driven by constant 0
+INFO: [Synth 8-3917] design design_1_drone_rth_0_0 has port bram_addr[25] driven by constant 0
+INFO: [Synth 8-3917] design design_1_drone_rth_0_0 has port bram_addr[24] driven by constant 0
+INFO: [Synth 8-3917] design design_1_drone_rth_0_0 has port bram_addr[23] driven by constant 0
+INFO: [Synth 8-3917] design design_1_drone_rth_0_0 has port bram_addr[22] driven by constant 0
+INFO: [Synth 8-3917] design design_1_drone_rth_0_0 has port bram_addr[21] driven by constant 0
+INFO: [Synth 8-3917] design design_1_drone_rth_0_0 has port bram_addr[20] driven by constant 0
+INFO: [Synth 8-3917] design design_1_drone_rth_0_0 has port bram_addr[19] driven by constant 0
+INFO: [Synth 8-3917] design design_1_drone_rth_0_0 has port bram_addr[18] driven by constant 0
+INFO: [Synth 8-3917] design design_1_drone_rth_0_0 has port bram_addr[17] driven by constant 0
+INFO: [Synth 8-3917] design design_1_drone_rth_0_0 has port bram_addr[16] driven by constant 0
+INFO: [Synth 8-3917] design design_1_drone_rth_0_0 has port bram_addr[15] driven by constant 0
+INFO: [Synth 8-3917] design design_1_drone_rth_0_0 has port bram_addr[14] driven by constant 0
+INFO: [Synth 8-3917] design design_1_drone_rth_0_0 has port bram_addr[13] driven by constant 0
+INFO: [Synth 8-3917] design design_1_drone_rth_0_0 has port bram_addr[12] driven by constant 0
+INFO: [Synth 8-3917] design design_1_drone_rth_0_0 has port bram_addr[11] driven by constant 0
+INFO: [Synth 8-3917] design design_1_drone_rth_0_0 has port bram_addr[10] driven by constant 0
+INFO: [Synth 8-3917] design design_1_drone_rth_0_0 has port bram_addr[9] driven by constant 0
+INFO: [Synth 8-3917] design design_1_drone_rth_0_0 has port bram_addr[8] driven by constant 0
+INFO: [Synth 8-3917] design design_1_drone_rth_0_0 has port bram_addr[7] driven by constant 0
+INFO: [Synth 8-3917] design design_1_drone_rth_0_0 has port bram_addr[6] driven by constant 0
+INFO: [Synth 8-3917] design design_1_drone_rth_0_0 has port bram_addr[5] driven by constant 0
+INFO: [Synth 8-3917] design design_1_drone_rth_0_0 has port bram_addr[1] driven by constant 0
+INFO: [Synth 8-3917] design design_1_drone_rth_0_0 has port bram_addr[0] driven by constant 0
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:47 ; elapsed = 00:00:54 . Memory (MB): peak = 1541.730 ; gain = 691.594
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:02 ; elapsed = 00:01:09 . Memory (MB): peak = 1650.199 ; gain = 800.062
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:02 ; elapsed = 00:01:09 . Memory (MB): peak = 1650.422 ; gain = 800.285
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:02 ; elapsed = 00:01:09 . Memory (MB): peak = 1661.121 ; gain = 810.984
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:15 ; elapsed = 00:01:23 . Memory (MB): peak = 1894.742 ; gain = 1044.605
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:15 ; elapsed = 00:01:24 . Memory (MB): peak = 1894.742 ; gain = 1044.605
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:15 ; elapsed = 00:01:24 . Memory (MB): peak = 1894.742 ; gain = 1044.605
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:15 ; elapsed = 00:01:24 . Memory (MB): peak = 1894.742 ; gain = 1044.605
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:15 ; elapsed = 00:01:24 . Memory (MB): peak = 1894.742 ; gain = 1044.605
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:15 ; elapsed = 00:01:24 . Memory (MB): peak = 1894.742 ; gain = 1044.605
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |CARRY4 |    12|
+|2     |LUT1   |    26|
+|3     |LUT2   |     3|
+|4     |LUT3   |     3|
+|5     |LUT4   |    41|
+|6     |LUT5   |     8|
+|7     |LUT6   |    11|
+|8     |FDRE   |    66|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:15 ; elapsed = 00:01:24 . Memory (MB): peak = 1894.742 ; gain = 1044.605
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:50 ; elapsed = 00:01:19 . Memory (MB): peak = 1894.742 ; gain = 1024.535
+Synthesis Optimization Complete : Time (s): cpu = 00:01:15 ; elapsed = 00:01:24 . Memory (MB): peak = 1894.742 ; gain = 1044.605
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 1896.039 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 12 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1897.441 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 9aa81195
+INFO: [Common 17-83] Releasing license: Synthesis
+51 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:25 ; elapsed = 00:01:42 . Memory (MB): peak = 1897.441 ; gain = 1270.320
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1897.441 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/krish/FPGA/lab_exam/q5/q5.runs/design_1_drone_rth_0_0_synth_1/design_1_drone_rth_0_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file design_1_drone_rth_0_0_utilization_synth.rpt -pb design_1_drone_rth_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed Nov 25 04:26:35 2026...

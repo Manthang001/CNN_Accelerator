@@ -1,0 +1,268 @@
+
+
+================================================================
+== Vitis HLS Report for 'conv_layer_Pipeline_VITIS_LOOP_221_4'
+================================================================
+* Date:           Tue Nov 17 23:17:29 2026
+
+* Version:        2025.1 (Build 6135595 on May 21 2025)
+* Project:        conv_layer
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+---------+----------+------------+
+    |  Clock |  Target | Estimated| Uncertainty|
+    +--------+---------+----------+------------+
+    |ap_clk  |  8.00 ns|  5.840 ns|     2.16 ns|
+    +--------+---------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+-----------+----------+-----+-----+------------------------------------------------+
+    |  Latency (cycles) |  Latency (absolute)  |  Interval |                    Pipeline                    |
+    |   min   |   max   |    min    |    max   | min | max |                      Type                      |
+    +---------+---------+-----------+----------+-----+-----+------------------------------------------------+
+    |       12|       19|  96.000 ns|  0.152 us|   10|   17|  loop auto-rewind stp (delay=0 clock cycles(s))|
+    +---------+---------+-----------+----------+-----+-----+------------------------------------------------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +--------------------+---------+---------+----------+-----------+-----------+--------+----------+
+        |                    |  Latency (cycles) | Iteration|  Initiation Interval  |  Trip  |          |
+        |      Loop Name     |   min   |   max   |  Latency |  achieved |   target  |  Count | Pipelined|
+        +--------------------+---------+---------+----------+-----------+-----------+--------+----------+
+        |- VITIS_LOOP_221_4  |       10|       17|         3|          1|          1|  9 ~ 16|       yes|
+        +--------------------+---------+---------+----------+-----------+-----------+--------+----------+
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 0
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 2
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
++ Individual pipeline summary: 
+  * Pipeline-0: initiation interval (II) = 1, depth = 3
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 3
+* Pipeline : 1
+  Pipeline-0 : II = 1, D = 3, States = { 1 2 3 }
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 3 
+3 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 5.72>
+ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%m = alloca i32 1" [C:/Users/krish/darknet/hls/conv_layer.cpp:221]   --->   Operation 6 'alloca' 'm' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%bias_buf = alloca i32 1" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 7 'alloca' 'bias_buf' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%bias_buf_1 = alloca i32 1" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 8 'alloca' 'bias_buf_1' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%bias_buf_2 = alloca i32 1" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 9 'alloca' 'bias_buf_2' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%bias_buf_3 = alloca i32 1" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 10 'alloca' 'bias_buf_3' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%bias_buf_4 = alloca i32 1" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 11 'alloca' 'bias_buf_4' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%bias_buf_5 = alloca i32 1" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 12 'alloca' 'bias_buf_5' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%bias_buf_6 = alloca i32 1" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 13 'alloca' 'bias_buf_6' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%bias_buf_7 = alloca i32 1" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 14 'alloca' 'bias_buf_7' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%bias_buf_8 = alloca i32 1" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 15 'alloca' 'bias_buf_8' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%bias_buf_9 = alloca i32 1" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 16 'alloca' 'bias_buf_9' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%bias_buf_10 = alloca i32 1" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 17 'alloca' 'bias_buf_10' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%bias_buf_11 = alloca i32 1" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 18 'alloca' 'bias_buf_11' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 19 [1/1] (0.00ns)   --->   "%bias_buf_12 = alloca i32 1" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 19 'alloca' 'bias_buf_12' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 20 [1/1] (0.00ns)   --->   "%bias_buf_13 = alloca i32 1" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 20 'alloca' 'bias_buf_13' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 21 [1/1] (0.00ns)   --->   "%bias_buf_14 = alloca i32 1" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 21 'alloca' 'bias_buf_14' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 22 [1/1] (0.00ns)   --->   "%bias_buf_15 = alloca i32 1" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 22 'alloca' 'bias_buf_15' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 23 [1/1] (0.00ns)   --->   "%sext_ln221_read = read i61 @_ssdm_op_Read.ap_auto.i61, i61 %sext_ln221"   --->   Operation 23 'read' 'sext_ln221_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 24 [1/1] (0.00ns)   --->   "%m_valid_read = read i32 @_ssdm_op_Read.ap_auto.i32, i32 %m_valid"   --->   Operation 24 'read' 'm_valid_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 25 [1/1] (0.00ns)   --->   "%bias_buf_32_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %bias_buf_32"   --->   Operation 25 'read' 'bias_buf_32_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 26 [1/1] (0.00ns)   --->   "%bias_buf_33_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %bias_buf_33"   --->   Operation 26 'read' 'bias_buf_33_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 27 [1/1] (0.00ns)   --->   "%bias_buf_34_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %bias_buf_34"   --->   Operation 27 'read' 'bias_buf_34_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 28 [1/1] (0.00ns)   --->   "%bias_buf_35_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %bias_buf_35"   --->   Operation 28 'read' 'bias_buf_35_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 29 [1/1] (0.00ns)   --->   "%bias_buf_36_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %bias_buf_36"   --->   Operation 29 'read' 'bias_buf_36_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 30 [1/1] (0.00ns)   --->   "%bias_buf_37_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %bias_buf_37"   --->   Operation 30 'read' 'bias_buf_37_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 31 [1/1] (0.00ns)   --->   "%bias_buf_38_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %bias_buf_38"   --->   Operation 31 'read' 'bias_buf_38_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 32 [1/1] (0.00ns)   --->   "%bias_buf_39_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %bias_buf_39"   --->   Operation 32 'read' 'bias_buf_39_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 33 [1/1] (0.00ns)   --->   "%bias_buf_40_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %bias_buf_40"   --->   Operation 33 'read' 'bias_buf_40_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 34 [1/1] (0.00ns)   --->   "%bias_buf_41_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %bias_buf_41"   --->   Operation 34 'read' 'bias_buf_41_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 35 [1/1] (0.00ns)   --->   "%bias_buf_42_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %bias_buf_42"   --->   Operation 35 'read' 'bias_buf_42_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 36 [1/1] (0.00ns)   --->   "%bias_buf_43_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %bias_buf_43"   --->   Operation 36 'read' 'bias_buf_43_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 37 [1/1] (0.00ns)   --->   "%bias_buf_44_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %bias_buf_44"   --->   Operation 37 'read' 'bias_buf_44_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 38 [1/1] (0.00ns)   --->   "%bias_buf_45_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %bias_buf_45"   --->   Operation 38 'read' 'bias_buf_45_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 39 [1/1] (0.00ns)   --->   "%bias_buf_46_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %bias_buf_46"   --->   Operation 39 'read' 'bias_buf_46_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 40 [1/1] (0.00ns)   --->   "%bias_buf_47_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %bias_buf_47"   --->   Operation 40 'read' 'bias_buf_47_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 41 [1/1] (0.00ns)   --->   "%sext_ln221_cast = sext i61 %sext_ln221_read"   --->   Operation 41 'sext' 'sext_ln221_cast' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 42 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %gmem2, void @empty_32, i32 0, i32 0, void @empty_33, i32 0, i32 32, void @empty_17, void @empty_35, void @empty_33, i32 16, i32 16, i32 16, i32 16, void @empty_33, void @empty_33, i32 4294967295, i32 0, i32 0"   --->   Operation 42 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 43 [1/1] (1.58ns)   --->   "%store_ln189 = store i64 %bias_buf_47_read, i64 %bias_buf_15" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 43 'store' 'store_ln189' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 44 [1/1] (1.58ns)   --->   "%store_ln189 = store i64 %bias_buf_46_read, i64 %bias_buf_14" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 44 'store' 'store_ln189' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 45 [1/1] (1.58ns)   --->   "%store_ln189 = store i64 %bias_buf_45_read, i64 %bias_buf_13" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 45 'store' 'store_ln189' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 46 [1/1] (1.58ns)   --->   "%store_ln189 = store i64 %bias_buf_44_read, i64 %bias_buf_12" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 46 'store' 'store_ln189' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 47 [1/1] (1.58ns)   --->   "%store_ln189 = store i64 %bias_buf_43_read, i64 %bias_buf_11" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 47 'store' 'store_ln189' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 48 [1/1] (1.58ns)   --->   "%store_ln189 = store i64 %bias_buf_42_read, i64 %bias_buf_10" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 48 'store' 'store_ln189' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 49 [1/1] (1.58ns)   --->   "%store_ln189 = store i64 %bias_buf_41_read, i64 %bias_buf_9" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 49 'store' 'store_ln189' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 50 [1/1] (1.58ns)   --->   "%store_ln189 = store i64 %bias_buf_40_read, i64 %bias_buf_8" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 50 'store' 'store_ln189' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 51 [1/1] (1.58ns)   --->   "%store_ln189 = store i64 %bias_buf_39_read, i64 %bias_buf_7" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 51 'store' 'store_ln189' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 52 [1/1] (1.58ns)   --->   "%store_ln189 = store i64 %bias_buf_38_read, i64 %bias_buf_6" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 52 'store' 'store_ln189' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 53 [1/1] (1.58ns)   --->   "%store_ln189 = store i64 %bias_buf_37_read, i64 %bias_buf_5" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 53 'store' 'store_ln189' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 54 [1/1] (1.58ns)   --->   "%store_ln189 = store i64 %bias_buf_36_read, i64 %bias_buf_4" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 54 'store' 'store_ln189' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 55 [1/1] (1.58ns)   --->   "%store_ln189 = store i64 %bias_buf_35_read, i64 %bias_buf_3" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 55 'store' 'store_ln189' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 56 [1/1] (1.58ns)   --->   "%store_ln189 = store i64 %bias_buf_34_read, i64 %bias_buf_2" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 56 'store' 'store_ln189' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 57 [1/1] (1.58ns)   --->   "%store_ln189 = store i64 %bias_buf_33_read, i64 %bias_buf_1" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 57 'store' 'store_ln189' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 58 [1/1] (1.58ns)   --->   "%store_ln189 = store i64 %bias_buf_32_read, i64 %bias_buf" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 58 'store' 'store_ln189' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 59 [1/1] (1.58ns)   --->   "%store_ln221 = store i5 0, i5 %m" [C:/Users/krish/darknet/hls/conv_layer.cpp:221]   --->   Operation 59 'store' 'store_ln221' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 60 [1/1] (0.00ns)   --->   "%br_ln0 = br void %for.inc"   --->   Operation 60 'br' 'br_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 61 [1/1] (0.00ns)   --->   "%m_3 = load i5 %m" [C:/Users/krish/darknet/hls/conv_layer.cpp:221]   --->   Operation 61 'load' 'm_3' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 62 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i64 %gmem2"   --->   Operation 62 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 63 [1/1] (0.00ns)   --->   "%zext_ln221 = zext i5 %m_3" [C:/Users/krish/darknet/hls/conv_layer.cpp:221]   --->   Operation 63 'zext' 'zext_ln221' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 64 [1/1] (2.55ns)   --->   "%icmp_ln221 = icmp_slt  i32 %zext_ln221, i32 %m_valid_read" [C:/Users/krish/darknet/hls/conv_layer.cpp:221]   --->   Operation 64 'icmp' 'icmp_ln221' <Predicate = true> <Delay = 2.55> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.55> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 65 [1/1] (1.78ns)   --->   "%add_ln221 = add i5 %m_3, i5 1" [C:/Users/krish/darknet/hls/conv_layer.cpp:221]   --->   Operation 65 'add' 'add_ln221' <Predicate = true> <Delay = 1.78> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.78> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 66 [1/1] (0.00ns)   --->   "%br_ln221 = br i1 %icmp_ln221, void %VITIS_LOOP_226_5.loopexit.exitStub, void %for.inc.split" [C:/Users/krish/darknet/hls/conv_layer.cpp:221]   --->   Operation 66 'br' 'br_ln221' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 67 [1/1] (0.00ns)   --->   "%trunc_ln221 = trunc i5 %m_3" [C:/Users/krish/darknet/hls/conv_layer.cpp:221]   --->   Operation 67 'trunc' 'trunc_ln221' <Predicate = (icmp_ln221)> <Delay = 0.00>
+ST_1 : Operation 68 [1/1] (1.73ns)   --->   "%switch_ln224 = switch i4 %trunc_ln221, void %for.inc.split.arrayidx38.exit_crit_edge, i4 15, void %arrayidx38.case.15, i4 1, void %arrayidx38.case.1, i4 2, void %arrayidx38.case.2, i4 3, void %arrayidx38.case.3, i4 4, void %arrayidx38.case.4, i4 5, void %arrayidx38.case.5, i4 6, void %arrayidx38.case.6, i4 7, void %arrayidx38.case.7, i4 8, void %arrayidx38.case.8, i4 9, void %arrayidx38.case.9, i4 10, void %arrayidx38.case.10, i4 11, void %arrayidx38.case.11, i4 12, void %arrayidx38.case.12, i4 13, void %arrayidx38.case.13, i4 14, void %arrayidx38.case.14" [C:/Users/krish/darknet/hls/conv_layer.cpp:224]   --->   Operation 68 'switch' 'switch_ln224' <Predicate = (icmp_ln221)> <Delay = 1.73>
+ST_1 : Operation 69 [1/1] (1.58ns)   --->   "%store_ln221 = store i5 %add_ln221, i5 %m" [C:/Users/krish/darknet/hls/conv_layer.cpp:221]   --->   Operation 69 'store' 'store_ln221' <Predicate = (icmp_ln221)> <Delay = 1.58>
+ST_1 : Operation 70 [1/1] (0.00ns)   --->   "%br_ln221 = br void %for.inc" [C:/Users/krish/darknet/hls/conv_layer.cpp:221]   --->   Operation 70 'br' 'br_ln221' <Predicate = (icmp_ln221)> <Delay = 0.00>
+
+State 2 <SV = 1> <Delay = 5.84>
+ST_2 : Operation 71 [1/1] (0.00ns)   --->   "%gmem2_addr = getelementptr i64 %gmem2, i64 %sext_ln221_cast" [C:/Users/krish/darknet/hls/conv_layer.cpp:221]   --->   Operation 71 'getelementptr' 'gmem2_addr' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 72 [1/1] (0.00ns)   --->   "%specpipeline_ln223 = specpipeline void @_ssdm_op_SpecPipeline, i32 1, i32 0, i32 0, i32 0, void @empty_33" [C:/Users/krish/darknet/hls/conv_layer.cpp:223]   --->   Operation 72 'specpipeline' 'specpipeline_ln223' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 73 [1/1] (0.00ns)   --->   "%speclooptripcount_ln222 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 9, i64 16, i64 12" [C:/Users/krish/darknet/hls/conv_layer.cpp:222]   --->   Operation 73 'speclooptripcount' 'speclooptripcount_ln222' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 74 [1/1] (0.00ns)   --->   "%specloopname_ln221 = specloopname void @_ssdm_op_SpecLoopName, void @empty_24" [C:/Users/krish/darknet/hls/conv_layer.cpp:221]   --->   Operation 74 'specloopname' 'specloopname_ln221' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 75 [1/1] (5.84ns)   --->   "%bias_buf_16 = read i64 @_ssdm_op_Read.m_axi.p1i64, i64 %gmem2_addr" [C:/Users/krish/darknet/hls/conv_layer.cpp:224]   --->   Operation 75 'read' 'bias_buf_16' <Predicate = true> <Delay = 5.84> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+ST_2 : Operation 108 [1/1] (0.00ns)   --->   "%bias_buf_load = load i64 %bias_buf"   --->   Operation 108 'load' 'bias_buf_load' <Predicate = (!icmp_ln221)> <Delay = 0.00>
+ST_2 : Operation 109 [1/1] (0.00ns)   --->   "%bias_buf_1_load = load i64 %bias_buf_1"   --->   Operation 109 'load' 'bias_buf_1_load' <Predicate = (!icmp_ln221)> <Delay = 0.00>
+ST_2 : Operation 110 [1/1] (0.00ns)   --->   "%bias_buf_2_load = load i64 %bias_buf_2"   --->   Operation 110 'load' 'bias_buf_2_load' <Predicate = (!icmp_ln221)> <Delay = 0.00>
+ST_2 : Operation 111 [1/1] (0.00ns)   --->   "%bias_buf_3_load = load i64 %bias_buf_3"   --->   Operation 111 'load' 'bias_buf_3_load' <Predicate = (!icmp_ln221)> <Delay = 0.00>
+ST_2 : Operation 112 [1/1] (0.00ns)   --->   "%bias_buf_4_load = load i64 %bias_buf_4"   --->   Operation 112 'load' 'bias_buf_4_load' <Predicate = (!icmp_ln221)> <Delay = 0.00>
+ST_2 : Operation 113 [1/1] (0.00ns)   --->   "%bias_buf_5_load = load i64 %bias_buf_5"   --->   Operation 113 'load' 'bias_buf_5_load' <Predicate = (!icmp_ln221)> <Delay = 0.00>
+ST_2 : Operation 114 [1/1] (0.00ns)   --->   "%bias_buf_6_load = load i64 %bias_buf_6"   --->   Operation 114 'load' 'bias_buf_6_load' <Predicate = (!icmp_ln221)> <Delay = 0.00>
+ST_2 : Operation 115 [1/1] (0.00ns)   --->   "%bias_buf_7_load = load i64 %bias_buf_7"   --->   Operation 115 'load' 'bias_buf_7_load' <Predicate = (!icmp_ln221)> <Delay = 0.00>
+ST_2 : Operation 116 [1/1] (0.00ns)   --->   "%bias_buf_8_load = load i64 %bias_buf_8"   --->   Operation 116 'load' 'bias_buf_8_load' <Predicate = (!icmp_ln221)> <Delay = 0.00>
+ST_2 : Operation 117 [1/1] (0.00ns)   --->   "%bias_buf_9_load = load i64 %bias_buf_9"   --->   Operation 117 'load' 'bias_buf_9_load' <Predicate = (!icmp_ln221)> <Delay = 0.00>
+ST_2 : Operation 118 [1/1] (0.00ns)   --->   "%bias_buf_10_load = load i64 %bias_buf_10"   --->   Operation 118 'load' 'bias_buf_10_load' <Predicate = (!icmp_ln221)> <Delay = 0.00>
+ST_2 : Operation 119 [1/1] (0.00ns)   --->   "%bias_buf_11_load = load i64 %bias_buf_11"   --->   Operation 119 'load' 'bias_buf_11_load' <Predicate = (!icmp_ln221)> <Delay = 0.00>
+ST_2 : Operation 120 [1/1] (0.00ns)   --->   "%bias_buf_12_load = load i64 %bias_buf_12"   --->   Operation 120 'load' 'bias_buf_12_load' <Predicate = (!icmp_ln221)> <Delay = 0.00>
+ST_2 : Operation 121 [1/1] (0.00ns)   --->   "%bias_buf_13_load = load i64 %bias_buf_13"   --->   Operation 121 'load' 'bias_buf_13_load' <Predicate = (!icmp_ln221)> <Delay = 0.00>
+ST_2 : Operation 122 [1/1] (0.00ns)   --->   "%bias_buf_14_load = load i64 %bias_buf_14"   --->   Operation 122 'load' 'bias_buf_14_load' <Predicate = (!icmp_ln221)> <Delay = 0.00>
+ST_2 : Operation 123 [1/1] (0.00ns)   --->   "%bias_buf_15_load = load i64 %bias_buf_15"   --->   Operation 123 'load' 'bias_buf_15_load' <Predicate = (!icmp_ln221)> <Delay = 0.00>
+ST_2 : Operation 124 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i64P0A, i64 %bias_buf_79_out, i64 %bias_buf_15_load"   --->   Operation 124 'write' 'write_ln0' <Predicate = (!icmp_ln221)> <Delay = 0.00>
+ST_2 : Operation 125 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i64P0A, i64 %bias_buf_78_out, i64 %bias_buf_14_load"   --->   Operation 125 'write' 'write_ln0' <Predicate = (!icmp_ln221)> <Delay = 0.00>
+ST_2 : Operation 126 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i64P0A, i64 %bias_buf_77_out, i64 %bias_buf_13_load"   --->   Operation 126 'write' 'write_ln0' <Predicate = (!icmp_ln221)> <Delay = 0.00>
+ST_2 : Operation 127 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i64P0A, i64 %bias_buf_76_out, i64 %bias_buf_12_load"   --->   Operation 127 'write' 'write_ln0' <Predicate = (!icmp_ln221)> <Delay = 0.00>
+ST_2 : Operation 128 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i64P0A, i64 %bias_buf_75_out, i64 %bias_buf_11_load"   --->   Operation 128 'write' 'write_ln0' <Predicate = (!icmp_ln221)> <Delay = 0.00>
+ST_2 : Operation 129 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i64P0A, i64 %bias_buf_74_out, i64 %bias_buf_10_load"   --->   Operation 129 'write' 'write_ln0' <Predicate = (!icmp_ln221)> <Delay = 0.00>
+ST_2 : Operation 130 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i64P0A, i64 %bias_buf_73_out, i64 %bias_buf_9_load"   --->   Operation 130 'write' 'write_ln0' <Predicate = (!icmp_ln221)> <Delay = 0.00>
+ST_2 : Operation 131 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i64P0A, i64 %bias_buf_72_out, i64 %bias_buf_8_load"   --->   Operation 131 'write' 'write_ln0' <Predicate = (!icmp_ln221)> <Delay = 0.00>
+ST_2 : Operation 132 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i64P0A, i64 %bias_buf_71_out, i64 %bias_buf_7_load"   --->   Operation 132 'write' 'write_ln0' <Predicate = (!icmp_ln221)> <Delay = 0.00>
+ST_2 : Operation 133 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i64P0A, i64 %bias_buf_70_out, i64 %bias_buf_6_load"   --->   Operation 133 'write' 'write_ln0' <Predicate = (!icmp_ln221)> <Delay = 0.00>
+ST_2 : Operation 134 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i64P0A, i64 %bias_buf_69_out, i64 %bias_buf_5_load"   --->   Operation 134 'write' 'write_ln0' <Predicate = (!icmp_ln221)> <Delay = 0.00>
+ST_2 : Operation 135 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i64P0A, i64 %bias_buf_68_out, i64 %bias_buf_4_load"   --->   Operation 135 'write' 'write_ln0' <Predicate = (!icmp_ln221)> <Delay = 0.00>
+ST_2 : Operation 136 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i64P0A, i64 %bias_buf_67_out, i64 %bias_buf_3_load"   --->   Operation 136 'write' 'write_ln0' <Predicate = (!icmp_ln221)> <Delay = 0.00>
+ST_2 : Operation 137 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i64P0A, i64 %bias_buf_66_out, i64 %bias_buf_2_load"   --->   Operation 137 'write' 'write_ln0' <Predicate = (!icmp_ln221)> <Delay = 0.00>
+ST_2 : Operation 138 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i64P0A, i64 %bias_buf_65_out, i64 %bias_buf_1_load"   --->   Operation 138 'write' 'write_ln0' <Predicate = (!icmp_ln221)> <Delay = 0.00>
+ST_2 : Operation 139 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i64P0A, i64 %bias_buf_64_out, i64 %bias_buf_load"   --->   Operation 139 'write' 'write_ln0' <Predicate = (!icmp_ln221)> <Delay = 0.00>
+ST_2 : Operation 140 [1/1] (1.58ns)   --->   "%ret_ln0 = ret"   --->   Operation 140 'ret' 'ret_ln0' <Predicate = (!icmp_ln221)> <Delay = 1.58>
+
+State 3 <SV = 2> <Delay = 1.58>
+ST_3 : Operation 76 [1/1] (1.58ns)   --->   "%store_ln189 = store i64 %bias_buf_16, i64 %bias_buf_14" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 76 'store' 'store_ln189' <Predicate = (trunc_ln221 == 14)> <Delay = 1.58>
+ST_3 : Operation 77 [1/1] (0.00ns)   --->   "%br_ln224 = br void %arrayidx38.exit" [C:/Users/krish/darknet/hls/conv_layer.cpp:224]   --->   Operation 77 'br' 'br_ln224' <Predicate = (trunc_ln221 == 14)> <Delay = 0.00>
+ST_3 : Operation 78 [1/1] (1.58ns)   --->   "%store_ln189 = store i64 %bias_buf_16, i64 %bias_buf_13" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 78 'store' 'store_ln189' <Predicate = (trunc_ln221 == 13)> <Delay = 1.58>
+ST_3 : Operation 79 [1/1] (0.00ns)   --->   "%br_ln224 = br void %arrayidx38.exit" [C:/Users/krish/darknet/hls/conv_layer.cpp:224]   --->   Operation 79 'br' 'br_ln224' <Predicate = (trunc_ln221 == 13)> <Delay = 0.00>
+ST_3 : Operation 80 [1/1] (1.58ns)   --->   "%store_ln189 = store i64 %bias_buf_16, i64 %bias_buf_12" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 80 'store' 'store_ln189' <Predicate = (trunc_ln221 == 12)> <Delay = 1.58>
+ST_3 : Operation 81 [1/1] (0.00ns)   --->   "%br_ln224 = br void %arrayidx38.exit" [C:/Users/krish/darknet/hls/conv_layer.cpp:224]   --->   Operation 81 'br' 'br_ln224' <Predicate = (trunc_ln221 == 12)> <Delay = 0.00>
+ST_3 : Operation 82 [1/1] (1.58ns)   --->   "%store_ln189 = store i64 %bias_buf_16, i64 %bias_buf_11" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 82 'store' 'store_ln189' <Predicate = (trunc_ln221 == 11)> <Delay = 1.58>
+ST_3 : Operation 83 [1/1] (0.00ns)   --->   "%br_ln224 = br void %arrayidx38.exit" [C:/Users/krish/darknet/hls/conv_layer.cpp:224]   --->   Operation 83 'br' 'br_ln224' <Predicate = (trunc_ln221 == 11)> <Delay = 0.00>
+ST_3 : Operation 84 [1/1] (1.58ns)   --->   "%store_ln189 = store i64 %bias_buf_16, i64 %bias_buf_10" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 84 'store' 'store_ln189' <Predicate = (trunc_ln221 == 10)> <Delay = 1.58>
+ST_3 : Operation 85 [1/1] (0.00ns)   --->   "%br_ln224 = br void %arrayidx38.exit" [C:/Users/krish/darknet/hls/conv_layer.cpp:224]   --->   Operation 85 'br' 'br_ln224' <Predicate = (trunc_ln221 == 10)> <Delay = 0.00>
+ST_3 : Operation 86 [1/1] (1.58ns)   --->   "%store_ln189 = store i64 %bias_buf_16, i64 %bias_buf_9" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 86 'store' 'store_ln189' <Predicate = (trunc_ln221 == 9)> <Delay = 1.58>
+ST_3 : Operation 87 [1/1] (0.00ns)   --->   "%br_ln224 = br void %arrayidx38.exit" [C:/Users/krish/darknet/hls/conv_layer.cpp:224]   --->   Operation 87 'br' 'br_ln224' <Predicate = (trunc_ln221 == 9)> <Delay = 0.00>
+ST_3 : Operation 88 [1/1] (1.58ns)   --->   "%store_ln189 = store i64 %bias_buf_16, i64 %bias_buf_8" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 88 'store' 'store_ln189' <Predicate = (trunc_ln221 == 8)> <Delay = 1.58>
+ST_3 : Operation 89 [1/1] (0.00ns)   --->   "%br_ln224 = br void %arrayidx38.exit" [C:/Users/krish/darknet/hls/conv_layer.cpp:224]   --->   Operation 89 'br' 'br_ln224' <Predicate = (trunc_ln221 == 8)> <Delay = 0.00>
+ST_3 : Operation 90 [1/1] (1.58ns)   --->   "%store_ln189 = store i64 %bias_buf_16, i64 %bias_buf_7" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 90 'store' 'store_ln189' <Predicate = (trunc_ln221 == 7)> <Delay = 1.58>
+ST_3 : Operation 91 [1/1] (0.00ns)   --->   "%br_ln224 = br void %arrayidx38.exit" [C:/Users/krish/darknet/hls/conv_layer.cpp:224]   --->   Operation 91 'br' 'br_ln224' <Predicate = (trunc_ln221 == 7)> <Delay = 0.00>
+ST_3 : Operation 92 [1/1] (1.58ns)   --->   "%store_ln189 = store i64 %bias_buf_16, i64 %bias_buf_6" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 92 'store' 'store_ln189' <Predicate = (trunc_ln221 == 6)> <Delay = 1.58>
+ST_3 : Operation 93 [1/1] (0.00ns)   --->   "%br_ln224 = br void %arrayidx38.exit" [C:/Users/krish/darknet/hls/conv_layer.cpp:224]   --->   Operation 93 'br' 'br_ln224' <Predicate = (trunc_ln221 == 6)> <Delay = 0.00>
+ST_3 : Operation 94 [1/1] (1.58ns)   --->   "%store_ln189 = store i64 %bias_buf_16, i64 %bias_buf_5" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 94 'store' 'store_ln189' <Predicate = (trunc_ln221 == 5)> <Delay = 1.58>
+ST_3 : Operation 95 [1/1] (0.00ns)   --->   "%br_ln224 = br void %arrayidx38.exit" [C:/Users/krish/darknet/hls/conv_layer.cpp:224]   --->   Operation 95 'br' 'br_ln224' <Predicate = (trunc_ln221 == 5)> <Delay = 0.00>
+ST_3 : Operation 96 [1/1] (1.58ns)   --->   "%store_ln189 = store i64 %bias_buf_16, i64 %bias_buf_4" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 96 'store' 'store_ln189' <Predicate = (trunc_ln221 == 4)> <Delay = 1.58>
+ST_3 : Operation 97 [1/1] (0.00ns)   --->   "%br_ln224 = br void %arrayidx38.exit" [C:/Users/krish/darknet/hls/conv_layer.cpp:224]   --->   Operation 97 'br' 'br_ln224' <Predicate = (trunc_ln221 == 4)> <Delay = 0.00>
+ST_3 : Operation 98 [1/1] (1.58ns)   --->   "%store_ln189 = store i64 %bias_buf_16, i64 %bias_buf_3" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 98 'store' 'store_ln189' <Predicate = (trunc_ln221 == 3)> <Delay = 1.58>
+ST_3 : Operation 99 [1/1] (0.00ns)   --->   "%br_ln224 = br void %arrayidx38.exit" [C:/Users/krish/darknet/hls/conv_layer.cpp:224]   --->   Operation 99 'br' 'br_ln224' <Predicate = (trunc_ln221 == 3)> <Delay = 0.00>
+ST_3 : Operation 100 [1/1] (1.58ns)   --->   "%store_ln189 = store i64 %bias_buf_16, i64 %bias_buf_2" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 100 'store' 'store_ln189' <Predicate = (trunc_ln221 == 2)> <Delay = 1.58>
+ST_3 : Operation 101 [1/1] (0.00ns)   --->   "%br_ln224 = br void %arrayidx38.exit" [C:/Users/krish/darknet/hls/conv_layer.cpp:224]   --->   Operation 101 'br' 'br_ln224' <Predicate = (trunc_ln221 == 2)> <Delay = 0.00>
+ST_3 : Operation 102 [1/1] (1.58ns)   --->   "%store_ln189 = store i64 %bias_buf_16, i64 %bias_buf_1" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 102 'store' 'store_ln189' <Predicate = (trunc_ln221 == 1)> <Delay = 1.58>
+ST_3 : Operation 103 [1/1] (0.00ns)   --->   "%br_ln224 = br void %arrayidx38.exit" [C:/Users/krish/darknet/hls/conv_layer.cpp:224]   --->   Operation 103 'br' 'br_ln224' <Predicate = (trunc_ln221 == 1)> <Delay = 0.00>
+ST_3 : Operation 104 [1/1] (1.58ns)   --->   "%store_ln189 = store i64 %bias_buf_16, i64 %bias_buf_15" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 104 'store' 'store_ln189' <Predicate = (trunc_ln221 == 15)> <Delay = 1.58>
+ST_3 : Operation 105 [1/1] (0.00ns)   --->   "%br_ln224 = br void %arrayidx38.exit" [C:/Users/krish/darknet/hls/conv_layer.cpp:224]   --->   Operation 105 'br' 'br_ln224' <Predicate = (trunc_ln221 == 15)> <Delay = 0.00>
+ST_3 : Operation 106 [1/1] (1.58ns)   --->   "%store_ln189 = store i64 %bias_buf_16, i64 %bias_buf" [C:/Users/krish/darknet/hls/conv_layer.cpp:189]   --->   Operation 106 'store' 'store_ln189' <Predicate = (trunc_ln221 == 0)> <Delay = 1.58>
+ST_3 : Operation 107 [1/1] (0.00ns)   --->   "%br_ln224 = br void %arrayidx38.exit" [C:/Users/krish/darknet/hls/conv_layer.cpp:224]   --->   Operation 107 'br' 'br_ln224' <Predicate = (trunc_ln221 == 0)> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Timing violations
+============================================================
+Target clock period: 8.000ns, clock uncertainty: 2.160ns.
+
+ <State 1>: 5.728ns
+The critical path consists of the following:
+	'store' operation 0 bit ('store_ln221', C:/Users/krish/darknet/hls/conv_layer.cpp:221) of constant 0 on local variable 'm', C:/Users/krish/darknet/hls/conv_layer.cpp:221 [89]  (1.588 ns)
+	'load' operation 5 bit ('m', C:/Users/krish/darknet/hls/conv_layer.cpp:221) on local variable 'm', C:/Users/krish/darknet/hls/conv_layer.cpp:221 [92]  (0.000 ns)
+	'icmp' operation 1 bit ('icmp_ln221', C:/Users/krish/darknet/hls/conv_layer.cpp:221) [95]  (2.552 ns)
+	'store' operation 0 bit ('store_ln221', C:/Users/krish/darknet/hls/conv_layer.cpp:221) of variable 'add_ln221', C:/Users/krish/darknet/hls/conv_layer.cpp:221 on local variable 'm', C:/Users/krish/darknet/hls/conv_layer.cpp:221 [155]  (1.588 ns)
+
+ <State 2>: 5.840ns
+The critical path consists of the following:
+	'getelementptr' operation 64 bit ('gmem2_addr', C:/Users/krish/darknet/hls/conv_layer.cpp:221) [99]  (0.000 ns)
+	bus read operation ('bias_buf', C:/Users/krish/darknet/hls/conv_layer.cpp:224) on port 'gmem2' (C:/Users/krish/darknet/hls/conv_layer.cpp:224) [104]  (5.840 ns)
+
+ <State 3>: 1.588ns
+The critical path consists of the following:
+	'store' operation 0 bit ('store_ln189', C:/Users/krish/darknet/hls/conv_layer.cpp:189) of variable 'bias_buf', C:/Users/krish/darknet/hls/conv_layer.cpp:224 on local variable 'bias_buf', C:/Users/krish/darknet/hls/conv_layer.cpp:189 [128]  (1.588 ns)
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+N/A
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+  - Chain level:
+	State 1
+	State 2
+	State 3
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+N/A

@@ -1,0 +1,226 @@
+<ENTRY>
+{
+ "thisFile": "C:/Users\\krish\\FPGA\\conv_layer\\conv_layer\\conv_layer.hlsrun_cosim_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "11/17/26 23:19:11",
+ "timestampMillis": "1794937751484",
+ "buildStep": {
+  "cmdId": "22005c48-3fd1-4291-9e8b-e3cedc66fbca",
+  "name": "vitis-run",
+  "logFile": "C:/Users\\krish\\FPGA\\conv_layer\\conv_layer\\logs\\conv_layer.steps.log",
+  "commandLine": "D:/xilinx/2025.1/Vitis/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --cosim --config C:\\Users\\krish\\FPGA\\conv_layer\\hls_config.cfg --work_dir conv_layer ",
+  "args": [
+   "--mode",
+   "hls",
+   "--cosim",
+   "--config",
+   "C:\\Users\\krish\\FPGA\\conv_layer\\hls_config.cfg",
+   "--work_dir",
+   "conv_layer"
+  ],
+  "iniFiles": [],
+  "cwd": "C:\\Users\\krish\\FPGA\\conv_layer"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/17/26 23:19:11",
+ "timestampMillis": "1794937751485",
+ "status": {
+  "cmdId": "22005c48-3fd1-4291-9e8b-e3cedc66fbca",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "11/17/26 23:19:18",
+ "timestampMillis": "1794937758058",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_RTL_COSIM",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "conv_layer",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Users\\krish\\darknet\\hls\\conv_layer.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.1"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "11/17/26 23:19:18",
+ "timestampMillis": "1794937758060",
+ "buildStep": {
+  "cmdId": "190b8e50-1bd2-4f98-a66e-94a3fb86067d",
+  "name": "",
+  "logFile": "C:/Users\\krish\\FPGA\\conv_layer\\conv_layer\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Users\\krish\\FPGA\\conv_layer"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/17/26 23:19:18",
+ "timestampMillis": "1794937758061",
+ "status": {
+  "cmdId": "190b8e50-1bd2-4f98-a66e-94a3fb86067d",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/17/26 23:19:18",
+ "timestampMillis": "1794937758061",
+ "report": {
+  "path": "C:/Users\\krish\\FPGA\\conv_layer\\conv_layer\\hls\\sim\\report\\conv_layer_cosim.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "HLS_COSIMULATION",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/17/26 23:19:18",
+ "timestampMillis": "1794937758062",
+ "report": {
+  "path": "C:/Users\\krish\\FPGA\\conv_layer\\conv_layer\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_DATAFLOW",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/17/26 23:19:18",
+ "timestampMillis": "1794937758063",
+ "report": {
+  "path": "C:/Users\\krish\\FPGA\\conv_layer\\conv_layer\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_FUNCTION_CALL_GRAPH_COSIM",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/17/26 23:19:18",
+ "timestampMillis": "1794937758063",
+ "report": {
+  "path": "C:/Users\\krish\\FPGA\\conv_layer\\conv_layer\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_TIMELINE_TRACE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/17/26 23:19:18",
+ "timestampMillis": "1794937758064",
+ "report": {
+  "path": "C:/Users\\krish\\FPGA\\conv_layer\\conv_layer\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_WAVE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/17/26 23:21:16",
+ "timestampMillis": "1794937876068",
+ "status": {
+  "cmdId": "190b8e50-1bd2-4f98-a66e-94a3fb86067d",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/17/26 23:21:16",
+ "timestampMillis": "1794937876290",
+ "status": {
+  "cmdId": "22005c48-3fd1-4291-9e8b-e3cedc66fbca",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/17/26 23:21:16",
+ "timestampMillis": "1794937876293",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/17/26 23:21:16",
+ "timestampMillis": "1794937876293",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

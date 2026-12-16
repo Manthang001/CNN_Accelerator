@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Tue Nov 17 23:26:58 2026
+# Process ID         : 5456
+# Current directory  : C:/Users/krish/FPGA/conv_layer/conv_layer/hls/impl/ip
+# Command line       : vivado.exe -notrace -mode batch -source run_ippack.tcl
+# Log file           : C:/Users/krish/FPGA/conv_layer/conv_layer/hls/impl/ip/vivado.log
+# Journal file       : C:/Users/krish/FPGA/conv_layer/conv_layer/hls/impl/ip\vivado.jou
+# Running On         : KRISH
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26300
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-1360P
+# CPU Frequency      : 2611 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 16
+# Host memory        : 16849 MB
+# Swap memory        : 7485 MB
+# Total Virtual      : 24334 MB
+# Available Virtual  : 1271 MB
+#-----------------------------------------------------------
+source run_ippack.tcl -notrace

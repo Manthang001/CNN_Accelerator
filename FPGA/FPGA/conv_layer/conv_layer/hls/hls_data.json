@@ -1,0 +1,3262 @@
+{
+  "Top": "conv_layer",
+  "RtlTop": "conv_layer",
+  "RtlPrefix": "",
+  "RtlSubPrefix": "conv_layer_",
+  "SourceLanguage": "cpp",
+  "HostMachineBits": "64",
+  "FunctionProtocol": "ap_ctrl_hs",
+  "ResetStyle": "control",
+  "Target": {
+    "Family": "zynq",
+    "Device": "xc7z020",
+    "Package": "-clg400",
+    "Speed": "-1",
+    "Triple": "fpga64-xilinx-none"
+  },
+  "Args": {
+    "in": {
+      "index": "0",
+      "direction": "in",
+      "srcType": "short const *",
+      "srcSize": "16",
+      "hwRefs": [
+        {
+          "type": "interface",
+          "interface": "m_axi_gmem0",
+          "name": "",
+          "usage": "data",
+          "direction": "in"
+        },
+        {
+          "type": "register",
+          "interface": "s_axi_control",
+          "name": "in_r_1",
+          "usage": "address",
+          "direction": "in"
+        },
+        {
+          "type": "register",
+          "interface": "s_axi_control",
+          "name": "in_r_2",
+          "usage": "address",
+          "direction": "in"
+        }
+      ]
+    },
+    "weights": {
+      "index": "1",
+      "direction": "in",
+      "srcType": "short const *",
+      "srcSize": "16",
+      "hwRefs": [
+        {
+          "type": "interface",
+          "interface": "m_axi_gmem1",
+          "name": "",
+          "usage": "data",
+          "direction": "in"
+        },
+        {
+          "type": "register",
+          "interface": "s_axi_control",
+          "name": "weights_1",
+          "usage": "address",
+          "direction": "in"
+        },
+        {
+          "type": "register",
+          "interface": "s_axi_control",
+          "name": "weights_2",
+          "usage": "address",
+          "direction": "in"
+        }
+      ]
+    },
+    "bias": {
+      "index": "2",
+      "direction": "in",
+      "srcType": "long long int const *",
+      "srcSize": "64",
+      "hwRefs": [
+        {
+          "type": "interface",
+          "interface": "m_axi_gmem2",
+          "name": "",
+          "usage": "data",
+          "direction": "in"
+        },
+        {
+          "type": "register",
+          "interface": "s_axi_control",
+          "name": "bias_1",
+          "usage": "address",
+          "direction": "in"
+        },
+        {
+          "type": "register",
+          "interface": "s_axi_control",
+          "name": "bias_2",
+          "usage": "address",
+          "direction": "in"
+        }
+      ]
+    },
+    "out": {
+      "index": "3",
+      "direction": "out",
+      "srcType": "short*",
+      "srcSize": "16",
+      "hwRefs": [
+        {
+          "type": "interface",
+          "interface": "m_axi_gmem3",
+          "name": "",
+          "usage": "data",
+          "direction": "out"
+        },
+        {
+          "type": "register",
+          "interface": "s_axi_control",
+          "name": "out_r_1",
+          "usage": "address",
+          "direction": "in"
+        },
+        {
+          "type": "register",
+          "interface": "s_axi_control",
+          "name": "out_r_2",
+          "usage": "address",
+          "direction": "in"
+        }
+      ]
+    },
+    "C": {
+      "index": "4",
+      "direction": "in",
+      "srcType": "int",
+      "srcSize": "32",
+      "hwRefs": [{
+          "type": "register",
+          "interface": "s_axi_control",
+          "name": "C",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "M": {
+      "index": "5",
+      "direction": "in",
+      "srcType": "int",
+      "srcSize": "32",
+      "hwRefs": [{
+          "type": "register",
+          "interface": "s_axi_control",
+          "name": "M",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "H": {
+      "index": "6",
+      "direction": "in",
+      "srcType": "int",
+      "srcSize": "32",
+      "hwRefs": [{
+          "type": "register",
+          "interface": "s_axi_control",
+          "name": "H",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "W": {
+      "index": "7",
+      "direction": "in",
+      "srcType": "int",
+      "srcSize": "32",
+      "hwRefs": [{
+          "type": "register",
+          "interface": "s_axi_control",
+          "name": "W",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "K": {
+      "index": "8",
+      "direction": "in",
+      "srcType": "int",
+      "srcSize": "32",
+      "hwRefs": [{
+          "type": "register",
+          "interface": "s_axi_control",
+          "name": "K",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "pad": {
+      "index": "9",
+      "direction": "in",
+      "srcType": "int",
+      "srcSize": "32",
+      "hwRefs": [{
+          "type": "register",
+          "interface": "s_axi_control",
+          "name": "pad",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "shift": {
+      "index": "10",
+      "direction": "in",
+      "srcType": "int",
+      "srcSize": "32",
+      "hwRefs": [{
+          "type": "register",
+          "interface": "s_axi_control",
+          "name": "shift",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "leaky": {
+      "index": "11",
+      "direction": "in",
+      "srcType": "int",
+      "srcSize": "32",
+      "hwRefs": [{
+          "type": "register",
+          "interface": "s_axi_control",
+          "name": "leaky",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "pool": {
+      "index": "12",
+      "direction": "in",
+      "srcType": "int",
+      "srcSize": "32",
+      "hwRefs": [{
+          "type": "register",
+          "interface": "s_axi_control",
+          "name": "pool",
+          "usage": "data",
+          "direction": "in"
+        }]
+    }
+  },
+  "HlsSolution": {
+    "FlowTarget": "vivado",
+    "ConfigTcl": [
+      "config_cosim -argv=tiny",
+      "config_csim -argv=tiny",
+      "config_export -description {YOLOv2 conv layer accelerator, 16x4 MAC, int16}",
+      "config_export -display_name {YOLOv2 Conv Layer}",
+      "config_export -version=1.0",
+      "config_export -format=ip_catalog",
+      "config_export -flow=none",
+      "config_sim -O=1"
+    ],
+    "ProfileOption": "0",
+    "ProfileType": "none",
+    "KernelName": "conv_layer"
+  },
+  "ClockInfo": {
+    "ClockName": "ap_clk",
+    "ClockPeriod": "8",
+    "Uncertainty": "2.16",
+    "IsCombinational": "0",
+    "II": "14 ~ 25929173093",
+    "Latency": "13"
+  },
+  "Xdc": {"OocClocks": ["create_clock -name ap_clk -period 8.000 [get_ports ap_clk]"]},
+  "Ipx": {
+    "Vendor": "xilinx.com",
+    "Library": "hls",
+    "Name": "conv_layer",
+    "Version": "1.0",
+    "DisplayName": "YOLOv2 Conv Layer",
+    "Revision": "2114878406",
+    "Description": "YOLOv2 conv layer accelerator, 16x4 MAC, int16",
+    "Taxonomy": "\/VITIS_HLS_IP",
+    "AutoFamilySupport": "",
+    "ZipFile": "xilinx_com_hls_conv_layer_1_0.zip"
+  },
+  "Files": {
+    "CSource": ["..\/..\/..\/..\/darknet\/hls\/conv_layer.cpp"],
+    "TestBench": ["..\/..\/..\/..\/darknet\/hls\/tb_conv.cpp"],
+    "Vhdl": [
+      "impl\/vhdl\/conv_layer_compute_tile.vhd",
+      "impl\/vhdl\/conv_layer_compute_tile_Pipeline_VITIS_LOOP_140_1_VITIS_LOOP_142_2_VITIS_LOOP_144_3_VITIS_L.vhd",
+      "impl\/vhdl\/conv_layer_control_s_axi.vhd",
+      "impl\/vhdl\/conv_layer_conv_layer_Pipeline_VITIS_LOOP_221_4.vhd",
+      "impl\/vhdl\/conv_layer_conv_layer_Pipeline_VITIS_LOOP_226_5_VITIS_LOOP_227_6.vhd",
+      "impl\/vhdl\/conv_layer_conv_layer_Pipeline_VITIS_LOOP_260_9_VITIS_LOOP_261_10_VITIS_LOOP_263_11.vhd",
+      "impl\/vhdl\/conv_layer_conv_layer_Pipeline_VITIS_LOOP_273_12_VITIS_LOOP_274_13_VITIS_LOOP_276_14.vhd",
+      "impl\/vhdl\/conv_layer_conv_layer_short_const_short_const_long_long_const_short_int_int_int_15_RAM_AdEe.vhd",
+      "impl\/vhdl\/conv_layer_flow_control_loop_pipe_sequential_init.vhd",
+      "impl\/vhdl\/conv_layer_gmem0_m_axi.vhd",
+      "impl\/vhdl\/conv_layer_gmem1_m_axi.vhd",
+      "impl\/vhdl\/conv_layer_gmem2_m_axi.vhd",
+      "impl\/vhdl\/conv_layer_gmem3_m_axi.vhd",
+      "impl\/vhdl\/conv_layer_load_tile.vhd",
+      "impl\/vhdl\/conv_layer_load_tile_Outline_VITIS_LOOP_45_1.vhd",
+      "impl\/vhdl\/conv_layer_load_tile_Outline_VITIS_LOOP_109_10.vhd",
+      "impl\/vhdl\/conv_layer_load_tile_Pipeline_VITIS_LOOP_50_2.vhd",
+      "impl\/vhdl\/conv_layer_load_tile_Pipeline_VITIS_LOOP_57_3.vhd",
+      "impl\/vhdl\/conv_layer_load_tile_Pipeline_VITIS_LOOP_63_4.vhd",
+      "impl\/vhdl\/conv_layer_load_tile_Pipeline_VITIS_LOOP_80_6.vhd",
+      "impl\/vhdl\/conv_layer_load_tile_Pipeline_VITIS_LOOP_85_7.vhd",
+      "impl\/vhdl\/conv_layer_load_tile_Pipeline_VITIS_LOOP_89_8.vhd",
+      "impl\/vhdl\/conv_layer_load_tile_Pipeline_VITIS_LOOP_94_9.vhd",
+      "impl\/vhdl\/conv_layer_load_tile_Pipeline_VITIS_LOOP_113_11.vhd",
+      "impl\/vhdl\/conv_layer_load_tile_Pipeline_VITIS_LOOP_119_12_VITIS_LOOP_121_13_VITIS_LOOP_122_14.vhd",
+      "impl\/vhdl\/conv_layer_mac_muladd_5ns_4ns_4ns_9_4_1.vhd",
+      "impl\/vhdl\/conv_layer_mac_muladd_5ns_4ns_9ns_9_4_1.vhd",
+      "impl\/vhdl\/conv_layer_mac_muladd_9s_4ns_9ns_9_4_1.vhd",
+      "impl\/vhdl\/conv_layer_mac_muladd_16s_16s_32s_33_4_1.vhd",
+      "impl\/vhdl\/conv_layer_mac_muladd_16s_16s_33s_33_4_1.vhd",
+      "impl\/vhdl\/conv_layer_mac_muladd_16s_16s_48s_48_4_1.vhd",
+      "impl\/vhdl\/conv_layer_mul_2ns_32ns_34_3_1.vhd",
+      "impl\/vhdl\/conv_layer_mul_16s_16s_32_1_1.vhd",
+      "impl\/vhdl\/conv_layer_mul_30ns_30ns_60_3_1.vhd",
+      "impl\/vhdl\/conv_layer_mul_31ns_31ns_62_3_1.vhd",
+      "impl\/vhdl\/conv_layer_mul_31ns_32ns_63_3_1.vhd",
+      "impl\/vhdl\/conv_layer_mul_31ns_94ns_125_5_1.vhd",
+      "impl\/vhdl\/conv_layer_mul_32ns_62ns_94_5_1.vhd",
+      "impl\/vhdl\/conv_layer_mul_32s_32s_32_3_1.vhd",
+      "impl\/vhdl\/conv_layer_mul_60ns_32ns_63_5_1.vhd",
+      "impl\/vhdl\/conv_layer_mul_63s_32ns_63_5_1.vhd",
+      "impl\/vhdl\/conv_layer_p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_0_0_RAM_AUTO_1R1W.vhd",
+      "impl\/vhdl\/conv_layer_p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_0_0_RAM_AUTO_1R1W.vhd",
+      "impl\/vhdl\/conv_layer_sparsemux_33_4_48_1_1.vhd",
+      "impl\/vhdl\/conv_layer.vhd"
+    ],
+    "Verilog": [
+      "impl\/verilog\/conv_layer_compute_tile.v",
+      "impl\/verilog\/conv_layer_compute_tile_Pipeline_VITIS_LOOP_140_1_VITIS_LOOP_142_2_VITIS_LOOP_144_3_VITIS_L.v",
+      "impl\/verilog\/conv_layer_control_s_axi.v",
+      "impl\/verilog\/conv_layer_conv_layer_Pipeline_VITIS_LOOP_221_4.v",
+      "impl\/verilog\/conv_layer_conv_layer_Pipeline_VITIS_LOOP_226_5_VITIS_LOOP_227_6.v",
+      "impl\/verilog\/conv_layer_conv_layer_Pipeline_VITIS_LOOP_260_9_VITIS_LOOP_261_10_VITIS_LOOP_263_11.v",
+      "impl\/verilog\/conv_layer_conv_layer_Pipeline_VITIS_LOOP_273_12_VITIS_LOOP_274_13_VITIS_LOOP_276_14.v",
+      "impl\/verilog\/conv_layer_conv_layer_short_const_short_const_long_long_const_short_int_int_int_15_RAM_AdEe.dat",
+      "impl\/verilog\/conv_layer_conv_layer_short_const_short_const_long_long_const_short_int_int_int_15_RAM_AdEe.v",
+      "impl\/verilog\/conv_layer_flow_control_loop_pipe_sequential_init.v",
+      "impl\/verilog\/conv_layer_gmem0_m_axi.v",
+      "impl\/verilog\/conv_layer_gmem1_m_axi.v",
+      "impl\/verilog\/conv_layer_gmem2_m_axi.v",
+      "impl\/verilog\/conv_layer_gmem3_m_axi.v",
+      "impl\/verilog\/conv_layer_load_tile.v",
+      "impl\/verilog\/conv_layer_load_tile_Outline_VITIS_LOOP_45_1.v",
+      "impl\/verilog\/conv_layer_load_tile_Outline_VITIS_LOOP_109_10.v",
+      "impl\/verilog\/conv_layer_load_tile_Pipeline_VITIS_LOOP_50_2.v",
+      "impl\/verilog\/conv_layer_load_tile_Pipeline_VITIS_LOOP_57_3.v",
+      "impl\/verilog\/conv_layer_load_tile_Pipeline_VITIS_LOOP_63_4.v",
+      "impl\/verilog\/conv_layer_load_tile_Pipeline_VITIS_LOOP_80_6.v",
+      "impl\/verilog\/conv_layer_load_tile_Pipeline_VITIS_LOOP_85_7.v",
+      "impl\/verilog\/conv_layer_load_tile_Pipeline_VITIS_LOOP_89_8.v",
+      "impl\/verilog\/conv_layer_load_tile_Pipeline_VITIS_LOOP_94_9.v",
+      "impl\/verilog\/conv_layer_load_tile_Pipeline_VITIS_LOOP_113_11.v",
+      "impl\/verilog\/conv_layer_load_tile_Pipeline_VITIS_LOOP_119_12_VITIS_LOOP_121_13_VITIS_LOOP_122_14.v",
+      "impl\/verilog\/conv_layer_mac_muladd_5ns_4ns_4ns_9_4_1.v",
+      "impl\/verilog\/conv_layer_mac_muladd_5ns_4ns_9ns_9_4_1.v",
+      "impl\/verilog\/conv_layer_mac_muladd_9s_4ns_9ns_9_4_1.v",
+      "impl\/verilog\/conv_layer_mac_muladd_16s_16s_32s_33_4_1.v",
+      "impl\/verilog\/conv_layer_mac_muladd_16s_16s_33s_33_4_1.v",
+      "impl\/verilog\/conv_layer_mac_muladd_16s_16s_48s_48_4_1.v",
+      "impl\/verilog\/conv_layer_mul_2ns_32ns_34_3_1.v",
+      "impl\/verilog\/conv_layer_mul_16s_16s_32_1_1.v",
+      "impl\/verilog\/conv_layer_mul_30ns_30ns_60_3_1.v",
+      "impl\/verilog\/conv_layer_mul_31ns_31ns_62_3_1.v",
+      "impl\/verilog\/conv_layer_mul_31ns_32ns_63_3_1.v",
+      "impl\/verilog\/conv_layer_mul_31ns_94ns_125_5_1.v",
+      "impl\/verilog\/conv_layer_mul_32ns_62ns_94_5_1.v",
+      "impl\/verilog\/conv_layer_mul_32s_32s_32_3_1.v",
+      "impl\/verilog\/conv_layer_mul_60ns_32ns_63_5_1.v",
+      "impl\/verilog\/conv_layer_mul_63s_32ns_63_5_1.v",
+      "impl\/verilog\/conv_layer_p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_0_0_RAM_AUTO_1R1W.dat",
+      "impl\/verilog\/conv_layer_p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_0_0_RAM_AUTO_1R1W.v",
+      "impl\/verilog\/conv_layer_p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_0_0_RAM_AUTO_1R1W.dat",
+      "impl\/verilog\/conv_layer_p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_0_0_RAM_AUTO_1R1W.v",
+      "impl\/verilog\/conv_layer_sparsemux_33_4_48_1_1.v",
+      "impl\/verilog\/conv_layer.v"
+    ],
+    "SwDriver": [
+      "impl\/misc\/drivers\/conv_layer_v1_0\/data\/conv_layer.mdd",
+      "impl\/misc\/drivers\/conv_layer_v1_0\/data\/conv_layer.tcl",
+      "impl\/misc\/drivers\/conv_layer_v1_0\/data\/conv_layer.yaml",
+      "impl\/misc\/drivers\/conv_layer_v1_0\/src\/CMakeLists.txt",
+      "impl\/misc\/drivers\/conv_layer_v1_0\/src\/Makefile",
+      "impl\/misc\/drivers\/conv_layer_v1_0\/src\/xconv_layer.c",
+      "impl\/misc\/drivers\/conv_layer_v1_0\/src\/xconv_layer.h",
+      "impl\/misc\/drivers\/conv_layer_v1_0\/src\/xconv_layer_hw.h",
+      "impl\/misc\/drivers\/conv_layer_v1_0\/src\/xconv_layer_linux.c",
+      "impl\/misc\/drivers\/conv_layer_v1_0\/src\/xconv_layer_sinit.c"
+    ],
+    "IpMisc": ["impl\/misc\/logo.png"],
+    "CsynthXml": "syn\/report\/csynth.xml",
+    "DebugDir": ".debug",
+    "KernelXml": ".autopilot\/db\/kernel.internal.xml",
+    "Xo": "",
+    "XoHlsDir": "",
+    "ProtoInst": [".debug\/conv_layer.protoinst"]
+  },
+  "SubcoreInfo": {
+    "HasXpmMemory": false,
+    "HasClockedDsp": false,
+    "Ip": [
+      
+    ]
+  },
+  "Interfaces": {
+    "s_axi_control": {
+      "type": "axi4lite",
+      "busTypeName": "aximm",
+      "mode": "slave",
+      "dataWidth": "32",
+      "addrWidth": "8",
+      "portPrefix": "s_axi_control_",
+      "paramPrefix": "C_S_AXI_CONTROL_",
+      "offsetMasterName": "m_axi_gmem3",
+      "ports": [
+        "s_axi_control_ARADDR",
+        "s_axi_control_ARREADY",
+        "s_axi_control_ARVALID",
+        "s_axi_control_AWADDR",
+        "s_axi_control_AWREADY",
+        "s_axi_control_AWVALID",
+        "s_axi_control_BREADY",
+        "s_axi_control_BRESP",
+        "s_axi_control_BVALID",
+        "s_axi_control_RDATA",
+        "s_axi_control_RREADY",
+        "s_axi_control_RRESP",
+        "s_axi_control_RVALID",
+        "s_axi_control_WDATA",
+        "s_axi_control_WREADY",
+        "s_axi_control_WSTRB",
+        "s_axi_control_WVALID"
+      ],
+      "registers": [
+        {
+          "offset": "0x00",
+          "name": "CTRL",
+          "access": "RW",
+          "description": "Control signals",
+          "range": "32",
+          "fields": [
+            {
+              "offset": "0",
+              "width": "1",
+              "name": "AP_START",
+              "access": "RW",
+              "description": "Control signal Register for 'ap_start'."
+            },
+            {
+              "offset": "1",
+              "width": "1",
+              "name": "AP_DONE",
+              "access": "R",
+              "description": "Control signal Register for 'ap_done'."
+            },
+            {
+              "offset": "2",
+              "width": "1",
+              "name": "AP_IDLE",
+              "access": "R",
+              "description": "Control signal Register for 'ap_idle'."
+            },
+            {
+              "offset": "3",
+              "width": "1",
+              "name": "AP_READY",
+              "access": "R",
+              "description": "Control signal Register for 'ap_ready'."
+            },
+            {
+              "offset": "4",
+              "width": "3",
+              "name": "RESERVED_1",
+              "access": "R",
+              "description": "Reserved.  0s on read."
+            },
+            {
+              "offset": "7",
+              "width": "1",
+              "name": "AUTO_RESTART",
+              "access": "RW",
+              "description": "Control signal Register for 'auto_restart'."
+            },
+            {
+              "offset": "8",
+              "width": "1",
+              "name": "RESERVED_2",
+              "access": "R",
+              "description": "Reserved.  0s on read."
+            },
+            {
+              "offset": "9",
+              "width": "1",
+              "name": "INTERRUPT",
+              "access": "R",
+              "description": "Control signal Register for 'interrupt'."
+            },
+            {
+              "offset": "10",
+              "width": "22",
+              "name": "RESERVED_3",
+              "access": "R",
+              "description": "Reserved.  0s on read."
+            }
+          ]
+        },
+        {
+          "offset": "0x04",
+          "name": "GIER",
+          "access": "RW",
+          "description": "Global Interrupt Enable Register",
+          "range": "32",
+          "fields": [
+            {
+              "offset": "0",
+              "width": "1",
+              "name": "Enable",
+              "access": "RW",
+              "description": "Master enable for the device interrupt output to the system interrupt controller: 0 = Disabled, 1 = Enabled"
+            },
+            {
+              "offset": "1",
+              "width": "31",
+              "name": "RESERVED",
+              "access": "R",
+              "description": "Reserved.  0s on read."
+            }
+          ]
+        },
+        {
+          "offset": "0x08",
+          "name": "IP_IER",
+          "access": "RW",
+          "description": "IP Interrupt Enable Register",
+          "range": "32",
+          "fields": [
+            {
+              "offset": "0",
+              "width": "1",
+              "name": "CHAN0_INT_EN",
+              "access": "RW",
+              "description": "Enable Channel 0 (ap_done) Interrupt.  0 = Disabled, 1 = Enabled."
+            },
+            {
+              "offset": "1",
+              "width": "1",
+              "name": "CHAN1_INT_EN",
+              "access": "RW",
+              "description": "Enable Channel 1 (ap_ready) Interrupt.  0 = Disabled, 1 = Enabled."
+            },
+            {
+              "offset": "2",
+              "width": "30",
+              "name": "RESERVED_0",
+              "access": "R",
+              "description": "Reserved.  0s on read."
+            }
+          ]
+        },
+        {
+          "offset": "0x0c",
+          "name": "IP_ISR",
+          "access": "RW",
+          "description": "IP Interrupt Status Register",
+          "range": "32",
+          "fields": [
+            {
+              "offset": "0",
+              "width": "1",
+              "name": "CHAN0_INT_ST",
+              "access": "RTOW",
+              "description": "Channel 0 (ap_done) Interrupt Status. 0 = No Channel 0 interrupt, 1 = Channel 0 interrupt."
+            },
+            {
+              "offset": "1",
+              "width": "1",
+              "name": "CHAN1_INT_ST",
+              "access": "RTOW",
+              "description": "Channel 1 (ap_ready) Interrupt Status. 0 = No Channel 1 interrupt, 1 = Channel 1 interrupt."
+            },
+            {
+              "offset": "2",
+              "width": "30",
+              "name": "RESERVED_0",
+              "access": "R",
+              "description": "Reserved.  0s on read."
+            }
+          ]
+        },
+        {
+          "offset": "0x10",
+          "name": "in_r_1",
+          "access": "W",
+          "description": "Data signal of in_r",
+          "range": "32",
+          "fields": [{
+              "offset": "0",
+              "width": "32",
+              "name": "in_r",
+              "access": "W",
+              "description": "Bit 31 to 0 of in_r"
+            }]
+        },
+        {
+          "offset": "0x14",
+          "name": "in_r_2",
+          "access": "W",
+          "description": "Data signal of in_r",
+          "range": "32",
+          "fields": [{
+              "offset": "0",
+              "width": "32",
+              "name": "in_r",
+              "access": "W",
+              "description": "Bit 63 to 32 of in_r"
+            }]
+        },
+        {
+          "offset": "0x1c",
+          "name": "weights_1",
+          "access": "W",
+          "description": "Data signal of weights",
+          "range": "32",
+          "fields": [{
+              "offset": "0",
+              "width": "32",
+              "name": "weights",
+              "access": "W",
+              "description": "Bit 31 to 0 of weights"
+            }]
+        },
+        {
+          "offset": "0x20",
+          "name": "weights_2",
+          "access": "W",
+          "description": "Data signal of weights",
+          "range": "32",
+          "fields": [{
+              "offset": "0",
+              "width": "32",
+              "name": "weights",
+              "access": "W",
+              "description": "Bit 63 to 32 of weights"
+            }]
+        },
+        {
+          "offset": "0x28",
+          "name": "bias_1",
+          "access": "W",
+          "description": "Data signal of bias",
+          "range": "32",
+          "fields": [{
+              "offset": "0",
+              "width": "32",
+              "name": "bias",
+              "access": "W",
+              "description": "Bit 31 to 0 of bias"
+            }]
+        },
+        {
+          "offset": "0x2c",
+          "name": "bias_2",
+          "access": "W",
+          "description": "Data signal of bias",
+          "range": "32",
+          "fields": [{
+              "offset": "0",
+              "width": "32",
+              "name": "bias",
+              "access": "W",
+              "description": "Bit 63 to 32 of bias"
+            }]
+        },
+        {
+          "offset": "0x34",
+          "name": "out_r_1",
+          "access": "W",
+          "description": "Data signal of out_r",
+          "range": "32",
+          "fields": [{
+              "offset": "0",
+              "width": "32",
+              "name": "out_r",
+              "access": "W",
+              "description": "Bit 31 to 0 of out_r"
+            }]
+        },
+        {
+          "offset": "0x38",
+          "name": "out_r_2",
+          "access": "W",
+          "description": "Data signal of out_r",
+          "range": "32",
+          "fields": [{
+              "offset": "0",
+              "width": "32",
+              "name": "out_r",
+              "access": "W",
+              "description": "Bit 63 to 32 of out_r"
+            }]
+        },
+        {
+          "offset": "0x40",
+          "name": "C",
+          "access": "W",
+          "description": "Data signal of C",
+          "range": "32",
+          "fields": [{
+              "offset": "0",
+              "width": "32",
+              "name": "C",
+              "access": "W",
+              "description": "Bit 31 to 0 of C"
+            }]
+        },
+        {
+          "offset": "0x48",
+          "name": "M",
+          "access": "W",
+          "description": "Data signal of M",
+          "range": "32",
+          "fields": [{
+              "offset": "0",
+              "width": "32",
+              "name": "M",
+              "access": "W",
+              "description": "Bit 31 to 0 of M"
+            }]
+        },
+        {
+          "offset": "0x50",
+          "name": "H",
+          "access": "W",
+          "description": "Data signal of H",
+          "range": "32",
+          "fields": [{
+              "offset": "0",
+              "width": "32",
+              "name": "H",
+              "access": "W",
+              "description": "Bit 31 to 0 of H"
+            }]
+        },
+        {
+          "offset": "0x58",
+          "name": "W",
+          "access": "W",
+          "description": "Data signal of W",
+          "range": "32",
+          "fields": [{
+              "offset": "0",
+              "width": "32",
+              "name": "W",
+              "access": "W",
+              "description": "Bit 31 to 0 of W"
+            }]
+        },
+        {
+          "offset": "0x60",
+          "name": "K",
+          "access": "W",
+          "description": "Data signal of K",
+          "range": "32",
+          "fields": [{
+              "offset": "0",
+              "width": "32",
+              "name": "K",
+              "access": "W",
+              "description": "Bit 31 to 0 of K"
+            }]
+        },
+        {
+          "offset": "0x68",
+          "name": "pad",
+          "access": "W",
+          "description": "Data signal of pad",
+          "range": "32",
+          "fields": [{
+              "offset": "0",
+              "width": "32",
+              "name": "pad",
+              "access": "W",
+              "description": "Bit 31 to 0 of pad"
+            }]
+        },
+        {
+          "offset": "0x70",
+          "name": "shift",
+          "access": "W",
+          "description": "Data signal of shift",
+          "range": "32",
+          "fields": [{
+              "offset": "0",
+              "width": "32",
+              "name": "shift",
+              "access": "W",
+              "description": "Bit 31 to 0 of shift"
+            }]
+        },
+        {
+          "offset": "0x78",
+          "name": "leaky",
+          "access": "W",
+          "description": "Data signal of leaky",
+          "range": "32",
+          "fields": [{
+              "offset": "0",
+              "width": "32",
+              "name": "leaky",
+              "access": "W",
+              "description": "Bit 31 to 0 of leaky"
+            }]
+        },
+        {
+          "offset": "0x80",
+          "name": "pool",
+          "access": "W",
+          "description": "Data signal of pool",
+          "range": "32",
+          "fields": [{
+              "offset": "0",
+              "width": "32",
+              "name": "pool",
+              "access": "W",
+              "description": "Bit 31 to 0 of pool"
+            }]
+        }
+      ],
+      "constraints": [
+        {
+          "constraint_type": "pragma interface",
+          "mode": "s_axilite",
+          "register_option": "0",
+          "offset": "16",
+          "argName": "in"
+        },
+        {
+          "constraint_type": "pragma interface",
+          "mode": "s_axilite",
+          "register_option": "0",
+          "offset": "28",
+          "argName": "weights"
+        },
+        {
+          "constraint_type": "pragma interface",
+          "mode": "s_axilite",
+          "register_option": "0",
+          "offset": "40",
+          "argName": "bias"
+        },
+        {
+          "constraint_type": "pragma interface",
+          "mode": "s_axilite",
+          "register_option": "0",
+          "offset": "52",
+          "argName": "out"
+        },
+        {
+          "constraint_type": "pragma interface",
+          "mode": "s_axilite",
+          "register_option": "0",
+          "offset": "64",
+          "argName": "C"
+        },
+        {
+          "constraint_type": "pragma interface",
+          "mode": "s_axilite",
+          "register_option": "0",
+          "offset": "72",
+          "argName": "M"
+        },
+        {
+          "constraint_type": "pragma interface",
+          "mode": "s_axilite",
+          "register_option": "0",
+          "offset": "80",
+          "argName": "H"
+        },
+        {
+          "constraint_type": "pragma interface",
+          "mode": "s_axilite",
+          "register_option": "0",
+          "offset": "88",
+          "argName": "W"
+        },
+        {
+          "constraint_type": "pragma interface",
+          "mode": "s_axilite",
+          "register_option": "0",
+          "offset": "96",
+          "argName": "K"
+        },
+        {
+          "constraint_type": "pragma interface",
+          "mode": "s_axilite",
+          "register_option": "0",
+          "offset": "104",
+          "argName": "pad"
+        },
+        {
+          "constraint_type": "pragma interface",
+          "mode": "s_axilite",
+          "register_option": "0",
+          "offset": "112",
+          "argName": "shift"
+        },
+        {
+          "constraint_type": "pragma interface",
+          "mode": "s_axilite",
+          "register_option": "0",
+          "offset": "120",
+          "argName": "leaky"
+        },
+        {
+          "constraint_type": "pragma interface",
+          "mode": "s_axilite",
+          "register_option": "0",
+          "offset": "128",
+          "argName": "pool"
+        }
+      ]
+    },
+    "ap_clk": {
+      "type": "clock",
+      "busTypeName": "clock",
+      "mode": "slave",
+      "busParams": {
+        "ASSOCIATED_BUSIF": "s_axi_control:m_axi_gmem0:m_axi_gmem1:m_axi_gmem2:m_axi_gmem3",
+        "ASSOCIATED_RESET": "ap_rst_n"
+      },
+      "portMap": {"ap_clk": "CLK"},
+      "ports": ["ap_clk"]
+    },
+    "ap_rst_n": {
+      "type": "reset",
+      "busTypeName": "reset",
+      "mode": "slave",
+      "busParams": {"POLARITY": "ACTIVE_LOW"},
+      "portMap": {"ap_rst_n": "RST"},
+      "ports": ["ap_rst_n"]
+    },
+    "interrupt": {
+      "type": "interrupt",
+      "busTypeName": "interrupt",
+      "mode": "master",
+      "dataWidth": "1",
+      "busParams": {"SENSITIVITY": "LEVEL_HIGH"},
+      "portMap": {"interrupt": "INTERRUPT"},
+      "ports": ["interrupt"]
+    },
+    "m_axi_gmem0": {
+      "type": "axi4full",
+      "busTypeName": "aximm",
+      "mode": "master",
+      "dataWidth": "32",
+      "addrWidth": "64",
+      "portPrefix": "m_axi_gmem0_",
+      "paramPrefix": "C_M_AXI_GMEM0_",
+      "offsetSlaveName": "s_axi_control",
+      "preferredUsageValue": "MEMORY",
+      "busParams": {
+        "NUM_READ_OUTSTANDING": "16",
+        "NUM_WRITE_OUTSTANDING": "16",
+        "MAX_READ_BURST_LENGTH": "16",
+        "MAX_WRITE_BURST_LENGTH": "16",
+        "MAX_BURST_LENGTH": "256",
+        "PROTOCOL": "AXI4",
+        "READ_WRITE_MODE": "READ_ONLY",
+        "HAS_BURST": "0",
+        "SUPPORTS_NARROW_BURST": "0"
+      },
+      "ports": [
+        "m_axi_gmem0_ARADDR",
+        "m_axi_gmem0_ARBURST",
+        "m_axi_gmem0_ARCACHE",
+        "m_axi_gmem0_ARID",
+        "m_axi_gmem0_ARLEN",
+        "m_axi_gmem0_ARLOCK",
+        "m_axi_gmem0_ARPROT",
+        "m_axi_gmem0_ARQOS",
+        "m_axi_gmem0_ARREADY",
+        "m_axi_gmem0_ARREGION",
+        "m_axi_gmem0_ARSIZE",
+        "m_axi_gmem0_ARUSER",
+        "m_axi_gmem0_ARVALID",
+        "m_axi_gmem0_AWADDR",
+        "m_axi_gmem0_AWBURST",
+        "m_axi_gmem0_AWCACHE",
+        "m_axi_gmem0_AWID",
+        "m_axi_gmem0_AWLEN",
+        "m_axi_gmem0_AWLOCK",
+        "m_axi_gmem0_AWPROT",
+        "m_axi_gmem0_AWQOS",
+        "m_axi_gmem0_AWREADY",
+        "m_axi_gmem0_AWREGION",
+        "m_axi_gmem0_AWSIZE",
+        "m_axi_gmem0_AWUSER",
+        "m_axi_gmem0_AWVALID",
+        "m_axi_gmem0_BID",
+        "m_axi_gmem0_BREADY",
+        "m_axi_gmem0_BRESP",
+        "m_axi_gmem0_BUSER",
+        "m_axi_gmem0_BVALID",
+        "m_axi_gmem0_RDATA",
+        "m_axi_gmem0_RID",
+        "m_axi_gmem0_RLAST",
+        "m_axi_gmem0_RREADY",
+        "m_axi_gmem0_RRESP",
+        "m_axi_gmem0_RUSER",
+        "m_axi_gmem0_RVALID",
+        "m_axi_gmem0_WDATA",
+        "m_axi_gmem0_WID",
+        "m_axi_gmem0_WLAST",
+        "m_axi_gmem0_WREADY",
+        "m_axi_gmem0_WSTRB",
+        "m_axi_gmem0_WUSER",
+        "m_axi_gmem0_WVALID"
+      ],
+      "constraints": [
+        {
+          "constraint_type": "pragma interface",
+          "mode": "m_axi",
+          "register_option": "0",
+          "offset": "slave",
+          "latency": "0",
+          "num_read_outstanding": "16",
+          "num_write_outstanding": "16",
+          "max_read_burst_length": "16",
+          "max_write_burst_length": "16",
+          "max_widen_bitwidth": "0",
+          "channel_id": "0",
+          "argName": "in"
+        },
+        {
+          "constraint_type": "bitwidth",
+          "orig_bitwidth": "16",
+          "final_bitwidth": "16",
+          "argName": "in"
+        }
+      ]
+    },
+    "m_axi_gmem1": {
+      "type": "axi4full",
+      "busTypeName": "aximm",
+      "mode": "master",
+      "dataWidth": "32",
+      "addrWidth": "64",
+      "portPrefix": "m_axi_gmem1_",
+      "paramPrefix": "C_M_AXI_GMEM1_",
+      "offsetSlaveName": "s_axi_control",
+      "preferredUsageValue": "MEMORY",
+      "busParams": {
+        "NUM_READ_OUTSTANDING": "16",
+        "NUM_WRITE_OUTSTANDING": "16",
+        "MAX_READ_BURST_LENGTH": "16",
+        "MAX_WRITE_BURST_LENGTH": "16",
+        "MAX_BURST_LENGTH": "256",
+        "PROTOCOL": "AXI4",
+        "READ_WRITE_MODE": "READ_ONLY",
+        "HAS_BURST": "0",
+        "SUPPORTS_NARROW_BURST": "0"
+      },
+      "ports": [
+        "m_axi_gmem1_ARADDR",
+        "m_axi_gmem1_ARBURST",
+        "m_axi_gmem1_ARCACHE",
+        "m_axi_gmem1_ARID",
+        "m_axi_gmem1_ARLEN",
+        "m_axi_gmem1_ARLOCK",
+        "m_axi_gmem1_ARPROT",
+        "m_axi_gmem1_ARQOS",
+        "m_axi_gmem1_ARREADY",
+        "m_axi_gmem1_ARREGION",
+        "m_axi_gmem1_ARSIZE",
+        "m_axi_gmem1_ARUSER",
+        "m_axi_gmem1_ARVALID",
+        "m_axi_gmem1_AWADDR",
+        "m_axi_gmem1_AWBURST",
+        "m_axi_gmem1_AWCACHE",
+        "m_axi_gmem1_AWID",
+        "m_axi_gmem1_AWLEN",
+        "m_axi_gmem1_AWLOCK",
+        "m_axi_gmem1_AWPROT",
+        "m_axi_gmem1_AWQOS",
+        "m_axi_gmem1_AWREADY",
+        "m_axi_gmem1_AWREGION",
+        "m_axi_gmem1_AWSIZE",
+        "m_axi_gmem1_AWUSER",
+        "m_axi_gmem1_AWVALID",
+        "m_axi_gmem1_BID",
+        "m_axi_gmem1_BREADY",
+        "m_axi_gmem1_BRESP",
+        "m_axi_gmem1_BUSER",
+        "m_axi_gmem1_BVALID",
+        "m_axi_gmem1_RDATA",
+        "m_axi_gmem1_RID",
+        "m_axi_gmem1_RLAST",
+        "m_axi_gmem1_RREADY",
+        "m_axi_gmem1_RRESP",
+        "m_axi_gmem1_RUSER",
+        "m_axi_gmem1_RVALID",
+        "m_axi_gmem1_WDATA",
+        "m_axi_gmem1_WID",
+        "m_axi_gmem1_WLAST",
+        "m_axi_gmem1_WREADY",
+        "m_axi_gmem1_WSTRB",
+        "m_axi_gmem1_WUSER",
+        "m_axi_gmem1_WVALID"
+      ],
+      "constraints": [
+        {
+          "constraint_type": "pragma interface",
+          "mode": "m_axi",
+          "register_option": "0",
+          "offset": "slave",
+          "latency": "0",
+          "num_read_outstanding": "16",
+          "num_write_outstanding": "16",
+          "max_read_burst_length": "16",
+          "max_write_burst_length": "16",
+          "max_widen_bitwidth": "0",
+          "channel_id": "0",
+          "argName": "weights"
+        },
+        {
+          "constraint_type": "bitwidth",
+          "orig_bitwidth": "16",
+          "final_bitwidth": "16",
+          "argName": "weights"
+        }
+      ]
+    },
+    "m_axi_gmem2": {
+      "type": "axi4full",
+      "busTypeName": "aximm",
+      "mode": "master",
+      "dataWidth": "64",
+      "addrWidth": "64",
+      "portPrefix": "m_axi_gmem2_",
+      "paramPrefix": "C_M_AXI_GMEM2_",
+      "offsetSlaveName": "s_axi_control",
+      "preferredUsageValue": "MEMORY",
+      "busParams": {
+        "NUM_READ_OUTSTANDING": "16",
+        "NUM_WRITE_OUTSTANDING": "16",
+        "MAX_READ_BURST_LENGTH": "16",
+        "MAX_WRITE_BURST_LENGTH": "16",
+        "MAX_BURST_LENGTH": "256",
+        "PROTOCOL": "AXI4",
+        "READ_WRITE_MODE": "READ_ONLY",
+        "HAS_BURST": "0",
+        "SUPPORTS_NARROW_BURST": "0"
+      },
+      "ports": [
+        "m_axi_gmem2_ARADDR",
+        "m_axi_gmem2_ARBURST",
+        "m_axi_gmem2_ARCACHE",
+        "m_axi_gmem2_ARID",
+        "m_axi_gmem2_ARLEN",
+        "m_axi_gmem2_ARLOCK",
+        "m_axi_gmem2_ARPROT",
+        "m_axi_gmem2_ARQOS",
+        "m_axi_gmem2_ARREADY",
+        "m_axi_gmem2_ARREGION",
+        "m_axi_gmem2_ARSIZE",
+        "m_axi_gmem2_ARUSER",
+        "m_axi_gmem2_ARVALID",
+        "m_axi_gmem2_AWADDR",
+        "m_axi_gmem2_AWBURST",
+        "m_axi_gmem2_AWCACHE",
+        "m_axi_gmem2_AWID",
+        "m_axi_gmem2_AWLEN",
+        "m_axi_gmem2_AWLOCK",
+        "m_axi_gmem2_AWPROT",
+        "m_axi_gmem2_AWQOS",
+        "m_axi_gmem2_AWREADY",
+        "m_axi_gmem2_AWREGION",
+        "m_axi_gmem2_AWSIZE",
+        "m_axi_gmem2_AWUSER",
+        "m_axi_gmem2_AWVALID",
+        "m_axi_gmem2_BID",
+        "m_axi_gmem2_BREADY",
+        "m_axi_gmem2_BRESP",
+        "m_axi_gmem2_BUSER",
+        "m_axi_gmem2_BVALID",
+        "m_axi_gmem2_RDATA",
+        "m_axi_gmem2_RID",
+        "m_axi_gmem2_RLAST",
+        "m_axi_gmem2_RREADY",
+        "m_axi_gmem2_RRESP",
+        "m_axi_gmem2_RUSER",
+        "m_axi_gmem2_RVALID",
+        "m_axi_gmem2_WDATA",
+        "m_axi_gmem2_WID",
+        "m_axi_gmem2_WLAST",
+        "m_axi_gmem2_WREADY",
+        "m_axi_gmem2_WSTRB",
+        "m_axi_gmem2_WUSER",
+        "m_axi_gmem2_WVALID"
+      ],
+      "constraints": [
+        {
+          "constraint_type": "pragma interface",
+          "mode": "m_axi",
+          "register_option": "0",
+          "offset": "slave",
+          "latency": "0",
+          "num_read_outstanding": "16",
+          "num_write_outstanding": "16",
+          "max_read_burst_length": "16",
+          "max_write_burst_length": "16",
+          "max_widen_bitwidth": "0",
+          "channel_id": "0",
+          "argName": "bias"
+        },
+        {
+          "constraint_type": "bitwidth",
+          "orig_bitwidth": "64",
+          "final_bitwidth": "64",
+          "argName": "bias"
+        }
+      ]
+    },
+    "m_axi_gmem3": {
+      "type": "axi4full",
+      "busTypeName": "aximm",
+      "mode": "master",
+      "dataWidth": "32",
+      "addrWidth": "64",
+      "portPrefix": "m_axi_gmem3_",
+      "paramPrefix": "C_M_AXI_GMEM3_",
+      "offsetSlaveName": "s_axi_control",
+      "preferredUsageValue": "MEMORY",
+      "busParams": {
+        "NUM_READ_OUTSTANDING": "16",
+        "NUM_WRITE_OUTSTANDING": "16",
+        "MAX_READ_BURST_LENGTH": "16",
+        "MAX_WRITE_BURST_LENGTH": "16",
+        "MAX_BURST_LENGTH": "256",
+        "PROTOCOL": "AXI4",
+        "READ_WRITE_MODE": "WRITE_ONLY",
+        "HAS_BURST": "0",
+        "SUPPORTS_NARROW_BURST": "0"
+      },
+      "ports": [
+        "m_axi_gmem3_ARADDR",
+        "m_axi_gmem3_ARBURST",
+        "m_axi_gmem3_ARCACHE",
+        "m_axi_gmem3_ARID",
+        "m_axi_gmem3_ARLEN",
+        "m_axi_gmem3_ARLOCK",
+        "m_axi_gmem3_ARPROT",
+        "m_axi_gmem3_ARQOS",
+        "m_axi_gmem3_ARREADY",
+        "m_axi_gmem3_ARREGION",
+        "m_axi_gmem3_ARSIZE",
+        "m_axi_gmem3_ARUSER",
+        "m_axi_gmem3_ARVALID",
+        "m_axi_gmem3_AWADDR",
+        "m_axi_gmem3_AWBURST",
+        "m_axi_gmem3_AWCACHE",
+        "m_axi_gmem3_AWID",
+        "m_axi_gmem3_AWLEN",
+        "m_axi_gmem3_AWLOCK",
+        "m_axi_gmem3_AWPROT",
+        "m_axi_gmem3_AWQOS",
+        "m_axi_gmem3_AWREADY",
+        "m_axi_gmem3_AWREGION",
+        "m_axi_gmem3_AWSIZE",
+        "m_axi_gmem3_AWUSER",
+        "m_axi_gmem3_AWVALID",
+        "m_axi_gmem3_BID",
+        "m_axi_gmem3_BREADY",
+        "m_axi_gmem3_BRESP",
+        "m_axi_gmem3_BUSER",
+        "m_axi_gmem3_BVALID",
+        "m_axi_gmem3_RDATA",
+        "m_axi_gmem3_RID",
+        "m_axi_gmem3_RLAST",
+        "m_axi_gmem3_RREADY",
+        "m_axi_gmem3_RRESP",
+        "m_axi_gmem3_RUSER",
+        "m_axi_gmem3_RVALID",
+        "m_axi_gmem3_WDATA",
+        "m_axi_gmem3_WID",
+        "m_axi_gmem3_WLAST",
+        "m_axi_gmem3_WREADY",
+        "m_axi_gmem3_WSTRB",
+        "m_axi_gmem3_WUSER",
+        "m_axi_gmem3_WVALID"
+      ],
+      "constraints": [
+        {
+          "constraint_type": "pragma interface",
+          "mode": "m_axi",
+          "register_option": "0",
+          "offset": "slave",
+          "latency": "0",
+          "num_read_outstanding": "16",
+          "num_write_outstanding": "16",
+          "max_read_burst_length": "16",
+          "max_write_burst_length": "16",
+          "max_widen_bitwidth": "0",
+          "channel_id": "0",
+          "argName": "out"
+        },
+        {
+          "constraint_type": "bitwidth",
+          "orig_bitwidth": "16",
+          "final_bitwidth": "16",
+          "argName": "out"
+        }
+      ]
+    }
+  },
+  "RtlPorts": {
+    "s_axi_control_AWVALID": {
+      "dir": "in",
+      "width": "1"
+    },
+    "s_axi_control_AWREADY": {
+      "dir": "out",
+      "width": "1"
+    },
+    "s_axi_control_AWADDR": {
+      "dir": "in",
+      "width": "8"
+    },
+    "s_axi_control_WVALID": {
+      "dir": "in",
+      "width": "1"
+    },
+    "s_axi_control_WREADY": {
+      "dir": "out",
+      "width": "1"
+    },
+    "s_axi_control_WDATA": {
+      "dir": "in",
+      "width": "32"
+    },
+    "s_axi_control_WSTRB": {
+      "dir": "in",
+      "width": "4"
+    },
+    "s_axi_control_ARVALID": {
+      "dir": "in",
+      "width": "1"
+    },
+    "s_axi_control_ARREADY": {
+      "dir": "out",
+      "width": "1"
+    },
+    "s_axi_control_ARADDR": {
+      "dir": "in",
+      "width": "8"
+    },
+    "s_axi_control_RVALID": {
+      "dir": "out",
+      "width": "1"
+    },
+    "s_axi_control_RREADY": {
+      "dir": "in",
+      "width": "1"
+    },
+    "s_axi_control_RDATA": {
+      "dir": "out",
+      "width": "32"
+    },
+    "s_axi_control_RRESP": {
+      "dir": "out",
+      "width": "2"
+    },
+    "s_axi_control_BVALID": {
+      "dir": "out",
+      "width": "1"
+    },
+    "s_axi_control_BREADY": {
+      "dir": "in",
+      "width": "1"
+    },
+    "s_axi_control_BRESP": {
+      "dir": "out",
+      "width": "2"
+    },
+    "ap_clk": {
+      "dir": "in",
+      "width": "1"
+    },
+    "ap_rst_n": {
+      "dir": "in",
+      "width": "1"
+    },
+    "interrupt": {
+      "dir": "out",
+      "width": "1"
+    },
+    "m_axi_gmem0_AWVALID": {
+      "dir": "out",
+      "width": "1"
+    },
+    "m_axi_gmem0_AWREADY": {
+      "dir": "in",
+      "width": "1"
+    },
+    "m_axi_gmem0_AWADDR": {
+      "dir": "out",
+      "width": "64"
+    },
+    "m_axi_gmem0_AWID": {
+      "dir": "out",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem0_AWLEN": {
+      "dir": "out",
+      "width": "8"
+    },
+    "m_axi_gmem0_AWSIZE": {
+      "dir": "out",
+      "width": "3"
+    },
+    "m_axi_gmem0_AWBURST": {
+      "dir": "out",
+      "width": "2"
+    },
+    "m_axi_gmem0_AWLOCK": {
+      "dir": "out",
+      "width": "2"
+    },
+    "m_axi_gmem0_AWCACHE": {
+      "dir": "out",
+      "width": "4"
+    },
+    "m_axi_gmem0_AWPROT": {
+      "dir": "out",
+      "width": "3"
+    },
+    "m_axi_gmem0_AWQOS": {
+      "dir": "out",
+      "width": "4"
+    },
+    "m_axi_gmem0_AWREGION": {
+      "dir": "out",
+      "width": "4"
+    },
+    "m_axi_gmem0_AWUSER": {
+      "dir": "out",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem0_WVALID": {
+      "dir": "out",
+      "width": "1"
+    },
+    "m_axi_gmem0_WREADY": {
+      "dir": "in",
+      "width": "1"
+    },
+    "m_axi_gmem0_WDATA": {
+      "dir": "out",
+      "width": "32"
+    },
+    "m_axi_gmem0_WSTRB": {
+      "dir": "out",
+      "width": "4"
+    },
+    "m_axi_gmem0_WLAST": {
+      "dir": "out",
+      "width": "1"
+    },
+    "m_axi_gmem0_WID": {
+      "dir": "out",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem0_WUSER": {
+      "dir": "out",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem0_ARVALID": {
+      "dir": "out",
+      "width": "1"
+    },
+    "m_axi_gmem0_ARREADY": {
+      "dir": "in",
+      "width": "1"
+    },
+    "m_axi_gmem0_ARADDR": {
+      "dir": "out",
+      "width": "64"
+    },
+    "m_axi_gmem0_ARID": {
+      "dir": "out",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem0_ARLEN": {
+      "dir": "out",
+      "width": "8"
+    },
+    "m_axi_gmem0_ARSIZE": {
+      "dir": "out",
+      "width": "3"
+    },
+    "m_axi_gmem0_ARBURST": {
+      "dir": "out",
+      "width": "2"
+    },
+    "m_axi_gmem0_ARLOCK": {
+      "dir": "out",
+      "width": "2"
+    },
+    "m_axi_gmem0_ARCACHE": {
+      "dir": "out",
+      "width": "4"
+    },
+    "m_axi_gmem0_ARPROT": {
+      "dir": "out",
+      "width": "3"
+    },
+    "m_axi_gmem0_ARQOS": {
+      "dir": "out",
+      "width": "4"
+    },
+    "m_axi_gmem0_ARREGION": {
+      "dir": "out",
+      "width": "4"
+    },
+    "m_axi_gmem0_ARUSER": {
+      "dir": "out",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem0_RVALID": {
+      "dir": "in",
+      "width": "1"
+    },
+    "m_axi_gmem0_RREADY": {
+      "dir": "out",
+      "width": "1"
+    },
+    "m_axi_gmem0_RDATA": {
+      "dir": "in",
+      "width": "32"
+    },
+    "m_axi_gmem0_RLAST": {
+      "dir": "in",
+      "width": "1"
+    },
+    "m_axi_gmem0_RID": {
+      "dir": "in",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem0_RUSER": {
+      "dir": "in",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem0_RRESP": {
+      "dir": "in",
+      "width": "2"
+    },
+    "m_axi_gmem0_BVALID": {
+      "dir": "in",
+      "width": "1"
+    },
+    "m_axi_gmem0_BREADY": {
+      "dir": "out",
+      "width": "1"
+    },
+    "m_axi_gmem0_BRESP": {
+      "dir": "in",
+      "width": "2"
+    },
+    "m_axi_gmem0_BID": {
+      "dir": "in",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem0_BUSER": {
+      "dir": "in",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem1_AWVALID": {
+      "dir": "out",
+      "width": "1"
+    },
+    "m_axi_gmem1_AWREADY": {
+      "dir": "in",
+      "width": "1"
+    },
+    "m_axi_gmem1_AWADDR": {
+      "dir": "out",
+      "width": "64"
+    },
+    "m_axi_gmem1_AWID": {
+      "dir": "out",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem1_AWLEN": {
+      "dir": "out",
+      "width": "8"
+    },
+    "m_axi_gmem1_AWSIZE": {
+      "dir": "out",
+      "width": "3"
+    },
+    "m_axi_gmem1_AWBURST": {
+      "dir": "out",
+      "width": "2"
+    },
+    "m_axi_gmem1_AWLOCK": {
+      "dir": "out",
+      "width": "2"
+    },
+    "m_axi_gmem1_AWCACHE": {
+      "dir": "out",
+      "width": "4"
+    },
+    "m_axi_gmem1_AWPROT": {
+      "dir": "out",
+      "width": "3"
+    },
+    "m_axi_gmem1_AWQOS": {
+      "dir": "out",
+      "width": "4"
+    },
+    "m_axi_gmem1_AWREGION": {
+      "dir": "out",
+      "width": "4"
+    },
+    "m_axi_gmem1_AWUSER": {
+      "dir": "out",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem1_WVALID": {
+      "dir": "out",
+      "width": "1"
+    },
+    "m_axi_gmem1_WREADY": {
+      "dir": "in",
+      "width": "1"
+    },
+    "m_axi_gmem1_WDATA": {
+      "dir": "out",
+      "width": "32"
+    },
+    "m_axi_gmem1_WSTRB": {
+      "dir": "out",
+      "width": "4"
+    },
+    "m_axi_gmem1_WLAST": {
+      "dir": "out",
+      "width": "1"
+    },
+    "m_axi_gmem1_WID": {
+      "dir": "out",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem1_WUSER": {
+      "dir": "out",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem1_ARVALID": {
+      "dir": "out",
+      "width": "1"
+    },
+    "m_axi_gmem1_ARREADY": {
+      "dir": "in",
+      "width": "1"
+    },
+    "m_axi_gmem1_ARADDR": {
+      "dir": "out",
+      "width": "64"
+    },
+    "m_axi_gmem1_ARID": {
+      "dir": "out",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem1_ARLEN": {
+      "dir": "out",
+      "width": "8"
+    },
+    "m_axi_gmem1_ARSIZE": {
+      "dir": "out",
+      "width": "3"
+    },
+    "m_axi_gmem1_ARBURST": {
+      "dir": "out",
+      "width": "2"
+    },
+    "m_axi_gmem1_ARLOCK": {
+      "dir": "out",
+      "width": "2"
+    },
+    "m_axi_gmem1_ARCACHE": {
+      "dir": "out",
+      "width": "4"
+    },
+    "m_axi_gmem1_ARPROT": {
+      "dir": "out",
+      "width": "3"
+    },
+    "m_axi_gmem1_ARQOS": {
+      "dir": "out",
+      "width": "4"
+    },
+    "m_axi_gmem1_ARREGION": {
+      "dir": "out",
+      "width": "4"
+    },
+    "m_axi_gmem1_ARUSER": {
+      "dir": "out",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem1_RVALID": {
+      "dir": "in",
+      "width": "1"
+    },
+    "m_axi_gmem1_RREADY": {
+      "dir": "out",
+      "width": "1"
+    },
+    "m_axi_gmem1_RDATA": {
+      "dir": "in",
+      "width": "32"
+    },
+    "m_axi_gmem1_RLAST": {
+      "dir": "in",
+      "width": "1"
+    },
+    "m_axi_gmem1_RID": {
+      "dir": "in",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem1_RUSER": {
+      "dir": "in",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem1_RRESP": {
+      "dir": "in",
+      "width": "2"
+    },
+    "m_axi_gmem1_BVALID": {
+      "dir": "in",
+      "width": "1"
+    },
+    "m_axi_gmem1_BREADY": {
+      "dir": "out",
+      "width": "1"
+    },
+    "m_axi_gmem1_BRESP": {
+      "dir": "in",
+      "width": "2"
+    },
+    "m_axi_gmem1_BID": {
+      "dir": "in",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem1_BUSER": {
+      "dir": "in",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem2_AWVALID": {
+      "dir": "out",
+      "width": "1"
+    },
+    "m_axi_gmem2_AWREADY": {
+      "dir": "in",
+      "width": "1"
+    },
+    "m_axi_gmem2_AWADDR": {
+      "dir": "out",
+      "width": "64"
+    },
+    "m_axi_gmem2_AWID": {
+      "dir": "out",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem2_AWLEN": {
+      "dir": "out",
+      "width": "8"
+    },
+    "m_axi_gmem2_AWSIZE": {
+      "dir": "out",
+      "width": "3"
+    },
+    "m_axi_gmem2_AWBURST": {
+      "dir": "out",
+      "width": "2"
+    },
+    "m_axi_gmem2_AWLOCK": {
+      "dir": "out",
+      "width": "2"
+    },
+    "m_axi_gmem2_AWCACHE": {
+      "dir": "out",
+      "width": "4"
+    },
+    "m_axi_gmem2_AWPROT": {
+      "dir": "out",
+      "width": "3"
+    },
+    "m_axi_gmem2_AWQOS": {
+      "dir": "out",
+      "width": "4"
+    },
+    "m_axi_gmem2_AWREGION": {
+      "dir": "out",
+      "width": "4"
+    },
+    "m_axi_gmem2_AWUSER": {
+      "dir": "out",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem2_WVALID": {
+      "dir": "out",
+      "width": "1"
+    },
+    "m_axi_gmem2_WREADY": {
+      "dir": "in",
+      "width": "1"
+    },
+    "m_axi_gmem2_WDATA": {
+      "dir": "out",
+      "width": "64"
+    },
+    "m_axi_gmem2_WSTRB": {
+      "dir": "out",
+      "width": "8"
+    },
+    "m_axi_gmem2_WLAST": {
+      "dir": "out",
+      "width": "1"
+    },
+    "m_axi_gmem2_WID": {
+      "dir": "out",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem2_WUSER": {
+      "dir": "out",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem2_ARVALID": {
+      "dir": "out",
+      "width": "1"
+    },
+    "m_axi_gmem2_ARREADY": {
+      "dir": "in",
+      "width": "1"
+    },
+    "m_axi_gmem2_ARADDR": {
+      "dir": "out",
+      "width": "64"
+    },
+    "m_axi_gmem2_ARID": {
+      "dir": "out",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem2_ARLEN": {
+      "dir": "out",
+      "width": "8"
+    },
+    "m_axi_gmem2_ARSIZE": {
+      "dir": "out",
+      "width": "3"
+    },
+    "m_axi_gmem2_ARBURST": {
+      "dir": "out",
+      "width": "2"
+    },
+    "m_axi_gmem2_ARLOCK": {
+      "dir": "out",
+      "width": "2"
+    },
+    "m_axi_gmem2_ARCACHE": {
+      "dir": "out",
+      "width": "4"
+    },
+    "m_axi_gmem2_ARPROT": {
+      "dir": "out",
+      "width": "3"
+    },
+    "m_axi_gmem2_ARQOS": {
+      "dir": "out",
+      "width": "4"
+    },
+    "m_axi_gmem2_ARREGION": {
+      "dir": "out",
+      "width": "4"
+    },
+    "m_axi_gmem2_ARUSER": {
+      "dir": "out",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem2_RVALID": {
+      "dir": "in",
+      "width": "1"
+    },
+    "m_axi_gmem2_RREADY": {
+      "dir": "out",
+      "width": "1"
+    },
+    "m_axi_gmem2_RDATA": {
+      "dir": "in",
+      "width": "64"
+    },
+    "m_axi_gmem2_RLAST": {
+      "dir": "in",
+      "width": "1"
+    },
+    "m_axi_gmem2_RID": {
+      "dir": "in",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem2_RUSER": {
+      "dir": "in",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem2_RRESP": {
+      "dir": "in",
+      "width": "2"
+    },
+    "m_axi_gmem2_BVALID": {
+      "dir": "in",
+      "width": "1"
+    },
+    "m_axi_gmem2_BREADY": {
+      "dir": "out",
+      "width": "1"
+    },
+    "m_axi_gmem2_BRESP": {
+      "dir": "in",
+      "width": "2"
+    },
+    "m_axi_gmem2_BID": {
+      "dir": "in",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem2_BUSER": {
+      "dir": "in",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem3_AWVALID": {
+      "dir": "out",
+      "width": "1"
+    },
+    "m_axi_gmem3_AWREADY": {
+      "dir": "in",
+      "width": "1"
+    },
+    "m_axi_gmem3_AWADDR": {
+      "dir": "out",
+      "width": "64"
+    },
+    "m_axi_gmem3_AWID": {
+      "dir": "out",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem3_AWLEN": {
+      "dir": "out",
+      "width": "8"
+    },
+    "m_axi_gmem3_AWSIZE": {
+      "dir": "out",
+      "width": "3"
+    },
+    "m_axi_gmem3_AWBURST": {
+      "dir": "out",
+      "width": "2"
+    },
+    "m_axi_gmem3_AWLOCK": {
+      "dir": "out",
+      "width": "2"
+    },
+    "m_axi_gmem3_AWCACHE": {
+      "dir": "out",
+      "width": "4"
+    },
+    "m_axi_gmem3_AWPROT": {
+      "dir": "out",
+      "width": "3"
+    },
+    "m_axi_gmem3_AWQOS": {
+      "dir": "out",
+      "width": "4"
+    },
+    "m_axi_gmem3_AWREGION": {
+      "dir": "out",
+      "width": "4"
+    },
+    "m_axi_gmem3_AWUSER": {
+      "dir": "out",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem3_WVALID": {
+      "dir": "out",
+      "width": "1"
+    },
+    "m_axi_gmem3_WREADY": {
+      "dir": "in",
+      "width": "1"
+    },
+    "m_axi_gmem3_WDATA": {
+      "dir": "out",
+      "width": "32"
+    },
+    "m_axi_gmem3_WSTRB": {
+      "dir": "out",
+      "width": "4"
+    },
+    "m_axi_gmem3_WLAST": {
+      "dir": "out",
+      "width": "1"
+    },
+    "m_axi_gmem3_WID": {
+      "dir": "out",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem3_WUSER": {
+      "dir": "out",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem3_ARVALID": {
+      "dir": "out",
+      "width": "1"
+    },
+    "m_axi_gmem3_ARREADY": {
+      "dir": "in",
+      "width": "1"
+    },
+    "m_axi_gmem3_ARADDR": {
+      "dir": "out",
+      "width": "64"
+    },
+    "m_axi_gmem3_ARID": {
+      "dir": "out",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem3_ARLEN": {
+      "dir": "out",
+      "width": "8"
+    },
+    "m_axi_gmem3_ARSIZE": {
+      "dir": "out",
+      "width": "3"
+    },
+    "m_axi_gmem3_ARBURST": {
+      "dir": "out",
+      "width": "2"
+    },
+    "m_axi_gmem3_ARLOCK": {
+      "dir": "out",
+      "width": "2"
+    },
+    "m_axi_gmem3_ARCACHE": {
+      "dir": "out",
+      "width": "4"
+    },
+    "m_axi_gmem3_ARPROT": {
+      "dir": "out",
+      "width": "3"
+    },
+    "m_axi_gmem3_ARQOS": {
+      "dir": "out",
+      "width": "4"
+    },
+    "m_axi_gmem3_ARREGION": {
+      "dir": "out",
+      "width": "4"
+    },
+    "m_axi_gmem3_ARUSER": {
+      "dir": "out",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem3_RVALID": {
+      "dir": "in",
+      "width": "1"
+    },
+    "m_axi_gmem3_RREADY": {
+      "dir": "out",
+      "width": "1"
+    },
+    "m_axi_gmem3_RDATA": {
+      "dir": "in",
+      "width": "32"
+    },
+    "m_axi_gmem3_RLAST": {
+      "dir": "in",
+      "width": "1"
+    },
+    "m_axi_gmem3_RID": {
+      "dir": "in",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem3_RUSER": {
+      "dir": "in",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem3_RRESP": {
+      "dir": "in",
+      "width": "2"
+    },
+    "m_axi_gmem3_BVALID": {
+      "dir": "in",
+      "width": "1"
+    },
+    "m_axi_gmem3_BREADY": {
+      "dir": "out",
+      "width": "1"
+    },
+    "m_axi_gmem3_BRESP": {
+      "dir": "in",
+      "width": "2"
+    },
+    "m_axi_gmem3_BID": {
+      "dir": "in",
+      "width": "1",
+      "isVector": "true"
+    },
+    "m_axi_gmem3_BUSER": {
+      "dir": "in",
+      "width": "1",
+      "isVector": "true"
+    }
+  },
+  "ModuleInfo": {
+    "Hierarchy": {
+      "ModuleName": "conv_layer",
+      "BindInstances": "mul_32s_32s_32_3_1_U881 icmp_ln202_fu_1874_p2 add_ln203_fu_1884_p2 wrow_fu_1889_p3 icmp_ln204_fu_1896_p2 padW_fu_1901_p3 sub70_fu_1935_p2 p_neg10_fu_1948_p2 p_neg_t12_fu_1967_p2 nb_fu_1987_p3 shl89_cast_cast_fu_2001_p3 tobool94_fu_1723_p2 p_neg4_fu_1791_p2 p_neg_t6_fu_1806_p2 Ho_fu_1812_p3 p_neg_fu_1818_p2 p_neg_t_fu_1833_p2 Wo_fu_1839_p3 cmp1079_fu_2015_p2 tobool_i147_fu_1765_p2 add_i150_fu_1848_p2 shl_i152_fu_2029_p2 add2_i154_fu_2035_p2 sub_i158_fu_1853_p2 shl5_i160_fu_2043_p2 add_ln208_fu_1858_p2 add_ln208_1_fu_2063_p2 add_ln208_4_fu_2078_p2 icmp_ln208_fu_2084_p2 add_ln208_3_fu_2089_p2 mul_60ns_32ns_63_5_1_U882 empty_108_fu_2100_p2 cmp13_fu_2109_p2 sub86_fu_2164_p2 rows_fu_2114_p3 p_neg16_fu_2132_p2 p_neg_t18_fu_2148_p2 div150_fu_2169_p3 empty_113_fu_2181_p2 smax_fu_2186_p3 empty_114_fu_2197_p2 smax67_fu_2203_p3 icmp_ln210_fu_2215_p2 add_ln210_1_fu_2220_p2 empty_115_fu_2226_p2 cmp20_fu_2267_p2 cols_fu_2280_p3 p_neg22_fu_2298_p2 p_neg_t24_fu_2314_p2 div156_fu_2344_p3 cmp10869_fu_2330_p2 tmp7_fu_2275_p2 smax5_fu_2336_p3 mul_31ns_31ns_62_3_1_U880 empty_122_fu_2357_p2 smax68_fu_2363_p3 mul_30ns_30ns_60_3_1_U879 icmp_ln213_fu_2419_p2 add_ln213_1_fu_2424_p2 add_ln218_fu_2477_p2 sub_ln218_fu_2434_p2 icmp_ln218_fu_2449_p2 m_valid_fu_2482_p3 icmp_ln221_fu_2488_p2 empty_123_fu_2508_p3 icmp_ln237_fu_2733_p2 i_1_fu_2738_p2 do_load_fu_2748_p2 do_comp_fu_2753_p2 sub_ln242_fu_2775_p2 icmp_ln242_fu_2790_p2 n_valid_fu_2796_p3 in_off_1_fu_2804_p2 w_off_1_fu_2809_p2 wm0_1_fu_2814_p2 add_ln213_fu_2819_p2 add_ln210_fu_2455_p2 r0W_1_fu_2231_p2 add_ln208_2_fu_2236_p2 p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_0_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_1_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_2_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_3_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_4_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_5_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_6_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_7_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_8_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_9_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_10_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_11_0_U conv_layer_short_const_short_const_long_long_const_short_int_int_int_17_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_13_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_14_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_15_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_0_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_1_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_2_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_3_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_4_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_5_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_6_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_7_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_8_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_9_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_10_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_11_1_U conv_layer_short_const_short_const_long_long_const_short_int_int_int_16_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_13_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_14_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_15_1_U conv_layer_short_const_short_const_long_long_const_short_int_int_int_15_U conv_layer_short_const_short_const_long_long_const_short_int_int_int_14_U conv_layer_short_const_short_const_long_long_const_short_int_int_int_13_U conv_layer_short_const_short_const_long_long_const_short_int_int_int_12_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_0_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_0_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_0_2_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_0_3_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_1_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_1_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_1_2_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_1_3_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_2_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_2_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_2_2_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_2_3_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_3_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_3_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_3_2_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_3_3_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_4_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_4_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_4_2_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_4_3_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_5_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_5_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_5_2_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_5_3_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_6_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_6_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_6_2_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_6_3_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_7_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_7_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_7_2_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_7_3_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_8_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_8_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_8_2_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_8_3_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_9_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_9_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_9_2_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_9_3_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_10_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_10_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_10_2_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_10_3_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_11_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_11_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_11_2_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_11_3_U conv_layer_short_const_short_const_long_long_const_short_int_int_int_7_U conv_layer_short_const_short_const_long_long_const_short_int_int_int_6_U conv_layer_short_const_short_const_long_long_const_short_int_int_int_5_U conv_layer_short_const_short_const_long_long_const_short_int_int_int_4_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_13_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_13_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_13_2_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_13_3_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_14_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_14_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_14_2_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_14_3_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_15_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_15_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_15_2_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a_15_3_U conv_layer_short_const_short_const_long_long_const_short_int_int_int_11_U conv_layer_short_const_short_const_long_long_const_short_int_int_int_10_U conv_layer_short_const_short_const_long_long_const_short_int_int_int_9_U conv_layer_short_const_short_const_long_long_const_short_int_int_int_8_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_0_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_0_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_0_2_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_0_3_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_1_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_1_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_1_2_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_1_3_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_2_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_2_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_2_2_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_2_3_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_3_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_3_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_3_2_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_3_3_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_4_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_4_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_4_2_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_4_3_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_5_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_5_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_5_2_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_5_3_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_6_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_6_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_6_2_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_6_3_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_7_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_7_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_7_2_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_7_3_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_8_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_8_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_8_2_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_8_3_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_9_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_9_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_9_2_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_9_3_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_10_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_10_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_10_2_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_10_3_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_11_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_11_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_11_2_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_11_3_U conv_layer_short_const_short_const_long_long_const_short_int_int_int_3_U conv_layer_short_const_short_const_long_long_const_short_int_int_int_2_U conv_layer_short_const_short_const_long_long_const_short_int_int_int_1_U conv_mulmulmulmullayer_short_const_short_const_long_long_const_short_int_int_int_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_13_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_13_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_13_2_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_13_3_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_14_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_14_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_14_2_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_14_3_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_15_0_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_15_1_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_15_2_U p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b_15_3_U control_s_axi_U gmem0_m_axi_U gmem1_m_axi_U gmem2_m_axi_U gmem3_m_axi_U",
+      "Instances": [
+        {
+          "ModuleName": "conv_layer_Pipeline_VITIS_LOOP_221_4",
+          "InstanceName": "grp_conv_layer_Pipeline_VITIS_LOOP_221_4_fu_893",
+          "BindInstances": "icmp_ln221_fu_539_p2 add_ln221_fu_545_p2"
+        },
+        {
+          "ModuleName": "conv_layer_Pipeline_VITIS_LOOP_226_5_VITIS_LOOP_227_6",
+          "InstanceName": "grp_conv_layer_Pipeline_VITIS_LOOP_226_5_VITIS_LOOP_227_6_fu_933",
+          "BindInstances": "icmp_ln226_fu_676_p2 add_ln226_1_fu_682_p2 add_ln226_fu_699_p2 icmp_ln227_fu_705_p2 select_ln226_fu_711_p3 select_ln226_1_fu_719_p3 mac_muladd_5ns_4ns_4ns_9_4_1_U36 mac_muladd_5ns_4ns_4ns_9_4_1_U36 add_ln227_fu_745_p2"
+        },
+        {
+          "ModuleName": "conv_layer_Pipeline_VITIS_LOOP_273_12_VITIS_LOOP_274_13_VITIS_LOOP_276_14",
+          "InstanceName": "grp_conv_layer_Pipeline_VITIS_LOOP_273_12_VITIS_LOOP_274_13_VITIS_LOOP_276_14_fu_1017",
+          "BindInstances": "icmp_fu_1261_p2 tmp5_fu_1305_p2 mul_31ns_32ns_63_3_1_U760 tmp16_fu_1522_p2 icmp_ln276_fu_1383_p2 icmp_ln273_fu_1310_p2 add_ln273_1_fu_1315_p2 add_ln273_fu_1321_p2 icmp_ln274_fu_1327_p2 select_ln273_fu_1388_p3 select_ln273_1_fu_1395_p3 tmp5_mid1_fu_1405_p2 mul_31ns_32ns_63_3_1_U761 select_ln273_2_fu_1527_p3 select_ln273_3_fu_1532_p3 select_ln273_4_fu_1415_p3 select_ln273_5_fu_1332_p3 add_ln274_fu_1421_p2 select_ln274_fu_1427_p3 tmp16_mid1_fu_1541_p2 select_ln274_1_fu_1547_p3 mul_63s_32ns_63_5_1_U762 add_ln274_1_fu_2015_p2 add_ln274_2_fu_2027_p2 select_ln274_2_fu_1435_p3 first_iter_3_fu_1503_p2 empty_91_fu_1446_p2 cmp206_fu_1451_p2 empty_92_fu_2046_p3 empty_93_fu_2052_p3 mac_muladd_5ns_4ns_9ns_9_4_1_U767 mac_muladd_5ns_4ns_9ns_9_4_1_U768 mac_muladd_5ns_4ns_9ns_9_4_1_U767 mac_muladd_5ns_4ns_9ns_9_4_1_U768 sparsemux_33_4_48_1_1_U763 sparsemux_33_4_48_1_1_U764 sparsemux_33_4_48_1_1_U765 sparsemux_33_4_48_1_1_U766 icmp_ln284_fu_1908_p2 v_1_fu_1912_p3 icmp_ln285_fu_1918_p2 v_3_fu_1922_p3 icmp_ln286_fu_1928_p2 v_4_fu_1933_p3 and_ln17_fu_2133_p2 add_ln18_1_fu_2117_p2 y_fu_2138_p2 add_ln20_fu_2093_p2 y_1_fu_2122_p2 y_2_fu_2142_p3 icmp_ln21_fu_2159_p2 y_3_fu_2164_p3 icmp_ln22_fu_2171_p2 m_axi_gmem3_0_WDATA add_ln276_fu_1487_p2 icmp_ln276_1_fu_1514_p2 add_ln274_3_fu_1340_p2 select_ln274_3_fu_1346_p3"
+        },
+        {
+          "ModuleName": "conv_layer_Pipeline_VITIS_LOOP_260_9_VITIS_LOOP_261_10_VITIS_LOOP_263_11",
+          "InstanceName": "grp_conv_layer_Pipeline_VITIS_LOOP_260_9_VITIS_LOOP_261_10_VITIS_LOOP_263_11_fu_1105",
+          "BindInstances": "cmp10869162_fu_859_p2 tmp_fu_903_p2 mul_31ns_32ns_63_3_1_U824 icmp_ln263_fu_981_p2 icmp_ln260_fu_908_p2 add_ln260_1_fu_913_p2 add_ln260_fu_919_p2 icmp_ln261_fu_925_p2 select_ln260_fu_986_p3 select_ln260_1_fu_993_p3 tmp_mid1_fu_1003_p2 mul_31ns_32ns_63_3_1_U825 select_ln260_2_fu_1115_p3 tmp14_mid138_fu_1120_p2 select_ln260_3_fu_1173_p3 select_ln260_4_fu_1013_p3 select_ln260_5_fu_930_p3 add_ln261_fu_1019_p2 select_ln261_fu_1025_p3 grp_fu_827_p0 mul_63s_32ns_63_5_1_U826 add_ln261_1_fu_1474_p2 add_ln261_2_fu_1486_p2 select_ln261_2_fu_1033_p3 first_iter_1_fu_1077_p2 empty_96_fu_1044_p2 cmp112_fu_1049_p2 empty_97_fu_1505_p3 empty_98_fu_1511_p3 mac_muladd_9s_4ns_9ns_9_4_1_U828 mac_muladd_9s_4ns_9ns_9_4_1_U828 select_ln268_fu_1185_p3 select_ln268_1_fu_1192_p3 select_ln268_2_fu_1199_p3 select_ln268_3_fu_1206_p3 select_ln268_4_fu_1213_p3 select_ln268_5_fu_1220_p3 select_ln268_6_fu_1227_p3 select_ln268_7_fu_1234_p3 select_ln268_8_fu_1241_p3 select_ln268_9_fu_1248_p3 select_ln268_10_fu_1255_p3 select_ln268_11_fu_1262_p3 select_ln268_12_fu_1269_p3 select_ln268_13_fu_1276_p3 select_ln268_14_fu_1283_p3 select_ln268_15_fu_1290_p3 sparsemux_33_4_48_1_1_U827 and_ln17_fu_1531_p2 add_ln18_fu_1465_p2 y_fu_1536_p2 add_ln20_fu_1457_p2 y_4_fu_1470_p2 y_2_fu_1540_p3 icmp_ln21_fu_1573_p2 y_5_fu_1578_p3 icmp_ln22_fu_1585_p2 m_axi_gmem3_0_WDATA add_ln263_fu_1061_p2 icmp_ln263_1_fu_1097_p2 add_ln261_3_fu_938_p2 select_ln261_3_fu_944_p3"
+        },
+        {
+          "ModuleName": "load_tile",
+          "InstanceName": "grp_load_tile_fu_1192",
+          "BindInstances": "add_ln40_fu_554_p2 in_rows_fu_753_p2 add_ln40_2_fu_538_p2 in_cols_fu_558_p2 iy0_fu_759_p2 ix0_fu_563_p2 icmp_ln42_fu_598_p2 icmp_ln42_1_fu_603_p2 full_fu_608_p2 sub66_fu_614_p2 add67_fu_575_p2 cmp68_fu_619_p2 sub70_fu_623_p2 sub36_fu_627_p2 sub_ln61_fu_656_p2 sub58_fu_764_p2 cmp954_fu_770_p2 x_lo_fu_662_p3 c_fu_669_p3 seg_fu_676_p2 add_ln45_fu_775_p2 icmp_ln45_fu_783_p2 select_ln45_fu_788_p3 sub_ln45_fu_548_p2 xor_ln45_fu_590_p2 empty_78_fu_700_p2 smax1_fu_704_p3 empty_79_fu_710_p2 smax2_fu_715_p3 add_ln45_1_fu_727_p2 xor_ln45_1_fu_802_p2 empty_80_fu_808_p3 sub_ln44_fu_817_p2 icmp_ln107_fu_733_p2 add_ln107_fu_743_p2 wlen_fu_824_p3 cmp17830_fu_830_p2 empty_81_fu_840_p3 sub_ln109_fu_748_p2 add_ln109_fu_859_p2",
+          "Instances": [
+            {
+              "ModuleName": "load_tile_Outline_VITIS_LOOP_45_1",
+              "InstanceName": "grp_load_tile_Outline_VITIS_LOOP_45_1_fu_350",
+              "BindInstances": "cmp9444_fu_508_p2 tobool_fu_514_p2 icmp_ln45_fu_537_p2 add_ln45_1_fu_542_p2 mul_2ns_32ns_34_3_1_U143 add_ln44_fu_564_p2 add_ln44_1_fu_584_p2 add_ln74_2_fu_589_p2 add_ln75_fu_608_p2 icmp_ln75_fu_617_p2 r_2_fu_622_p2 sub_ln83_fu_652_p2 add_ln74_1_fu_685_p2 iy_fu_668_p2 xor_ln78_fu_697_p2 icmp_ln78_fu_673_p2 and_ln78_fu_703_p2 add_ln45_2_fu_738_p2",
+              "Instances": [
+                {
+                  "ModuleName": "load_tile_Pipeline_VITIS_LOOP_94_9",
+                  "InstanceName": "grp_load_tile_Pipeline_VITIS_LOOP_94_9_fu_362",
+                  "BindInstances": "icmp_ln94_fu_144_p2 add_ln94_fu_150_p2 add_ln97_fu_156_p2"
+                },
+                {
+                  "ModuleName": "load_tile_Pipeline_VITIS_LOOP_80_6",
+                  "InstanceName": "grp_load_tile_Pipeline_VITIS_LOOP_80_6_fu_377",
+                  "BindInstances": "icmp_ln80_fu_181_p2 add_ln80_fu_186_p2"
+                },
+                {
+                  "ModuleName": "load_tile_Pipeline_VITIS_LOOP_85_7",
+                  "InstanceName": "grp_load_tile_Pipeline_VITIS_LOOP_85_7_fu_396",
+                  "BindInstances": "icmp_ln85_fu_142_p2 add_ln85_fu_148_p2 add_ln87_fu_154_p2"
+                },
+                {
+                  "ModuleName": "load_tile_Pipeline_VITIS_LOOP_89_8",
+                  "InstanceName": "grp_load_tile_Pipeline_VITIS_LOOP_89_8_fu_411",
+                  "BindInstances": "icmp_ln89_fu_142_p2 add_ln91_fu_152_p2 add_ln89_fu_168_p2"
+                },
+                {
+                  "ModuleName": "load_tile_Pipeline_VITIS_LOOP_50_2",
+                  "InstanceName": "grp_load_tile_Pipeline_VITIS_LOOP_50_2_fu_427",
+                  "BindInstances": "icmp_ln50_fu_217_p2 add_ln50_fu_223_p2 sub_ln53_fu_284_p2 x_1_fu_307_p2 icmp_ln54_fu_313_p2 add_ln54_fu_318_p2 rb_1_fu_324_p3 x_2_fu_332_p3"
+                },
+                {
+                  "ModuleName": "load_tile_Pipeline_VITIS_LOOP_57_3",
+                  "InstanceName": "grp_load_tile_Pipeline_VITIS_LOOP_57_3_fu_447",
+                  "BindInstances": "icmp_ln57_fu_196_p2 add_ln57_fu_202_p2 add_ln61_fu_230_p2"
+                },
+                {
+                  "ModuleName": "load_tile_Pipeline_VITIS_LOOP_63_4",
+                  "InstanceName": "grp_load_tile_Pipeline_VITIS_LOOP_63_4_fu_462",
+                  "BindInstances": "icmp_ln63_fu_202_p2 sub_ln66_fu_247_p2 add_ln67_fu_265_p2 add_ln63_fu_218_p2"
+                }
+              ]
+            },
+            {
+              "ModuleName": "load_tile_Outline_VITIS_LOOP_109_10",
+              "InstanceName": "grp_load_tile_Outline_VITIS_LOOP_109_10_fu_391",
+              "BindInstances": "icmp_ln109_fu_576_p2 add_ln109_fu_581_p2 add_ln108_fu_606_p2 add_ln125_fu_621_p2",
+              "Instances": [
+                {
+                  "ModuleName": "load_tile_Pipeline_VITIS_LOOP_113_11",
+                  "InstanceName": "grp_load_tile_Pipeline_VITIS_LOOP_113_11_fu_274",
+                  "BindInstances": "icmp_ln113_fu_1143_p2 add_ln113_fu_1149_p2 kx_4_fu_1207_p2 icmp_ln117_fu_1213_p2 ky_5_fu_1333_p2 icmp_ln117_1_fu_1339_p2 add_ln117_fu_1344_p2 n_2_fu_1350_p3 ky_6_fu_1358_p3 n_3_fu_1366_p3 ky_2_fu_1373_p3 kx_1_fu_1218_p3"
+                },
+                {
+                  "ModuleName": "load_tile_Pipeline_VITIS_LOOP_119_12_VITIS_LOOP_121_13_VITIS_LOOP_122_14",
+                  "InstanceName": "grp_load_tile_Pipeline_VITIS_LOOP_119_12_VITIS_LOOP_121_13_VITIS_LOOP_122_14_fu_412",
+                  "BindInstances": "icmp_ln119_fu_1193_p2 add_ln119_1_fu_1198_p2 add_ln119_fu_1243_p2 icmp_ln121_fu_1249_p2 select_ln119_fu_1297_p3 xor_ln119_fu_1304_p2 icmp_ln122_fu_1309_p2 and_ln119_fu_1315_p2 select_ln119_1_fu_1255_p3 add_ln121_fu_1321_p2 or_ln121_fu_1327_p2 select_ln121_fu_1332_p3 select_ln121_1_fu_1340_p3 add_ln122_fu_1446_p2 add_ln121_1_fu_1263_p2 select_ln121_2_fu_1269_p3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ModuleName": "compute_tile",
+          "InstanceName": "grp_compute_tile_fu_1424",
+          "BindInstances": "empty_fu_475_p2 smax_fu_481_p3 empty_154_fu_489_p2 smax1_fu_495_p3 mul_31ns_31ns_62_3_1_U650 mul_32ns_62ns_94_5_1_U652 empty_155_fu_519_p2 smax26_fu_524_p3 mul_31ns_94ns_125_5_1_U651",
+          "Instances": [{
+              "ModuleName": "compute_tile_Pipeline_VITIS_LOOP_140_1_VITIS_LOOP_142_2_VITIS_LOOP_144_3_VITIS_L",
+              "InstanceName": "grp_compute_tile_Pipeline_VITIS_LOOP_140_1_VITIS_LOOP_142_2_VITIS_LOOP_144_3_VITIS_L_fu_242",
+              "BindInstances": "icmp_ln146_fu_1932_p2 icmp_ln140_fu_1806_p2 add_ln140_1_fu_1811_p2 add_ln140_fu_1860_p2 icmp_ln142_fu_1830_p2 select_ln140_fu_1943_p3 select_ln140_1_fu_1950_p3 icmp_ln144_fu_1817_p2 icmp_ln144_1_fu_1866_p2 select_ln140_2_fu_1871_p3 select_ln140_3_fu_1877_p3 add_ln142_fu_1956_p2 or_ln142_fu_1884_p2 select_ln142_fu_1962_p3 select_ln142_1_fu_1969_p3 select_ln142_2_fu_1976_p3 select_ln142_3_fu_1982_p3 add_ln144_fu_1989_p2 select_ln144_fu_1995_p3 select_ln144_1_fu_2003_p3 mac_muladd_9s_4ns_9ns_9_4_1_U491 empty_146_fu_2027_p2 sub_ln153_fu_2052_p2 mac_muladd_9s_4ns_9ns_9_4_1_U491 mul_16s_16s_32_1_1_U475 mac_muladd_16s_16s_32s_33_4_1_U492 mac_muladd_16s_16s_32s_33_4_1_U492 mac_muladd_16s_16s_48s_48_4_1_U508 mac_muladd_16s_16s_48s_48_4_1_U508 mac_muladd_16s_16s_33s_33_4_1_U509 mac_muladd_16s_16s_33s_33_4_1_U509 grp_fu_2973_p2 mac_muladd_16s_16s_48s_48_4_1_U508 mac_muladd_16s_16s_32s_33_4_1_U492 mac_muladd_16s_16s_33s_33_4_1_U509 add_ln154_3_fu_2713_p2 mul_16s_16s_32_1_1_U476 mac_muladd_16s_16s_32s_33_4_1_U493 mac_muladd_16s_16s_32s_33_4_1_U493 mac_muladd_16s_16s_48s_48_4_1_U510 mac_muladd_16s_16s_48s_48_4_1_U510 mac_muladd_16s_16s_33s_33_4_1_U511 mac_muladd_16s_16s_33s_33_4_1_U511 mul_16s_16s_32_1_1_U477 mac_muladd_16s_16s_32s_33_4_1_U494 mac_muladd_16s_16s_32s_33_4_1_U494 mac_muladd_16s_16s_48s_48_4_1_U512 mac_muladd_16s_16s_48s_48_4_1_U512 mac_muladd_16s_16s_33s_33_4_1_U513 mac_muladd_16s_16s_33s_33_4_1_U513 mul_16s_16s_32_1_1_U478 mac_muladd_16s_16s_32s_33_4_1_U495 mac_muladd_16s_16s_32s_33_4_1_U495 mac_muladd_16s_16s_48s_48_4_1_U514 mac_muladd_16s_16s_48s_48_4_1_U514 mac_muladd_16s_16s_33s_33_4_1_U515 mac_muladd_16s_16s_33s_33_4_1_U515 mul_16s_16s_32_1_1_U479 mac_muladd_16s_16s_32s_33_4_1_U496 mac_muladd_16s_16s_32s_33_4_1_U496 mac_muladd_16s_16s_48s_48_4_1_U516 mac_muladd_16s_16s_48s_48_4_1_U516 mac_muladd_16s_16s_33s_33_4_1_U517 mac_muladd_16s_16s_33s_33_4_1_U517 mul_16s_16s_32_1_1_U480 mac_muladd_16s_16s_32s_33_4_1_U497 mac_muladd_16s_16s_32s_33_4_1_U497 mac_muladd_16s_16s_48s_48_4_1_U518 mac_muladd_16s_16s_48s_48_4_1_U518 mac_muladd_16s_16s_33s_33_4_1_U519 mac_muladd_16s_16s_33s_33_4_1_U519 mul_16s_16s_32_1_1_U481 mac_muladd_16s_16s_32s_33_4_1_U498 mac_muladd_16s_16s_32s_33_4_1_U498 mac_muladd_16s_16s_48s_48_4_1_U520 mac_muladd_16s_16s_48s_48_4_1_U520 mac_muladd_16s_16s_33s_33_4_1_U521 mac_muladd_16s_16s_33s_33_4_1_U521 mul_16s_16s_32_1_1_U482 mac_muladd_16s_16s_32s_33_4_1_U499 mac_muladd_16s_16s_32s_33_4_1_U499 mac_muladd_16s_16s_48s_48_4_1_U522 mac_muladd_16s_16s_48s_48_4_1_U522 mac_muladd_16s_16s_33s_33_4_1_U523 mac_muladd_16s_16s_33s_33_4_1_U523 mul_16s_16s_32_1_1_U483 mac_muladd_16s_16s_32s_33_4_1_U500 mac_muladd_16s_16s_32s_33_4_1_U500 mac_muladd_16s_16s_48s_48_4_1_U524 mac_muladd_16s_16s_48s_48_4_1_U524 mac_muladd_16s_16s_33s_33_4_1_U525 mac_muladd_16s_16s_33s_33_4_1_U525 mul_16s_16s_32_1_1_U484 mac_muladd_16s_16s_32s_33_4_1_U501 mac_muladd_16s_16s_32s_33_4_1_U501 mac_muladd_16s_16s_48s_48_4_1_U526 mac_muladd_16s_16s_48s_48_4_1_U526 mac_muladd_16s_16s_33s_33_4_1_U527 mac_muladd_16s_16s_33s_33_4_1_U527 mul_16s_16s_32_1_1_U485 mac_muladd_16s_16s_32s_33_4_1_U502 mac_muladd_16s_16s_32s_33_4_1_U502 mac_muladd_16s_16s_48s_48_4_1_U528 mac_muladd_16s_16s_48s_48_4_1_U528 mac_muladd_16s_16s_33s_33_4_1_U529 mac_muladd_16s_16s_33s_33_4_1_U529 mul_16s_16s_32_1_1_U486 mac_muladd_16s_16s_32s_33_4_1_U503 mac_muladd_16s_16s_32s_33_4_1_U503 mac_muladd_16s_16s_48s_48_4_1_U530 mac_muladd_16s_16s_48s_48_4_1_U530 mac_muladd_16s_16s_33s_33_4_1_U531 mac_muladd_16s_16s_33s_33_4_1_U531 mul_16s_16s_32_1_1_U487 mac_muladd_16s_16s_32s_33_4_1_U504 mac_muladd_16s_16s_32s_33_4_1_U504 mac_muladd_16s_16s_48s_48_4_1_U532 mac_muladd_16s_16s_48s_48_4_1_U532 mac_muladd_16s_16s_33s_33_4_1_U533 mac_muladd_16s_16s_33s_33_4_1_U533 mul_16s_16s_32_1_1_U488 mac_muladd_16s_16s_32s_33_4_1_U505 mac_muladd_16s_16s_32s_33_4_1_U505 mac_muladd_16s_16s_48s_48_4_1_U534 mac_muladd_16s_16s_48s_48_4_1_U534 mac_muladd_16s_16s_33s_33_4_1_U535 mac_muladd_16s_16s_33s_33_4_1_U535 mul_16s_16s_32_1_1_U489 mac_muladd_16s_16s_32s_33_4_1_U506 mac_muladd_16s_16s_32s_33_4_1_U506 mac_muladd_16s_16s_48s_48_4_1_U536 mac_muladd_16s_16s_48s_48_4_1_U536 mac_muladd_16s_16s_33s_33_4_1_U537 mac_muladd_16s_16s_33s_33_4_1_U537 mul_16s_16s_32_1_1_U490 mac_muladd_16s_16s_32s_33_4_1_U507 mac_muladd_16s_16s_32s_33_4_1_U507 mac_muladd_16s_16s_48s_48_4_1_U538 mac_muladd_16s_16s_48s_48_4_1_U538 mac_muladd_16s_16s_33s_33_4_1_U539 mac_muladd_16s_16s_33s_33_4_1_U539 grp_fu_2991_p2 mac_muladd_16s_16s_48s_48_4_1_U510 mac_muladd_16s_16s_32s_33_4_1_U493 mac_muladd_16s_16s_33s_33_4_1_U511 add_ln154_7_fu_2721_p2 grp_fu_3009_p2 mac_muladd_16s_16s_48s_48_4_1_U512 mac_muladd_16s_16s_32s_33_4_1_U494 mac_muladd_16s_16s_33s_33_4_1_U513 add_ln154_11_fu_2729_p2 grp_fu_3027_p2 mac_muladd_16s_16s_48s_48_4_1_U514 mac_muladd_16s_16s_32s_33_4_1_U495 mac_muladd_16s_16s_33s_33_4_1_U515 add_ln154_15_fu_2737_p2 grp_fu_3045_p2 mac_muladd_16s_16s_48s_48_4_1_U516 mac_muladd_16s_16s_32s_33_4_1_U496 mac_muladd_16s_16s_33s_33_4_1_U517 add_ln154_19_fu_2745_p2 grp_fu_3063_p2 mac_muladd_16s_16s_48s_48_4_1_U518 mac_muladd_16s_16s_32s_33_4_1_U497 mac_muladd_16s_16s_33s_33_4_1_U519 add_ln154_23_fu_2753_p2 grp_fu_3081_p2 mac_muladd_16s_16s_48s_48_4_1_U520 mac_muladd_16s_16s_32s_33_4_1_U498 mac_muladd_16s_16s_33s_33_4_1_U521 add_ln154_27_fu_2761_p2 grp_fu_3099_p2 mac_muladd_16s_16s_48s_48_4_1_U522 mac_muladd_16s_16s_32s_33_4_1_U499 mac_muladd_16s_16s_33s_33_4_1_U523 add_ln154_31_fu_2769_p2 grp_fu_3117_p2 mac_muladd_16s_16s_48s_48_4_1_U524 mac_muladd_16s_16s_32s_33_4_1_U500 mac_muladd_16s_16s_33s_33_4_1_U525 add_ln154_35_fu_2777_p2 grp_fu_3135_p2 mac_muladd_16s_16s_48s_48_4_1_U526 mac_muladd_16s_16s_32s_33_4_1_U501 mac_muladd_16s_16s_33s_33_4_1_U527 add_ln154_39_fu_2785_p2 grp_fu_3153_p2 mac_muladd_16s_16s_48s_48_4_1_U528 mac_muladd_16s_16s_32s_33_4_1_U502 mac_muladd_16s_16s_33s_33_4_1_U529 add_ln154_43_fu_2793_p2 grp_fu_3171_p2 mac_muladd_16s_16s_48s_48_4_1_U530 mac_muladd_16s_16s_32s_33_4_1_U503 mac_muladd_16s_16s_33s_33_4_1_U531 add_ln154_47_fu_2801_p2 grp_fu_3189_p2 mac_muladd_16s_16s_48s_48_4_1_U532 mac_muladd_16s_16s_32s_33_4_1_U504 mac_muladd_16s_16s_33s_33_4_1_U533 add_ln154_51_fu_2809_p2 grp_fu_3207_p2 mac_muladd_16s_16s_48s_48_4_1_U534 mac_muladd_16s_16s_32s_33_4_1_U505 mac_muladd_16s_16s_33s_33_4_1_U535 add_ln154_55_fu_2817_p2 grp_fu_3225_p2 mac_muladd_16s_16s_48s_48_4_1_U536 mac_muladd_16s_16s_32s_33_4_1_U506 mac_muladd_16s_16s_33s_33_4_1_U537 add_ln154_59_fu_2825_p2 grp_fu_3243_p2 mac_muladd_16s_16s_48s_48_4_1_U538 mac_muladd_16s_16s_32s_33_4_1_U507 mac_muladd_16s_16s_33s_33_4_1_U539 add_ln154_63_fu_2833_p2 add_ln146_fu_2076_p2 add_ln144_1_fu_1901_p2 select_ln144_2_fu_1907_p3 add_ln142_1_fu_1835_p2 select_ln142_4_fu_1841_p3"
+            }]
+        }
+      ]
+    },
+    "Info": {
+      "conv_layer_Pipeline_VITIS_LOOP_221_4": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "conv_layer_Pipeline_VITIS_LOOP_226_5_VITIS_LOOP_227_6": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "load_tile_Pipeline_VITIS_LOOP_94_9": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "load_tile_Pipeline_VITIS_LOOP_80_6": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "load_tile_Pipeline_VITIS_LOOP_85_7": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "load_tile_Pipeline_VITIS_LOOP_89_8": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "load_tile_Pipeline_VITIS_LOOP_50_2": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "load_tile_Pipeline_VITIS_LOOP_57_3": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "load_tile_Pipeline_VITIS_LOOP_63_4": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "load_tile_Outline_VITIS_LOOP_45_1": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "0",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "load_tile_Pipeline_VITIS_LOOP_113_11": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "load_tile_Pipeline_VITIS_LOOP_119_12_VITIS_LOOP_121_13_VITIS_LOOP_122_14": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "load_tile_Outline_VITIS_LOOP_109_10": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "0",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "load_tile": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "0",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "compute_tile_Pipeline_VITIS_LOOP_140_1_VITIS_LOOP_142_2_VITIS_LOOP_144_3_VITIS_L": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "compute_tile": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "0",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "conv_layer_Pipeline_VITIS_LOOP_273_12_VITIS_LOOP_274_13_VITIS_LOOP_276_14": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "conv_layer_Pipeline_VITIS_LOOP_260_9_VITIS_LOOP_261_10_VITIS_LOOP_263_11": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "conv_layer": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "0",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      }
+    },
+    "Metrics": {
+      "conv_layer_Pipeline_VITIS_LOOP_221_4": {
+        "Latency": {
+          "LatencyBest": "12",
+          "LatencyAvg": "15",
+          "LatencyWorst": "19",
+          "PipelineIIMin": "10",
+          "PipelineIIMax": "17",
+          "PipelineII": "10 ~ 17",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "8.00",
+          "Uncertainty": "2.16",
+          "Estimate": "5.840"
+        },
+        "Loops": [{
+            "Name": "VITIS_LOOP_221_4",
+            "TripCount": "",
+            "LatencyMin": "10",
+            "LatencyMax": "17",
+            "Latency": "10 ~ 17",
+            "PipelineII": "1",
+            "PipelineDepth": "3"
+          }],
+        "Area": {
+          "FF": "1108",
+          "AVAIL_FF": "106400",
+          "UTIL_FF": "1",
+          "LUT": "245",
+          "AVAIL_LUT": "53200",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "280",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "220",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "0",
+          "UTIL_URAM": "0"
+        }
+      },
+      "conv_layer_Pipeline_VITIS_LOOP_226_5_VITIS_LOOP_227_6": {
+        "Latency": {
+          "LatencyBest": "681",
+          "LatencyAvg": "681",
+          "LatencyWorst": "681",
+          "PipelineII": "677",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "8.00",
+          "Uncertainty": "2.16",
+          "Estimate": "6.363"
+        },
+        "Loops": [{
+            "Name": "VITIS_LOOP_226_5_VITIS_LOOP_227_6",
+            "TripCount": "676",
+            "Latency": "679",
+            "PipelineII": "1",
+            "PipelineDepth": "5"
+          }],
+        "Area": {
+          "DSP": "1",
+          "AVAIL_DSP": "220",
+          "UTIL_DSP": "~0",
+          "FF": "102",
+          "AVAIL_FF": "106400",
+          "UTIL_FF": "~0",
+          "LUT": "163",
+          "AVAIL_LUT": "53200",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "280",
+          "UTIL_BRAM": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "0",
+          "UTIL_URAM": "0"
+        }
+      },
+      "load_tile_Pipeline_VITIS_LOOP_94_9": {
+        "Latency": {
+          "LatencyBest": "15",
+          "LatencyAvg": "22",
+          "LatencyWorst": "30",
+          "PipelineIIMin": "14",
+          "PipelineIIMax": "29",
+          "PipelineII": "14 ~ 29",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "8.00",
+          "Uncertainty": "2.16",
+          "Estimate": "5.728"
+        },
+        "Loops": [{
+            "Name": "VITIS_LOOP_94_9",
+            "TripCount": "",
+            "LatencyMin": "13",
+            "LatencyMax": "28",
+            "Latency": "13 ~ 28",
+            "PipelineII": "1",
+            "PipelineDepth": "2"
+          }],
+        "Area": {
+          "FF": "23",
+          "AVAIL_FF": "106400",
+          "UTIL_FF": "~0",
+          "LUT": "103",
+          "AVAIL_LUT": "53200",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "280",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "220",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "0",
+          "UTIL_URAM": "0"
+        }
+      },
+      "load_tile_Pipeline_VITIS_LOOP_80_6": {
+        "Latency": {
+          "LatencyBest": "16",
+          "LatencyAvg": "23",
+          "LatencyWorst": "31",
+          "PipelineIIMin": "14",
+          "PipelineIIMax": "29",
+          "PipelineII": "14 ~ 29",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "8.00",
+          "Uncertainty": "2.16",
+          "Estimate": "5.840"
+        },
+        "Loops": [{
+            "Name": "VITIS_LOOP_80_6",
+            "TripCount": "",
+            "LatencyMin": "14",
+            "LatencyMax": "29",
+            "Latency": "14 ~ 29",
+            "PipelineII": "1",
+            "PipelineDepth": "3"
+          }],
+        "Area": {
+          "FF": "171",
+          "AVAIL_FF": "106400",
+          "UTIL_FF": "~0",
+          "LUT": "211",
+          "AVAIL_LUT": "53200",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "280",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "220",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "0",
+          "UTIL_URAM": "0"
+        }
+      },
+      "load_tile_Pipeline_VITIS_LOOP_85_7": {
+        "Latency": {
+          "LatencyBest": "2",
+          "LatencyAvg": "",
+          "LatencyWorst": "3",
+          "PipelineIIMin": "1",
+          "PipelineIIMax": "2",
+          "PipelineII": "1 ~ 2",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "8.00",
+          "Uncertainty": "2.16",
+          "Estimate": "5.728"
+        },
+        "Loops": [{
+            "Name": "VITIS_LOOP_85_7",
+            "TripCount": "",
+            "LatencyMin": "0",
+            "LatencyMax": "1",
+            "Latency": "0 ~ 1",
+            "PipelineII": "1",
+            "PipelineDepth": "2"
+          }],
+        "Area": {
+          "FF": "23",
+          "AVAIL_FF": "106400",
+          "UTIL_FF": "~0",
+          "LUT": "103",
+          "AVAIL_LUT": "53200",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "280",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "220",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "0",
+          "UTIL_URAM": "0"
+        }
+      },
+      "load_tile_Pipeline_VITIS_LOOP_89_8": {
+        "Latency": {
+          "LatencyBest": "2",
+          "LatencyAvg": "",
+          "LatencyWorst": "3",
+          "PipelineIIMin": "1",
+          "PipelineIIMax": "2",
+          "PipelineII": "1 ~ 2",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "8.00",
+          "Uncertainty": "2.16",
+          "Estimate": "5.728"
+        },
+        "Loops": [{
+            "Name": "VITIS_LOOP_89_8",
+            "TripCount": "",
+            "LatencyMin": "0",
+            "LatencyMax": "1",
+            "Latency": "0 ~ 1",
+            "PipelineII": "1",
+            "PipelineDepth": "2"
+          }],
+        "Area": {
+          "FF": "45",
+          "AVAIL_FF": "106400",
+          "UTIL_FF": "~0",
+          "LUT": "129",
+          "AVAIL_LUT": "53200",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "280",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "220",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "0",
+          "UTIL_URAM": "0"
+        }
+      },
+      "load_tile_Pipeline_VITIS_LOOP_50_2": {
+        "Latency": {
+          "LatencyBest": "172",
+          "LatencyAvg": "425",
+          "LatencyWorst": "679",
+          "PipelineIIMin": "170",
+          "PipelineIIMax": "677",
+          "PipelineII": "170 ~ 677",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "8.00",
+          "Uncertainty": "2.16",
+          "Estimate": "7.390"
+        },
+        "Loops": [{
+            "Name": "VITIS_LOOP_50_2",
+            "TripCount": "",
+            "LatencyMin": "170",
+            "LatencyMax": "677",
+            "Latency": "170 ~ 677",
+            "PipelineII": "1",
+            "PipelineDepth": "3"
+          }],
+        "Area": {
+          "FF": "127",
+          "AVAIL_FF": "106400",
+          "UTIL_FF": "~0",
+          "LUT": "360",
+          "AVAIL_LUT": "53200",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "280",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "220",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "0",
+          "UTIL_URAM": "0"
+        }
+      },
+      "load_tile_Pipeline_VITIS_LOOP_57_3": {
+        "Latency": {
+          "LatencyBest": "18",
+          "LatencyAvg": "24",
+          "LatencyWorst": "31",
+          "PipelineIIMin": "16",
+          "PipelineIIMax": "29",
+          "PipelineII": "16 ~ 29",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "8.00",
+          "Uncertainty": "2.16",
+          "Estimate": "5.728"
+        },
+        "Loops": [{
+            "Name": "VITIS_LOOP_57_3",
+            "TripCount": "",
+            "LatencyMin": "16",
+            "LatencyMax": "29",
+            "Latency": "16 ~ 29",
+            "PipelineII": "1",
+            "PipelineDepth": "3"
+          }],
+        "Area": {
+          "FF": "35",
+          "AVAIL_FF": "106400",
+          "UTIL_FF": "~0",
+          "LUT": "103",
+          "AVAIL_LUT": "53200",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "280",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "220",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "0",
+          "UTIL_URAM": "0"
+        }
+      },
+      "load_tile_Pipeline_VITIS_LOOP_63_4": {
+        "Latency": {
+          "LatencyBest": "16",
+          "LatencyAvg": "22",
+          "LatencyWorst": "29",
+          "PipelineIIMin": "14",
+          "PipelineIIMax": "27",
+          "PipelineII": "14 ~ 27",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "8.00",
+          "Uncertainty": "2.16",
+          "Estimate": "5.728"
+        },
+        "Loops": [{
+            "Name": "VITIS_LOOP_63_4",
+            "TripCount": "",
+            "LatencyMin": "14",
+            "LatencyMax": "27",
+            "Latency": "14 ~ 27",
+            "PipelineII": "1",
+            "PipelineDepth": "3"
+          }],
+        "Area": {
+          "FF": "35",
+          "AVAIL_FF": "106400",
+          "UTIL_FF": "~0",
+          "LUT": "123",
+          "AVAIL_LUT": "53200",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "280",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "220",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "0",
+          "UTIL_URAM": "0"
+        }
+      },
+      "load_tile_Outline_VITIS_LOOP_45_1": {
+        "Latency": {
+          "LatencyBest": "451",
+          "LatencyAvg": "",
+          "LatencyWorst": "5965",
+          "PipelineIIMin": "451",
+          "PipelineIIMax": "5965",
+          "PipelineII": "451 ~ 5965",
+          "PipelineDepth": "",
+          "PipelineType": "no"
+        },
+        "Timing": {
+          "Target": "8.00",
+          "Uncertainty": "2.16",
+          "Estimate": "7.390"
+        },
+        "Loops": [{
+            "Name": "VITIS_LOOP_45_1",
+            "TripCount": "",
+            "LatencyMin": "450",
+            "LatencyMax": "5964",
+            "Latency": "450 ~ 5964",
+            "PipelineII": "",
+            "PipelineDepthMin": "150",
+            "PipelineDepthMax": "1491",
+            "PipelineDepth": "150 ~ 1491",
+            "Loops": [{
+                "Name": "VITIS_LOOP_75_5",
+                "TripCount": "",
+                "LatencyMin": "143",
+                "LatencyMax": "1484",
+                "Latency": "143 ~ 1484",
+                "PipelineII": "",
+                "PipelineDepthMin": "11",
+                "PipelineDepthMax": "53",
+                "PipelineDepth": "11 ~ 53"
+              }]
+          }],
+        "Area": {
+          "DSP": "0",
+          "AVAIL_DSP": "220",
+          "UTIL_DSP": "0",
+          "FF": "1550",
+          "AVAIL_FF": "106400",
+          "UTIL_FF": "1",
+          "LUT": "3267",
+          "AVAIL_LUT": "53200",
+          "UTIL_LUT": "6",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "280",
+          "UTIL_BRAM": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "0",
+          "UTIL_URAM": "0"
+        }
+      },
+      "load_tile_Pipeline_VITIS_LOOP_113_11": {
+        "Latency": {
+          "LatencyBest": "8",
+          "LatencyAvg": "24",
+          "LatencyWorst": "40",
+          "PipelineIIMin": "5",
+          "PipelineIIMax": "37",
+          "PipelineII": "5 ~ 37",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "8.00",
+          "Uncertainty": "2.16",
+          "Estimate": "7.390"
+        },
+        "Loops": [{
+            "Name": "VITIS_LOOP_113_11",
+            "TripCount": "",
+            "LatencyMin": "6",
+            "LatencyMax": "38",
+            "Latency": "6 ~ 38",
+            "PipelineII": "1",
+            "PipelineDepth": "3"
+          }],
+        "Area": {
+          "FF": "157",
+          "AVAIL_FF": "106400",
+          "UTIL_FF": "~0",
+          "LUT": "526",
+          "AVAIL_LUT": "53200",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "280",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "220",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "0",
+          "UTIL_URAM": "0"
+        }
+      },
+      "load_tile_Pipeline_VITIS_LOOP_119_12_VITIS_LOOP_121_13_VITIS_LOOP_122_14": {
+        "Latency": {
+          "LatencyBest": "3",
+          "LatencyAvg": "",
+          "LatencyWorst": "13",
+          "PipelineIIMin": "1",
+          "PipelineIIMax": "10",
+          "PipelineII": "1 ~ 10",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "8.00",
+          "Uncertainty": "2.16",
+          "Estimate": "5.638"
+        },
+        "Loops": [{
+            "Name": "VITIS_LOOP_119_12_VITIS_LOOP_121_13_VITIS_LOOP_122_14",
+            "TripCount": "",
+            "LatencyMin": "1",
+            "LatencyMax": "11",
+            "Latency": "1 ~ 11",
+            "PipelineII": "1",
+            "PipelineDepth": "4"
+          }],
+        "Area": {
+          "FF": "222",
+          "AVAIL_FF": "106400",
+          "UTIL_FF": "~0",
+          "LUT": "463",
+          "AVAIL_LUT": "53200",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "280",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "220",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "0",
+          "UTIL_URAM": "0"
+        }
+      },
+      "load_tile_Outline_VITIS_LOOP_109_10": {
+        "Latency": {
+          "LatencyBest": "217",
+          "LatencyAvg": "",
+          "LatencyWorst": "1057",
+          "PipelineIIMin": "217",
+          "PipelineIIMax": "1057",
+          "PipelineII": "217 ~ 1057",
+          "PipelineDepth": "",
+          "PipelineType": "no"
+        },
+        "Timing": {
+          "Target": "8.00",
+          "Uncertainty": "2.16",
+          "Estimate": "7.390"
+        },
+        "Loops": [{
+            "Name": "VITIS_LOOP_109_10",
+            "TripCount": "",
+            "LatencyMin": "216",
+            "LatencyMax": "1056",
+            "Latency": "216 ~ 1056",
+            "PipelineII": "",
+            "PipelineDepthMin": "24",
+            "PipelineDepthMax": "66",
+            "PipelineDepth": "24 ~ 66"
+          }],
+        "Area": {
+          "FF": "572",
+          "AVAIL_FF": "106400",
+          "UTIL_FF": "~0",
+          "LUT": "4964",
+          "AVAIL_LUT": "53200",
+          "UTIL_LUT": "9",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "280",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "220",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "0",
+          "UTIL_URAM": "0"
+        }
+      },
+      "load_tile": {
+        "Latency": {
+          "LatencyBest": "1",
+          "LatencyAvg": "",
+          "LatencyWorst": "5969",
+          "PipelineIIMin": "1",
+          "PipelineIIMax": "5969",
+          "PipelineII": "1 ~ 5969",
+          "PipelineDepth": "",
+          "PipelineType": "no"
+        },
+        "Timing": {
+          "Target": "8.00",
+          "Uncertainty": "2.16",
+          "Estimate": "7.390"
+        },
+        "Area": {
+          "DSP": "0",
+          "AVAIL_DSP": "220",
+          "UTIL_DSP": "0",
+          "FF": "3043",
+          "AVAIL_FF": "106400",
+          "UTIL_FF": "2",
+          "LUT": "9728",
+          "AVAIL_LUT": "53200",
+          "UTIL_LUT": "18",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "280",
+          "UTIL_BRAM": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "0",
+          "UTIL_URAM": "0"
+        }
+      },
+      "compute_tile_Pipeline_VITIS_LOOP_140_1_VITIS_LOOP_142_2_VITIS_LOOP_144_3_VITIS_L": {
+        "Latency": {
+          "LatencyBest": "180",
+          "LatencyAvg": "1455",
+          "LatencyWorst": "6095",
+          "PipelineIIMin": "170",
+          "PipelineIIMax": "6085",
+          "PipelineII": "170 ~ 6085",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "8.00",
+          "Uncertainty": "2.16",
+          "Estimate": "8.560"
+        },
+        "Loops": [{
+            "Name": "VITIS_LOOP_140_1_VITIS_LOOP_142_2_VITIS_LOOP_144_3_VITIS_LOOP_146_4",
+            "TripCount": "",
+            "LatencyMin": "178",
+            "LatencyMax": "6093",
+            "Latency": "178 ~ 6093",
+            "PipelineII": "1",
+            "PipelineDepth": "11"
+          }],
+        "Area": {
+          "DSP": "65",
+          "AVAIL_DSP": "220",
+          "UTIL_DSP": "29",
+          "FF": "4189",
+          "AVAIL_FF": "106400",
+          "UTIL_FF": "3",
+          "LUT": "4249",
+          "AVAIL_LUT": "53200",
+          "UTIL_LUT": "7",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "280",
+          "UTIL_BRAM": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "0",
+          "UTIL_URAM": "0"
+        }
+      },
+      "compute_tile": {
+        "Latency": {
+          "LatencyBest": "1",
+          "LatencyAvg": "736",
+          "LatencyWorst": "6110",
+          "PipelineIIMin": "1",
+          "PipelineIIMax": "6110",
+          "PipelineII": "1 ~ 6110",
+          "PipelineDepth": "",
+          "PipelineType": "no"
+        },
+        "Timing": {
+          "Target": "8.00",
+          "Uncertainty": "2.16",
+          "Estimate": "8.560"
+        },
+        "Area": {
+          "DSP": "89",
+          "AVAIL_DSP": "220",
+          "UTIL_DSP": "40",
+          "FF": "5624",
+          "AVAIL_FF": "106400",
+          "UTIL_FF": "5",
+          "LUT": "5090",
+          "AVAIL_LUT": "53200",
+          "UTIL_LUT": "9",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "280",
+          "UTIL_BRAM": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "0",
+          "UTIL_URAM": "0"
+        }
+      },
+      "conv_layer_Pipeline_VITIS_LOOP_273_12_VITIS_LOOP_274_13_VITIS_LOOP_276_14": {
+        "Latency": {
+          "LatencyBest": "596",
+          "LatencyAvg": "1316",
+          "LatencyWorst": "2724",
+          "PipelineIIMin": "577",
+          "PipelineIIMax": "2705",
+          "PipelineII": "577 ~ 2705",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "8.00",
+          "Uncertainty": "2.16",
+          "Estimate": "8.359"
+        },
+        "Loops": [{
+            "Name": "VITIS_LOOP_273_12_VITIS_LOOP_274_13_VITIS_LOOP_276_14",
+            "TripCount": "",
+            "LatencyMin": "594",
+            "LatencyMax": "2722",
+            "Latency": "594 ~ 2722",
+            "PipelineII": "1",
+            "PipelineDepth": "20"
+          }],
+        "Area": {
+          "DSP": "17",
+          "AVAIL_DSP": "220",
+          "UTIL_DSP": "7",
+          "FF": "3339",
+          "AVAIL_FF": "106400",
+          "UTIL_FF": "3",
+          "LUT": "3896",
+          "AVAIL_LUT": "53200",
+          "UTIL_LUT": "7",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "280",
+          "UTIL_BRAM": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "0",
+          "UTIL_URAM": "0"
+        }
+      },
+      "conv_layer_Pipeline_VITIS_LOOP_260_9_VITIS_LOOP_261_10_VITIS_LOOP_263_11": {
+        "Latency": {
+          "LatencyBest": "2722",
+          "LatencyAvg": "5794",
+          "LatencyWorst": "10834",
+          "PipelineIIMin": "2705",
+          "PipelineIIMax": "10817",
+          "PipelineII": "2705 ~ 10817",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "8.00",
+          "Uncertainty": "2.16",
+          "Estimate": "8.389"
+        },
+        "Loops": [{
+            "Name": "VITIS_LOOP_260_9_VITIS_LOOP_261_10_VITIS_LOOP_263_11",
+            "TripCount": "",
+            "LatencyMin": "2720",
+            "LatencyMax": "10832",
+            "Latency": "2720 ~ 10832",
+            "PipelineII": "1",
+            "PipelineDepth": "18"
+          }],
+        "Area": {
+          "DSP": "16",
+          "AVAIL_DSP": "220",
+          "UTIL_DSP": "7",
+          "FF": "3921",
+          "AVAIL_FF": "106400",
+          "UTIL_FF": "3",
+          "LUT": "4381",
+          "AVAIL_LUT": "53200",
+          "UTIL_LUT": "8",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "280",
+          "UTIL_BRAM": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "0",
+          "UTIL_URAM": "0"
+        }
+      },
+      "conv_layer": {
+        "Latency": {
+          "LatencyBest": "13",
+          "LatencyAvg": "",
+          "LatencyWorst": "25929173092",
+          "PipelineIIMin": "14",
+          "PipelineIIMax": "25929173093",
+          "PipelineII": "14 ~ 25929173093",
+          "PipelineDepth": "",
+          "PipelineType": "no"
+        },
+        "Timing": {
+          "Target": "8.00",
+          "Uncertainty": "2.16",
+          "Estimate": "8.560"
+        },
+        "Loops": [{
+            "Name": "VITIS_LOOP_208_1",
+            "TripCount": "",
+            "LatencyMin": "9",
+            "LatencyMax": "25929173088",
+            "Latency": "9 ~ 25929173088",
+            "PipelineII": "",
+            "PipelineDepthMin": "9",
+            "PipelineDepthMax": "1620573318",
+            "PipelineDepth": "9 ~ 1620573318",
+            "Loops": [{
+                "Name": "VITIS_LOOP_210_2",
+                "TripCount": "",
+                "LatencyMin": "3",
+                "LatencyMax": "1620573312",
+                "Latency": "3 ~ 1620573312",
+                "PipelineII": "",
+                "PipelineDepthMin": "3",
+                "PipelineDepthMax": "101285832",
+                "PipelineDepth": "3 ~ 101285832",
+                "Loops": [{
+                    "Name": "VITIS_LOOP_213_3",
+                    "TripCount": "",
+                    "LatencyMin": "2626",
+                    "LatencyMax": "101285824",
+                    "Latency": "2626 ~ 101285824",
+                    "PipelineII": "",
+                    "PipelineDepthMin": "1313",
+                    "PipelineDepthMax": "1582591",
+                    "PipelineDepth": "1313 ~ 1582591",
+                    "Loops": [{
+                        "Name": "VITIS_LOOP_237_8",
+                        "TripCount": "",
+                        "LatencyMin": "8",
+                        "LatencyMax": "1571041",
+                        "Latency": "8 ~ 1571041",
+                        "PipelineII": "",
+                        "PipelineDepthMin": "4",
+                        "PipelineDepthMax": "6113",
+                        "PipelineDepth": "4 ~ 6113"
+                      }]
+                  }]
+              }]
+          }],
+        "Area": {
+          "BRAM_18K": "112",
+          "AVAIL_BRAM": "280",
+          "UTIL_BRAM": "40",
+          "DSP": "141",
+          "AVAIL_DSP": "220",
+          "UTIL_DSP": "64",
+          "FF": "28971",
+          "AVAIL_FF": "106400",
+          "UTIL_FF": "27",
+          "LUT": "42220",
+          "AVAIL_LUT": "53200",
+          "UTIL_LUT": "79",
+          "URAM": "0",
+          "AVAIL_URAM": "0",
+          "UTIL_URAM": "0"
+        }
+      }
+    }
+  },
+  "GenerateBdFiles": "0",
+  "GenData": {
+    "DataVersion": "0.2",
+    "Time": "2026-11-17 23:26:56 +0530",
+    "ToolName": "vitis_hls",
+    "ToolVersion": "2025.1"
+  }
+}

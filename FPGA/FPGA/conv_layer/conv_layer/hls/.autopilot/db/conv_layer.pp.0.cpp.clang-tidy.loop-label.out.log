@@ -1,0 +1,190 @@
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:2501:5: warning: Added loop label VITIS_LOOP_676_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^~~
+    VITIS_LOOP_676_1: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:2501:5: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:2515:5: warning: Added loop label VITIS_LOOP_690_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^~~
+    VITIS_LOOP_690_1: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:2515:5: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:2529:5: warning: Added loop label VITIS_LOOP_704_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^~~
+    VITIS_LOOP_704_1: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:2529:5: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:4497:7: warning: Added loop label VITIS_LOOP_1248_1:   [xilinx-label-all-loops]
+      for (i = 0; i < __N - 1; ++i) {
+      ^~~
+      VITIS_LOOP_1248_1: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:4497:7: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6489:5: warning: Added loop label VITIS_LOOP_45_1:   [xilinx-label-all-loops]
+    for(int n = 0; n < n_valid; n++){
+    ^~~
+    VITIS_LOOP_45_1: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6489:5: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6494:13: warning: Added loop label VITIS_LOOP_50_2:   [xilinx-label-all-loops]
+            for(int i = 0; i < plane; i++){
+            ^~~
+            VITIS_LOOP_50_2: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6494:13: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6501:17: warning: Added loop label VITIS_LOOP_57_3:   [xilinx-label-all-loops]
+                for(int c = 0; c < in_cols; c++){
+                ^~~
+                VITIS_LOOP_57_3: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6501:17: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6507:17: warning: Added loop label VITIS_LOOP_63_4:   [xilinx-label-all-loops]
+                for(int r = 1; r < in_rows - 1; r++){
+                ^~~
+                VITIS_LOOP_63_4: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6507:17: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6519:13: warning: Added loop label VITIS_LOOP_75_5:   [xilinx-label-all-loops]
+            for(int r = 0; r < in_rows; r++){
+            ^~~
+            VITIS_LOOP_75_5: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6519:13: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6524:21: warning: Added loop label VITIS_LOOP_80_6:   [xilinx-label-all-loops]
+                    for(int c = 0; c < seg; c++){
+                    ^~~
+                    VITIS_LOOP_80_6: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6524:21: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6529:21: warning: Added loop label VITIS_LOOP_85_7:   [xilinx-label-all-loops]
+                    for(int c = 0; c < x_lo; c++){
+                    ^~~
+                    VITIS_LOOP_85_7: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6529:21: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6533:21: warning: Added loop label VITIS_LOOP_89_8:   [xilinx-label-all-loops]
+                    for(int c = x_hi; c < in_cols; c++){
+                    ^~~
+                    VITIS_LOOP_89_8: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6533:21: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6538:21: warning: Added loop label VITIS_LOOP_94_9:   [xilinx-label-all-loops]
+                    for(int c = 0; c < in_cols; c++){
+                    ^~~
+                    VITIS_LOOP_94_9: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6538:21: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6553:5: warning: Added loop label VITIS_LOOP_109_10:   [xilinx-label-all-loops]
+    for(int m = 0; m < m_valid; m++){
+    ^~~
+    VITIS_LOOP_109_10: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6553:5: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6557:9: warning: Added loop label VITIS_LOOP_113_11:   [xilinx-label-all-loops]
+        for(int i = 0; i < wlen; i++){
+        ^~~
+        VITIS_LOOP_113_11: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6557:9: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6563:9: warning: Added loop label VITIS_LOOP_119_12:   [xilinx-label-all-loops]
+        for(int nz = n_valid; nz < 4; nz++){
+        ^~~
+        VITIS_LOOP_119_12: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6563:9: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6565:2: warning: Added loop label VITIS_LOOP_121_13:   [xilinx-label-all-loops]
+ for(int ky2 = 0; ky2 < 3; ky2++)
+ ^~~
+ VITIS_LOOP_121_13: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6565:2: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6566:17: warning: Added loop label VITIS_LOOP_122_14:   [xilinx-label-all-loops]
+                for(int kx2 = 0; kx2 < 3; kx2++)
+                ^~~
+                VITIS_LOOP_122_14: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6566:17: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6584:5: warning: Added loop label VITIS_LOOP_140_1:   [xilinx-label-all-loops]
+    for(int ky = 0; ky < K; ky++){
+    ^~~
+    VITIS_LOOP_140_1: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6584:5: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6586:2: warning: Added loop label VITIS_LOOP_142_2:   [xilinx-label-all-loops]
+ for(int kx = 0; kx < K; kx++){
+ ^~~
+ VITIS_LOOP_142_2: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6586:2: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6588:2: warning: Added loop label VITIS_LOOP_144_3:   [xilinx-label-all-loops]
+ for(int r = 0; r < rows; r++){
+ ^~~
+ VITIS_LOOP_144_3: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6588:2: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6590:2: warning: Added loop label VITIS_LOOP_146_4:   [xilinx-label-all-loops]
+ for(int c = 0; c < cols; c++){
+ ^~~
+ VITIS_LOOP_146_4: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6590:2: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6594:2: warning: Added loop label VITIS_LOOP_150_5:   [xilinx-label-all-loops]
+ for(int m = 0; m < 16; m++){
+ ^~~
+ VITIS_LOOP_150_5: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6594:2: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6596:25: warning: Added loop label VITIS_LOOP_152_6:   [xilinx-label-all-loops]
+                        for(int n = 0; n < 4; n++)
+                        ^~~
+                        VITIS_LOOP_152_6: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6596:25: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6656:5: warning: Added loop label VITIS_LOOP_208_1:   [xilinx-label-all-loops]
+    for(int r0 = 0; r0 < H; r0 += 26){
+    ^~~
+    VITIS_LOOP_208_1: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6656:5: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6658:2: warning: Added loop label VITIS_LOOP_210_2:   [xilinx-label-all-loops]
+ for(int c0 = 0; c0 < W; c0 += 26){
+ ^~~
+ VITIS_LOOP_210_2: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6658:2: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6661:5: warning: Added loop label VITIS_LOOP_213_3:   [xilinx-label-all-loops]
+    for(int m0 = 0; m0 < M; m0 += 16){
+    ^~~
+    VITIS_LOOP_213_3: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6661:5: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6669:9: warning: Added loop label VITIS_LOOP_221_4:   [xilinx-label-all-loops]
+        for(int m = 0; m < m_valid; m++){
+        ^~~
+        VITIS_LOOP_221_4: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6669:9: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6674:9: warning: Added loop label VITIS_LOOP_226_5:   [xilinx-label-all-loops]
+        for(int r = 0; r < 26; r++)
+        ^~~
+        VITIS_LOOP_226_5: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6674:9: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6675:13: warning: Added loop label VITIS_LOOP_227_6:   [xilinx-label-all-loops]
+            for(int c = 0; c < 26; c++){
+            ^~~
+            VITIS_LOOP_227_6: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6675:13: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6677:2: warning: Added loop label VITIS_LOOP_229_7:   [xilinx-label-all-loops]
+ for(int m = 0; m < 16; m++)
+ ^~~
+ VITIS_LOOP_229_7: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6677:2: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6685:9: warning: Added loop label VITIS_LOOP_237_8:   [xilinx-label-all-loops]
+        for(int i = 0; i <= nb; i++){
+        ^~~
+        VITIS_LOOP_237_8: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6685:9: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6708:13: warning: Added loop label VITIS_LOOP_260_9:   [xilinx-label-all-loops]
+            for(int m = 0; m < 16; m++)
+            ^~~
+            VITIS_LOOP_260_9: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6708:13: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6709:17: warning: Added loop label VITIS_LOOP_261_10:   [xilinx-label-all-loops]
+                for(int r = 0; r < rows; r++){
+                ^~~
+                VITIS_LOOP_261_10: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6709:17: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6711:2: warning: Added loop label VITIS_LOOP_263_11:   [xilinx-label-all-loops]
+ for(int c = 0; c < cols; c++){
+ ^~~
+ VITIS_LOOP_263_11: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6711:2: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6721:13: warning: Added loop label VITIS_LOOP_273_12:   [xilinx-label-all-loops]
+            for(int m = 0; m < 16; m++)
+            ^~~
+            VITIS_LOOP_273_12: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6721:13: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6722:17: warning: Added loop label VITIS_LOOP_274_13:   [xilinx-label-all-loops]
+                for(int r = 0; r < rows / 2; r++){
+                ^~~
+                VITIS_LOOP_274_13: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6722:17: note: FIX-IT applied suggested code changes
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6724:2: warning: Added loop label VITIS_LOOP_276_14:   [xilinx-label-all-loops]
+ for(int c = 0; c < cols / 2; c++){
+ ^~~
+ VITIS_LOOP_276_14: 
+C:\Users\krish\FPGA\conv_layer\conv_layer\hls\.autopilot\db\conv_layer.pp.0.cpp:6724:2: note: FIX-IT applied suggested code changes

@@ -1,0 +1,55 @@
+<profile>
+
+<section name = "Vitis HLS Report for 'conv_layer'" level="0">
+<item name = "Date">Tue Nov 17 23:17:54 2026
+</item>
+<item name = "Version">2025.1 (Build 6135595 on May 21 2025)</item>
+<item name = "Project">conv_layer</item>
+<item name = "Solution">hls (Vivado IP Flow Target)</item>
+<item name = "Product family">zynq</item>
+<item name = "Target device">xc7z020-clg400-1</item>
+</section>
+
+<section name = "Performance Estimates" level="0">
+<item name = "Timing">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="4">Clock, Target, Estimated, Uncertainty</keys>
+<column name="ap_clk">8.00 ns, 8.560 ns, 2.16 ns</column>
+</table>
+</item>
+</section>
+</item>
+<item name = "Latency">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="8">, min, max, min, max, min, max, Type</keys>
+<column name="">13, 25929173092, 0.111 us, 221.954 sec, 14, 25929173093, no</column>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="0">
+<keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
+<column name="grp_conv_layer_Pipeline_VITIS_LOOP_221_4_fu_893">conv_layer_Pipeline_VITIS_LOOP_221_4, 12, 19, 96.000 ns, 0.152 us, 10, 17, loop auto-rewind stp (delay=0 clock cycles(s))</column>
+<column name="grp_conv_layer_Pipeline_VITIS_LOOP_226_5_VITIS_LOOP_227_6_fu_933">conv_layer_Pipeline_VITIS_LOOP_226_5_VITIS_LOOP_227_6, 681, 681, 5.448 us, 5.448 us, 677, 677, loop auto-rewind stp (delay=0 clock cycles(s))</column>
+<column name="grp_conv_layer_Pipeline_VITIS_LOOP_273_12_VITIS_LOOP_274_13_VITIS_LOOP_276_14_fu_1017">conv_layer_Pipeline_VITIS_LOOP_273_12_VITIS_LOOP_274_13_VITIS_LOOP_276_14, 596, 2724, 4.982 us, 22.770 us, 577, 2705, loop auto-rewind stp (delay=0 clock cycles(s))</column>
+<column name="grp_conv_layer_Pipeline_VITIS_LOOP_260_9_VITIS_LOOP_261_10_VITIS_LOOP_263_11_fu_1105">conv_layer_Pipeline_VITIS_LOOP_260_9_VITIS_LOOP_261_10_VITIS_LOOP_263_11, 2722, 10834, 22.834 us, 90.882 us, 2705, 10817, loop auto-rewind stp (delay=0 clock cycles(s))</column>
+<column name="grp_load_tile_fu_1192">load_tile, 1, 5969, 8.000 ns, 47.752 us, 1, 5969, no</column>
+<column name="grp_compute_tile_fu_1424">compute_tile, 1, 6110, 8.560 ns, 52.302 us, 1, 6110, no</column>
+</table>
+</item>
+<item name = "Loop"><table name="" hasTotal="0">
+<keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
+<column name="- VITIS_LOOP_208_1">9, 25929173088, 9 ~ 1620573318, -, -, 1 ~ 16, no</column>
+<column name=" + VITIS_LOOP_210_2">3, 1620573312, 3 ~ 101285832, -, -, 1 ~ 16, no</column>
+<column name="  ++ VITIS_LOOP_213_3">2626, 101285824, 1313 ~ 1582591, -, -, 2 ~ 64, no</column>
+<column name="   +++ VITIS_LOOP_237_8">8, 1571041, 4 ~ 6113, -, -, 2 ~ 257, no</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+</item>
+</section>
+</profile>

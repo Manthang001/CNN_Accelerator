@@ -1,0 +1,7 @@
+Running: xsim.dir/conv_layer/xsimk.exe -simmode gui -testplusarg UVM_VERBOSITY=UVM_NONE -testplusarg UVM_TESTNAME=conv_layer_test_lib -testplusarg UVM_TIMEOUT=20000000000000 -wdb conv_layer.wdb -simrunnum 0 -socket 62148
+Design successfully loaded
+Design Loading Memory Usage: 28020 KB (Peak: 28020 KB)
+Design Loading CPU Usage: 171 ms
+Simulation completed
+Simulation Memory Usage: 840652 KB (Peak: 840652 KB)
+Simulation CPU Usage: 14890 ms

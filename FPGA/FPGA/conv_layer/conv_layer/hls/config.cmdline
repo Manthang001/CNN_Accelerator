@@ -1,0 +1,3 @@
+relativeroot=C:/Users/krish/FPGA/conv_layer
+original_argv=--mode hls --package --config C:\Users\krish\FPGA\conv_layer\hls_config.cfg --work_dir conv_layer 
+

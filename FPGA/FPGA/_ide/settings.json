@@ -1,0 +1,9 @@
+{
+    "clangd.fallbackFlags": [
+        "-ID:\\xilinx\\2025.1\\Vitis\\include",
+        "-ID:\\xilinx\\2025.1\\Vitis\\include\\etc",
+        "-ID:\\xilinx\\2025.1\\Vitis\\include\\ap_sysc",
+        "-ID:\\xilinx\\2025.1\\Vitis\\win64\\tools\\auto_cc\\include",
+        "-ID:\\xilinx\\2025.1\\Vitis\\win64\\tools\\systemc\\include"
+    ]
+}

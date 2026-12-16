@@ -1,0 +1,78 @@
+<pragmas>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<48, true>::ap_int_base(int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<48, true>& operator+=<48, true>(ap_int_base<48, true>&, int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<48, true>& ap_int_base<48, true>::operator+=<48, true>(ap_int_base<48, true> const&)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="checkOverflowBaseC" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<48, true>::ap_int_base(long long)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="checkOverflowBaseC" off="0" region="0" recursive="0"/>
+<pragma file="D:/xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h" line="534" pragmaType="inline" parentfunction="_ZN8ssdm_intILi48ELb1EEC2EDq48_i" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<48, true>& ap_int_base<48, true>::operator+=<32, true>(ap_int_base<32, true> const&)" off="0" region="0" recursive="0"/>
+<pragma file="D:/xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h" line="534" pragmaType="inline" parentfunction="ssdm_int<32, true>::ssdm_int(int)" off="0" region="0" recursive="0"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="37" pragmaType="inline" parentfunction="load_tile" off="1" region="0" recursive="0"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="110" pragmaType="loop_tripcount" parentfunction="load_tile" min="9" max="16" avg="12"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="115" pragmaType="pipeline" parentfunction="load_tile" off="0" ii="1" rewind="0" style=""/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="114" pragmaType="loop_tripcount" parentfunction="load_tile" min="4" max="36" avg="20"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="120" pragmaType="loop_tripcount" parentfunction="load_tile" min="0" max="1" avg="0"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="46" pragmaType="loop_tripcount" parentfunction="load_tile" min="3" max="4" avg="3"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="76" pragmaType="loop_tripcount" parentfunction="load_tile" min="13" max="28" avg="20"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="52" pragmaType="pipeline" parentfunction="load_tile" off="0" ii="1" rewind="0" style=""/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="51" pragmaType="loop_tripcount" parentfunction="load_tile" min="169" max="676" avg="422"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="59" pragmaType="pipeline" parentfunction="load_tile" off="0" ii="1" rewind="0" style=""/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="58" pragmaType="loop_tripcount" parentfunction="load_tile" min="15" max="28" avg="21"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="65" pragmaType="pipeline" parentfunction="load_tile" off="0" ii="1" rewind="0" style=""/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="64" pragmaType="loop_tripcount" parentfunction="load_tile" min="13" max="26" avg="19"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="96" pragmaType="pipeline" parentfunction="load_tile" off="0" ii="1" rewind="0" style=""/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="95" pragmaType="loop_tripcount" parentfunction="load_tile" min="13" max="28" avg="20"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="82" pragmaType="pipeline" parentfunction="load_tile" off="0" ii="1" rewind="0" style=""/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="81" pragmaType="loop_tripcount" parentfunction="load_tile" min="13" max="28" avg="20"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="86" pragmaType="loop_tripcount" parentfunction="load_tile" min="0" max="1" avg="0"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="90" pragmaType="loop_tripcount" parentfunction="load_tile" min="0" max="1" avg="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<48, true>::operator long long() const" off="0" region="0" recursive="0"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="209" pragmaType="loop_tripcount" parentfunction="conv_layer" min="1" max="16" avg="8"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="211" pragmaType="loop_tripcount" parentfunction="conv_layer" min="1" max="16" avg="8"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="214" pragmaType="loop_tripcount" parentfunction="conv_layer" min="2" max="64" avg="33"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="223" pragmaType="pipeline" parentfunction="conv_layer" off="0" ii="1" rewind="0" style=""/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="222" pragmaType="loop_tripcount" parentfunction="conv_layer" min="9" max="16" avg="12"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="238" pragmaType="loop_tripcount" parentfunction="conv_layer" min="2" max="257" avg="129"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="228" pragmaType="pipeline" parentfunction="conv_layer" off="0" ii="1" rewind="0" style=""/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="262" pragmaType="loop_tripcount" parentfunction="conv_layer" min="13" max="26" avg="19"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="275" pragmaType="loop_tripcount" parentfunction="conv_layer" min="6" max="13" avg="9"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="265" pragmaType="pipeline" parentfunction="conv_layer" off="0" ii="1" rewind="0" style=""/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="264" pragmaType="loop_tripcount" parentfunction="conv_layer" min="13" max="26" avg="19"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="278" pragmaType="pipeline" parentfunction="conv_layer" off="0" ii="1" rewind="0" style=""/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="277" pragmaType="loop_tripcount" parentfunction="conv_layer" min="6" max="13" avg="9"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="168" pragmaType="interface" parentfunction="conv_layer" mode="m_axi" port="in" bundle="gmem0" offset="slave" name="" depth="2700" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="169" pragmaType="interface" parentfunction="conv_layer" mode="m_axi" port="weights" bundle="gmem1" offset="slave" name="" depth="864" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="170" pragmaType="interface" parentfunction="conv_layer" mode="m_axi" port="bias" bundle="gmem2" offset="slave" name="" depth="32" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="171" pragmaType="interface" parentfunction="conv_layer" mode="m_axi" port="out" bundle="gmem3" offset="slave" name="" depth="4500" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="172" pragmaType="interface" parentfunction="conv_layer" mode="s_axilite" port="C" bundle="" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="173" pragmaType="interface" parentfunction="conv_layer" mode="s_axilite" port="M" bundle="" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="174" pragmaType="interface" parentfunction="conv_layer" mode="s_axilite" port="H" bundle="" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="175" pragmaType="interface" parentfunction="conv_layer" mode="s_axilite" port="W" bundle="" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="176" pragmaType="interface" parentfunction="conv_layer" mode="s_axilite" port="K" bundle="" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="177" pragmaType="interface" parentfunction="conv_layer" mode="s_axilite" port="pad" bundle="" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="178" pragmaType="interface" parentfunction="conv_layer" mode="s_axilite" port="shift" bundle="" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="179" pragmaType="interface" parentfunction="conv_layer" mode="s_axilite" port="leaky" bundle="" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="180" pragmaType="interface" parentfunction="conv_layer" mode="s_axilite" port="pool" bundle="" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="181" pragmaType="interface" parentfunction="conv_layer" mode="s_axilite" port="" bundle="" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="190" pragmaType="array_partition" parentfunction="conv_layer" dim="1" factor="0" mode="complete" dynamic="0" variable="_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE4in_a"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="191" pragmaType="array_partition" parentfunction="conv_layer" dim="1" factor="0" mode="complete" dynamic="0" variable="_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE4in_b"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="192" pragmaType="array_partition" parentfunction="conv_layer" dim="1" factor="0" mode="complete" dynamic="0" variable="_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="193" pragmaType="array_partition" parentfunction="conv_layer" dim="2" factor="0" mode="complete" dynamic="0" variable="_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_a"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="194" pragmaType="array_partition" parentfunction="conv_layer" dim="1" factor="0" mode="complete" dynamic="0" variable="_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="195" pragmaType="array_partition" parentfunction="conv_layer" dim="2" factor="0" mode="complete" dynamic="0" variable="_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE3w_b"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="196" pragmaType="array_partition" parentfunction="conv_layer" dim="1" factor="0" mode="complete" dynamic="0" variable="_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="197" pragmaType="array_partition" parentfunction="conv_layer" dim="3" factor="2" mode="cyclic" dynamic="0" variable="_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="198" pragmaType="array_partition" parentfunction="conv_layer" dim="1" factor="0" mode="complete" dynamic="0" variable="bias_buf"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="137" pragmaType="inline" parentfunction="compute_tile" off="1" region="0" recursive="0"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="141" pragmaType="loop_tripcount" parentfunction="compute_tile" min="1" max="3" avg="2"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="143" pragmaType="loop_tripcount" parentfunction="compute_tile" min="1" max="3" avg="2"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="145" pragmaType="loop_tripcount" parentfunction="compute_tile" min="13" max="26" avg="19"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="148" pragmaType="pipeline" parentfunction="compute_tile" off="0" ii="1" rewind="0" style=""/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="147" pragmaType="loop_tripcount" parentfunction="compute_tile" min="13" max="26" avg="19"/>
+<pragma file="C:/Users/krish/darknet/hls/conv_layer.cpp" line="149" pragmaType="dependence" parentfunction="compute_tile" class="" direction="NODIR" type="inter" distance="0" variable="acc"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int<48>::ap_int(int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<32, true>::ap_int_base(int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="bool ap_int_base<48, true>::operator><48, true>(ap_int_base<48, true> const&) const" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int<48>::ap_int(long long)" off="0" region="0" recursive="0"/>
+</pragmas>

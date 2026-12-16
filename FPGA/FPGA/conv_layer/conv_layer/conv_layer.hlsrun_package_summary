@@ -1,0 +1,156 @@
+<ENTRY>
+{
+ "thisFile": "C:/Users\\krish\\FPGA\\conv_layer\\conv_layer\\conv_layer.hlsrun_package_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "11/17/26 23:26:45",
+ "timestampMillis": "1794938205841",
+ "buildStep": {
+  "cmdId": "75d209a6-0968-431c-bf88-d86bcdace35b",
+  "name": "vitis-run",
+  "logFile": "C:/Users\\krish\\FPGA\\conv_layer\\conv_layer\\logs\\conv_layer.steps.log",
+  "commandLine": "D:/xilinx/2025.1/Vitis/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --package --config C:\\Users\\krish\\FPGA\\conv_layer\\hls_config.cfg --work_dir conv_layer ",
+  "args": [
+   "--mode",
+   "hls",
+   "--package",
+   "--config",
+   "C:\\Users\\krish\\FPGA\\conv_layer\\hls_config.cfg",
+   "--work_dir",
+   "conv_layer"
+  ],
+  "iniFiles": [],
+  "cwd": "C:\\Users\\krish\\FPGA\\conv_layer"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/17/26 23:26:45",
+ "timestampMillis": "1794938205843",
+ "status": {
+  "cmdId": "75d209a6-0968-431c-bf88-d86bcdace35b",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "11/17/26 23:26:54",
+ "timestampMillis": "1794938214692",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_IP",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "conv_layer",
+     "file": "C:/Users\\krish\\FPGA\\conv_layer\\conv_layer\\conv_layer.zip",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Users\\krish\\darknet\\hls\\conv_layer.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.1"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "11/17/26 23:26:54",
+ "timestampMillis": "1794938214695",
+ "buildStep": {
+  "cmdId": "d741cf01-e1ae-483d-9519-b07acdcf64bf",
+  "name": "",
+  "logFile": "C:/Users\\krish\\FPGA\\conv_layer\\conv_layer\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Users\\krish\\FPGA\\conv_layer"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/17/26 23:26:54",
+ "timestampMillis": "1794938214696",
+ "status": {
+  "cmdId": "d741cf01-e1ae-483d-9519-b07acdcf64bf",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/17/26 23:27:17",
+ "timestampMillis": "1794938237346",
+ "status": {
+  "cmdId": "d741cf01-e1ae-483d-9519-b07acdcf64bf",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/17/26 23:27:17",
+ "timestampMillis": "1794938237518",
+ "status": {
+  "cmdId": "75d209a6-0968-431c-bf88-d86bcdace35b",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/17/26 23:27:17",
+ "timestampMillis": "1794938237519",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/17/26 23:27:17",
+ "timestampMillis": "1794938237520",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

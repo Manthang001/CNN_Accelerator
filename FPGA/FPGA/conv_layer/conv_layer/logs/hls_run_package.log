@@ -1,0 +1,70 @@
+  **** HLS Build v2025.1 6135595
+INFO: [HLS 200-2005] Using work_dir C:/Users/krish/FPGA/conv_layer/conv_layer 
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Users/krish/FPGA/conv_layer/conv_layer/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'C:/Users/krish/FPGA/conv_layer/conv_layer'.
+INFO: [HLS 200-1611] Setting target device to 'xc7z020-clg400-1'
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-2174] Applying component config ini file C:/Users/krish/FPGA/conv_layer/hls_config.cfg
+INFO: [HLS 200-1465] Applying config ini 'syn.file=C:/Users/krish/darknet/hls/conv_layer.cpp' from C:/Users/krish/FPGA/conv_layer/hls_config.cfg(8)
+INFO: [HLS 200-10] Adding design file 'C:/Users/krish/darknet/hls/conv_layer.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=C:/Users/krish/darknet/hls/tb_conv.cpp' from C:/Users/krish/FPGA/conv_layer/hls_config.cfg(9)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/krish/darknet/hls/tb_conv.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.top=conv_layer' from C:/Users/krish/FPGA/conv_layer/hls_config.cfg(7)
+INFO: [HLS 200-1465] Applying config ini 'flow_target=vivado' from C:/Users/krish/FPGA/conv_layer/hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying config ini 'part=xc7z020clg400-1' from C:/Users/krish/FPGA/conv_layer/hls_config.cfg(1)
+INFO: [HLS 200-1465] Applying config ini 'clock=8ns' from C:/Users/krish/FPGA/conv_layer/hls_config.cfg(10)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 8ns.
+INFO: [HLS 200-1465] Applying config ini 'cosim.argv=tiny' from C:/Users/krish/FPGA/conv_layer/hls_config.cfg(13)
+INFO: [HLS 200-1465] Applying config ini 'csim.argv=tiny' from C:/Users/krish/FPGA/conv_layer/hls_config.cfg(12)
+INFO: [HLS 200-1465] Applying config ini 'package.ip.description=YOLOv2 conv layer accelerator, 16x4 MAC, int16' from C:/Users/krish/FPGA/conv_layer/hls_config.cfg(16)
+INFO: [HLS 200-1465] Applying config ini 'package.ip.display_name=YOLOv2 Conv Layer' from C:/Users/krish/FPGA/conv_layer/hls_config.cfg(15)
+INFO: [HLS 200-1465] Applying config ini 'package.ip.version=1.0' from C:/Users/krish/FPGA/conv_layer/hls_config.cfg(14)
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from C:/Users/krish/FPGA/conv_layer/hls_config.cfg(5)
+INFO: [HLS 200-1465] Applying config ini 'sim.O=1' from C:/Users/krish/FPGA/conv_layer/hls_config.cfg(11)
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Users/krish/FPGA/conv_layer/conv_layer/vitis-comp.json
+INFO: [IMPL 213-8] Exporting RTL as a Vivado IP.
+
+****** Vivado v2025.1 (64-bit)
+  **** SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+  **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+  **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+  **** Start of session at: Tue Nov 17 23:26:58 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source run_ippack.tcl -notrace
+INFO: calling package_hls_ip ip_types=vitis sysgen json_file=C:/Users/krish/FPGA/conv_layer/conv_layer/hls/hls_data.json outdir=C:/Users/krish/FPGA/conv_layer/conv_layer/hls/impl/ip srcdir=C:/Users/krish/FPGA/conv_layer/conv_layer/hls ippack_options_dict= ippack_options_dict=
+INFO: Copied 1 ipmisc file(s) to C:/Users/krish/FPGA/conv_layer/conv_layer/hls/impl/ip/misc
+INFO: Copied 48 verilog file(s) to C:/Users/krish/FPGA/conv_layer/conv_layer/hls/impl/ip/hdl/verilog
+INFO: Copied 45 vhdl file(s) to C:/Users/krish/FPGA/conv_layer/conv_layer/hls/impl/ip/hdl/vhdl
+INFO: Copied 10 swdriver file(s) to C:/Users/krish/FPGA/conv_layer/conv_layer/hls/impl/ip/drivers
+WARNING: [Common 17-1496] Vivado tclapp support version doesn't have install/uninstall hooks. Please update support using ::tclapp::update_support command.
+WARNING: [Common 17-1496] Vivado tclapp support version doesn't have install/uninstall hooks. Please update support using ::tclapp::update_support command.
+WARNING: [Common 17-1496] Vivado tclapp support version doesn't have install/uninstall hooks. Please update support using ::tclapp::update_support command.
+WARNING: [Common 17-1496] Vivado tclapp support version doesn't have install/uninstall hooks. Please update support using ::tclapp::update_support command.
+WARNING: [Common 17-1496] Vivado tclapp support version doesn't have install/uninstall hooks. Please update support using ::tclapp::update_support command.
+ipx::create_core: Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 613.691 ; gain = 203.738
+INFO: Import ports from HDL: C:/Users/krish/FPGA/conv_layer/conv_layer/hls/impl/ip/hdl/vhdl/conv_layer.vhd (conv_layer)
+INFO: Add axi4lite interface s_axi_control
+INFO: Add clock interface ap_clk
+INFO: Add reset interface ap_rst_n
+INFO: Add interrupt interface interrupt
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/xilinx/2025.1/Vivado/data/ip'.
+INFO: Add axi4full interface m_axi_gmem0
+INFO: Add axi4full interface m_axi_gmem1
+INFO: Add axi4full interface m_axi_gmem2
+INFO: Add axi4full interface m_axi_gmem3
+INFO: Calling post_process_vitis to specialize IP
+INFO: Calling post_process_sysgen to specialize IP
+Generating sysgen info xml from json file
+INFO: Created IP C:/Users/krish/FPGA/conv_layer/conv_layer/hls/impl/ip/component.xml
+INFO: Created IP archive C:/Users/krish/FPGA/conv_layer/conv_layer/hls/impl/ip/xilinx_com_hls_conv_layer_1_0.zip
+INFO: [Common 17-206] Exiting Vivado at Tue Nov 17 23:27:16 2026...
+INFO: [HLS 200-802] Generated output file conv_layer/conv_layer.zip
+INFO: [HLS 200-112] Total CPU user time: 5 seconds. Total CPU system time: 2 seconds. Total elapsed time: 27.44 seconds; peak allocated memory: 502.941 MB.
+INFO: [vitis-run 60-791] Total elapsed time: 0h 0m 34s

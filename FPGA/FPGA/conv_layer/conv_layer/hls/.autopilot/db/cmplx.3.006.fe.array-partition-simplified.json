@@ -1,0 +1,59 @@
+{
+  "0": {
+    "basicblocks": 70,
+    "calls": "1 2 1 2",
+    "control_depth": 2,
+    "def_use_depth": 17,
+    "file": "conv_layer.cpp",
+    "fileloc": 165,
+    "instructions": 965,
+    "loads": {
+      "G": 96,
+      "T": 1
+    },
+    "memory_accesses": 132,
+    "name": "conv_layer",
+    "stores": {
+      "G": 32,
+      "T": 2
+    },
+    "total_instructions": 4561
+  },
+  "1": {
+    "basicblocks": 282,
+    "calls": "",
+    "control_depth": 4,
+    "def_use_depth": 4,
+    "file": "conv_layer.cpp",
+    "fileloc": 30,
+    "instructions": 1184,
+    "loads": {
+      "L": 3
+    },
+    "memory_accesses": 167,
+    "name": "load_tile",
+    "stores": {
+      "L": 164
+    },
+    "total_instructions": 1184
+  },
+  "2": {
+    "basicblocks": 17,
+    "calls": "",
+    "control_depth": 2,
+    "def_use_depth": 8,
+    "file": "conv_layer.cpp",
+    "fileloc": 132,
+    "instructions": 614,
+    "loads": {
+      "G": 32,
+      "L": 68
+    },
+    "memory_accesses": 69,
+    "name": "compute_tile",
+    "stores": {
+      "G": 32
+    },
+    "total_instructions": 614
+  }
+}

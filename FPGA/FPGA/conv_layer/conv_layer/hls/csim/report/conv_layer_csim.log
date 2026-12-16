@@ -1,0 +1,11 @@
+INFO: [SIM 2] *************** CSIM start ***************
+INFO: [SIM 4] CSIM will launch CLANG as the compiler.
+   Compiling ../../../../../../darknet/hls/conv_layer.cpp in release mode
+   Generating csim.exe
+tiny C=6 M=16 12x12 K=3 pool=1 leaky=1: 0 mismatches of 576 -> PASS
+tiny C=5 M=20 9x9 K=1 pool=0 leaky=0: 0 mismatches of 1620 -> PASS
+tiny C=3 M=5 30x30 K=3 pool=0 leaky=1: 0 mismatches of 4500 -> PASS
+tiny C=3 M=4 30x30 K=3 pool=1 leaky=1: 0 mismatches of 900 -> PASS
+TINY: PASS
+INFO: [SIM 1] CSim done with 0 errors.
+INFO: [SIM 3] *************** CSIM finish ***************

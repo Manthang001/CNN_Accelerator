@@ -1,0 +1,7 @@
+Time resolution is 1 ps
+Test 1 | exp range=3500 rth=0 | got range=3500 rth=0 | PASS
+Test 2 | exp range=1400 rth=1 | got range=1400 rth=1 | PASS
+Test 3 | exp range=0 rth=1 | got range=0 rth=1 | PASS
+disabled: range=0 rth=0 (expect 0 0)
+errors = 0
+$finish called at time : 710 ns : File "C:/Users/krish/Downloads/FPGA_Lab_Exam2/FPGA_Lab_Exam/Q05_drone_rth/tb_drone_rth.v" Line 45

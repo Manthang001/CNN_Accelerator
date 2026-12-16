@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Wed Nov 18 14:29:30 2026
+# Process ID         : 29204
+# Current directory  : C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/design_1_axi_mem_intercon_imp_xbar_1_synth_1
+# Command line       : vivado.exe -log design_1_axi_mem_intercon_imp_xbar_1.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_axi_mem_intercon_imp_xbar_1.tcl
+# Log file           : C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/design_1_axi_mem_intercon_imp_xbar_1_synth_1/design_1_axi_mem_intercon_imp_xbar_1.vds
+# Journal file       : C:/Users/krish/FPGA/vivado/yolo_pynq/yolo_pynq.runs/design_1_axi_mem_intercon_imp_xbar_1_synth_1\vivado.jou
+# Running On         : KRISH
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26300
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-1360P
+# CPU Frequency      : 2611 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 16
+# Host memory        : 16849 MB
+# Swap memory        : 6560 MB
+# Total Virtual      : 23409 MB
+# Available Virtual  : 4228 MB
+#-----------------------------------------------------------
+source design_1_axi_mem_intercon_imp_xbar_1.tcl -notrace

@@ -1,0 +1,702 @@
+  **** HLS Build v2025.1 6135595
+INFO: [HLS 200-2005] Using work_dir C:/Users/krish/FPGA/conv_layer/conv_layer 
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Users/krish/FPGA/conv_layer/conv_layer/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'C:/Users/krish/FPGA/conv_layer/conv_layer'.
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-2174] Applying component config ini file C:/Users/krish/FPGA/conv_layer/hls_config.cfg
+INFO: [HLS 200-1465] Applying config ini 'syn.file=C:/Users/krish/darknet/hls/conv_layer.cpp' from C:/Users/krish/FPGA/conv_layer/hls_config.cfg(8)
+INFO: [HLS 200-10] Adding design file 'C:/Users/krish/darknet/hls/conv_layer.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=C:/Users/krish/darknet/hls/tb_conv.cpp' from C:/Users/krish/FPGA/conv_layer/hls_config.cfg(9)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/krish/darknet/hls/tb_conv.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.top=conv_layer' from C:/Users/krish/FPGA/conv_layer/hls_config.cfg(7)
+INFO: [HLS 200-1465] Applying config ini 'flow_target=vivado' from C:/Users/krish/FPGA/conv_layer/hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying config ini 'part=xc7z020clg400-1' from C:/Users/krish/FPGA/conv_layer/hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xc7z020-clg400-1'
+INFO: [HLS 200-1465] Applying config ini 'clock=10ns' from C:/Users/krish/FPGA/conv_layer/hls_config.cfg(10)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1465] Applying config ini 'csim.argv=0' from C:/Users/krish/FPGA/conv_layer/hls_config.cfg(12)
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from C:/Users/krish/FPGA/conv_layer/hls_config.cfg(5)
+INFO: [HLS 200-1465] Applying config ini 'sim.O=1' from C:/Users/krish/FPGA/conv_layer/hls_config.cfg(11)
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Users/krish/FPGA/conv_layer/conv_layer/vitis-comp.json
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 9 seconds. CPU system time: 6 seconds. Elapsed time: 17.552 seconds; current allocated memory: 426.184 MB.
+INFO: [HLS 200-10] Analyzing design file 'C:/Users/krish/darknet/hls/conv_layer.cpp' ... 
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 4.848 seconds; current allocated memory: 429.680 MB.
+INFO: [HLS 200-777] Using interface defaults for 'Vivado' flow target.
+INFO: [HLS 200-1995] There were 892 instructions in the design after the 'Compile/Link' phase of compilation. See the Design Size Report for more details (C:/Users/krish/FPGA/conv_layer/conv_layer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,413 instructions in the design after the 'Unroll/Inline (step 1)' phase of compilation. See the Design Size Report for more details (C:/Users/krish/FPGA/conv_layer/conv_layer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,064 instructions in the design after the 'Unroll/Inline (step 2)' phase of compilation. See the Design Size Report for more details (C:/Users/krish/FPGA/conv_layer/conv_layer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,092 instructions in the design after the 'Unroll/Inline (step 3)' phase of compilation. See the Design Size Report for more details (C:/Users/krish/FPGA/conv_layer/conv_layer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,091 instructions in the design after the 'Unroll/Inline (step 4)' phase of compilation. See the Design Size Report for more details (C:/Users/krish/FPGA/conv_layer/conv_layer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 8,183 instructions in the design after the 'Array/Struct (step 1)' phase of compilation. See the Design Size Report for more details (C:/Users/krish/FPGA/conv_layer/conv_layer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 2,652 instructions in the design after the 'Array/Struct (step 2)' phase of compilation. See the Design Size Report for more details (C:/Users/krish/FPGA/conv_layer/conv_layer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 2,652 instructions in the design after the 'Array/Struct (step 3)' phase of compilation. See the Design Size Report for more details (C:/Users/krish/FPGA/conv_layer/conv_layer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 2,652 instructions in the design after the 'Array/Struct (step 4)' phase of compilation. See the Design Size Report for more details (C:/Users/krish/FPGA/conv_layer/conv_layer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 2,764 instructions in the design after the 'Array/Struct (step 5)' phase of compilation. See the Design Size Report for more details (C:/Users/krish/FPGA/conv_layer/conv_layer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 2,767 instructions in the design after the 'Performance (step 1)' phase of compilation. See the Design Size Report for more details (C:/Users/krish/FPGA/conv_layer/conv_layer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 2,719 instructions in the design after the 'Performance (step 2)' phase of compilation. See the Design Size Report for more details (C:/Users/krish/FPGA/conv_layer/conv_layer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 2,701 instructions in the design after the 'Performance (step 3)' phase of compilation. See the Design Size Report for more details (C:/Users/krish/FPGA/conv_layer/conv_layer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 2,701 instructions in the design after the 'Performance (step 4)' phase of compilation. See the Design Size Report for more details (C:/Users/krish/FPGA/conv_layer/conv_layer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 2,738 instructions in the design after the 'HW Transforms (step 1)' phase of compilation. See the Design Size Report for more details (C:/Users/krish/FPGA/conv_layer/conv_layer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 2,787 instructions in the design after the 'HW Transforms (step 2)' phase of compilation. See the Design Size Report for more details (C:/Users/krish/FPGA/conv_layer/conv_layer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_75_7' is marked as complete unroll implied by the pipeline pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:75:19)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_152_24' is marked as complete unroll implied by the pipeline pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:152:21)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_154_25' is marked as complete unroll implied by the pipeline pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:154:52)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_75_7' (C:/Users/krish/darknet/hls/conv_layer.cpp:75:19) in function 'conv_layer' completely with a factor of 16 (C:/Users/krish/darknet/hls/conv_layer.cpp:28:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_152_24' (C:/Users/krish/darknet/hls/conv_layer.cpp:152:21) in function 'conv_layer' completely with a factor of 16 (C:/Users/krish/darknet/hls/conv_layer.cpp:28:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_154_25' (C:/Users/krish/darknet/hls/conv_layer.cpp:154:52) in function 'conv_layer' completely with a factor of 4 (C:/Users/krish/darknet/hls/conv_layer.cpp:28:0)
+INFO: [HLS 214-248] Applying array_partition to '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf': Complete partitioning on dimension 1. Cyclic partitioning with factor 2 on dimension 3. (C:/Users/krish/darknet/hls/conv_layer.cpp:46:0)
+INFO: [HLS 214-248] Applying array_partition to '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE5w_buf': Complete partitioning on dimension 1. Complete partitioning on dimension 2. (C:/Users/krish/darknet/hls/conv_layer.cpp:45:0)
+INFO: [HLS 214-248] Applying array_partition to '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE6in_buf': Complete partitioning on dimension 1. (C:/Users/krish/darknet/hls/conv_layer.cpp:44:0)
+INFO: [HLS 214-248] Applying array_partition to 'bias_buf': Complete partitioning on dimension 1. (C:/Users/krish/darknet/hls/conv_layer.cpp:47:13)
+INFO: [HLS 214-376] automatically set the pipeline for Loop< VITIS_LOOP_136_19> at C:/Users/krish/darknet/hls/conv_layer.cpp:136:44 
+INFO: [HLS 214-376] automatically set the pipeline for Loop< VITIS_LOOP_106_13> at C:/Users/krish/darknet/hls/conv_layer.cpp:106:44 
+INFO: [HLS 214-376] automatically set the pipeline for Loop< VITIS_LOOP_102_12> at C:/Users/krish/darknet/hls/conv_layer.cpp:102:44 
+INFO: [HLS 214-115] Multiple burst reads of variable length and bit width 64 in loop 'VITIS_LOOP_67_4'(C:/Users/krish/darknet/hls/conv_layer.cpp:67:26) has been inferred on bundle 'gmem2'. These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings. (C:/Users/krish/darknet/hls/conv_layer.cpp:67:26)
+INFO: [HLS 214-115] Multiple burst reads of variable length and bit width 16 in loop 'VITIS_LOOP_97_11'(C:/Users/krish/darknet/hls/conv_layer.cpp:97:43) has been inferred on bundle 'gmem0'. These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings. (C:/Users/krish/darknet/hls/conv_layer.cpp:97:43)
+INFO: [HLS 214-115] Multiple burst reads of variable length and bit width 16 in loop 'VITIS_LOOP_126_16'(C:/Users/krish/darknet/hls/conv_layer.cpp:126:36) has been inferred on bundle 'gmem1'. These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings. (C:/Users/krish/darknet/hls/conv_layer.cpp:126:36)
+INFO: [HLS 214-115] Multiple burst writes of variable length and bit width 16 in loop 'VITIS_LOOP_169_28'(C:/Users/krish/darknet/hls/conv_layer.cpp:169:21) has been inferred on bundle 'gmem3'. These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings. (C:/Users/krish/darknet/hls/conv_layer.cpp:169:21)
+INFO: [HLS 214-115] Multiple burst writes of variable length and bit width 16 in loop 'VITIS_LOOP_182_31'(C:/Users/krish/darknet/hls/conv_layer.cpp:182:21) has been inferred on bundle 'gmem3'. These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings. (C:/Users/krish/darknet/hls/conv_layer.cpp:182:21)
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 11.089 seconds; current allocated memory: 432.207 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.002 seconds; current allocated memory: 432.207 MB.
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.3 seconds; current allocated memory: 442.613 MB.
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.289 seconds; current allocated memory: 445.684 MB.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (C:/Users/krish/darknet/hls/conv_layer.cpp:14:32) to (C:/Users/krish/darknet/hls/conv_layer.cpp:23:5) in function 'requant'... converting 4 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (C:/Users/krish/darknet/hls/conv_layer.cpp:130:24) to (C:/Users/krish/darknet/hls/conv_layer.cpp:126:36) in function 'conv_layer'... converting 3 basic blocks.
+INFO: [XFORM 203-602] Inlining function 'requant' into 'conv_layer' (C:/Users/krish/darknet/hls/conv_layer.cpp:174) automatically.
+INFO: [XFORM 203-11] Balancing expressions in function 'conv_layer' (C:/Users/krish/darknet/hls/conv_layer.cpp:14:44)...120 expression(s) balanced.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 1.539 seconds; current allocated memory: 477.070 MB.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_72_5'(C:/Users/krish/darknet/hls/conv_layer.cpp:72:26) and 'VITIS_LOOP_73_6'(C:/Users/krish/darknet/hls/conv_layer.cpp:73:30) in function 'conv_layer' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_135_18'(C:/Users/krish/darknet/hls/conv_layer.cpp:135:21) and 'VITIS_LOOP_136_19'(C:/Users/krish/darknet/hls/conv_layer.cpp:136:44) in function 'conv_layer' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_146_22'(C:/Users/krish/darknet/hls/conv_layer.cpp:146:21) and 'VITIS_LOOP_148_23'(C:/Users/krish/darknet/hls/conv_layer.cpp:148:21) in function 'conv_layer' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_144_21'(C:/Users/krish/darknet/hls/conv_layer.cpp:144:21) and 'VITIS_LOOP_146_22'(C:/Users/krish/darknet/hls/conv_layer.cpp:146:21) in function 'conv_layer' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_142_20'(C:/Users/krish/darknet/hls/conv_layer.cpp:142:32) and 'VITIS_LOOP_144_21'(C:/Users/krish/darknet/hls/conv_layer.cpp:144:21) in function 'conv_layer' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_167_27'(C:/Users/krish/darknet/hls/conv_layer.cpp:167:36) and 'VITIS_LOOP_169_28'(C:/Users/krish/darknet/hls/conv_layer.cpp:169:21) in function 'conv_layer' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_166_26'(C:/Users/krish/darknet/hls/conv_layer.cpp:166:32) and 'VITIS_LOOP_167_27'(C:/Users/krish/darknet/hls/conv_layer.cpp:167:36) in function 'conv_layer' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_180_30'(C:/Users/krish/darknet/hls/conv_layer.cpp:180:36) and 'VITIS_LOOP_182_31'(C:/Users/krish/darknet/hls/conv_layer.cpp:182:21) in function 'conv_layer' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_179_29'(C:/Users/krish/darknet/hls/conv_layer.cpp:179:32) and 'VITIS_LOOP_180_30'(C:/Users/krish/darknet/hls/conv_layer.cpp:180:36) in function 'conv_layer' into perfectly nested loops.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_72_5' (C:/Users/krish/darknet/hls/conv_layer.cpp:72:26) in function 'conv_layer'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_135_18' (C:/Users/krish/darknet/hls/conv_layer.cpp:135:21) in function 'conv_layer'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_133_17' (C:/Users/krish/darknet/hls/conv_layer.cpp:133:36) in function 'conv_layer'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_146_22' (C:/Users/krish/darknet/hls/conv_layer.cpp:146:21) in function 'conv_layer'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_144_21' (C:/Users/krish/darknet/hls/conv_layer.cpp:144:21) in function 'conv_layer'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_144_21'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_144_21'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_144_21'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_144_21'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_144_21'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_144_21'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_144_21'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_144_21'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_144_21'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_144_21'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_144_21'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_144_21'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_144_21'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_144_21'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_144_21'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_144_21'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_144_21'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_144_21'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_144_21'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_144_21'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_144_21'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_144_21'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_144_21'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_144_21'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_144_21'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_144_21'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_144_21'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_144_21'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_144_21'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_144_21'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_144_21'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_144_21'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_142_20' (C:/Users/krish/darknet/hls/conv_layer.cpp:142:32) in function 'conv_layer'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_142_20'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_142_20'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_142_20'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_142_20'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_142_20'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_142_20'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_142_20'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_142_20'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_142_20'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_142_20'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_142_20'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_142_20'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_142_20'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_142_20'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_142_20'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_142_20'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_142_20'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_142_20'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_142_20'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_142_20'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_142_20'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_142_20'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_142_20'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_142_20'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_142_20'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_142_20'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_142_20'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_142_20'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_142_20'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_142_20'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_142_20'.
+WARNING: [HLS 200-1946] Dependence pragma (C:/Users/krish/darknet/hls/conv_layer.cpp:151:9) in loop 'VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' may become invalid because the loop was flattened with the outer loop 'VITIS_LOOP_142_20'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_167_27' (C:/Users/krish/darknet/hls/conv_layer.cpp:167:36) in function 'conv_layer'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_166_26' (C:/Users/krish/darknet/hls/conv_layer.cpp:166:32) in function 'conv_layer'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_180_30' (C:/Users/krish/darknet/hls/conv_layer.cpp:180:36) in function 'conv_layer'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_179_29' (C:/Users/krish/darknet/hls/conv_layer.cpp:179:32) in function 'conv_layer'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_15_1'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_15_0'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_14_1'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_14_0'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_13_1'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_13_0'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable 'conv_layer(short const*, short const*, long long const*, short*, int, int, int, .8'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable 'conv_layer(short const*, short const*, long long const*, short*, int, int, int, .9'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_11_1'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_11_0'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_10_1'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_10_0'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_9_1'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_9_0'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_8_1'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_8_0'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_7_1'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_7_0'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_6_1'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_6_0'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_5_1'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_5_0'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_4_1'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_4_0'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_3_1'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_3_0'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_2_1'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_2_0'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_1_1'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_1_0'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_0_1'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_0_0'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_15_1'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_15_0'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_14_1'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_14_0'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_13_1'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_13_0'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable 'conv_layer(short const*, short const*, long long const*, short*, int, int, int, .8'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable 'conv_layer(short const*, short const*, long long const*, short*, int, int, int, .9'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_11_1'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_11_0'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_10_1'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_10_0'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_9_1'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_9_0'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_8_1'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_8_0'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_7_1'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_7_0'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_6_1'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_6_0'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_5_1'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_5_0'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_4_1'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_4_0'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_3_1'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_3_0'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_2_1'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_2_0'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_1_1'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_1_0'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_0_1'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable '_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_0_0'.
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 2 seconds. CPU system time: 0 seconds. Elapsed time: 6.509 seconds; current allocated memory: 586.020 MB.
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'conv_layer' ...
+WARNING: [SYN 201-103] Legalizing function name 'conv_layer_Pipeline_VITIS_LOOP_142_20_VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_' to 'conv_layer_Pipeline_VITIS_LOOP_142_20_VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_s'.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'conv_layer_Pipeline_VITIS_LOOP_67_4' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_67_4'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 3, loop 'VITIS_LOOP_67_4'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.241 seconds; current allocated memory: 590.559 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.059 seconds; current allocated memory: 591.711 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'conv_layer_Pipeline_VITIS_LOOP_72_5_VITIS_LOOP_73_6' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln76) to 3 in order to utilize available DSP registers.
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_72_5_VITIS_LOOP_73_6'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 5, loop 'VITIS_LOOP_72_5_VITIS_LOOP_73_6'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.102 seconds; current allocated memory: 592.582 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.061 seconds; current allocated memory: 592.727 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'conv_layer_Pipeline_VITIS_LOOP_111_14' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_111_14'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'VITIS_LOOP_111_14'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.087 seconds; current allocated memory: 592.949 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.031 seconds; current allocated memory: 592.969 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'conv_layer_Pipeline_VITIS_LOOP_97_11' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_97_11'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 4, loop 'VITIS_LOOP_97_11'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.43 seconds; current allocated memory: 593.129 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.038 seconds; current allocated memory: 593.129 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'conv_layer_Pipeline_VITIS_LOOP_102_12' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_102_12'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 2, loop 'VITIS_LOOP_102_12'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.045 seconds; current allocated memory: 593.438 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.028 seconds; current allocated memory: 593.438 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'conv_layer_Pipeline_VITIS_LOOP_106_13' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_106_13'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 2, loop 'VITIS_LOOP_106_13'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.044 seconds; current allocated memory: 593.688 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.034 seconds; current allocated memory: 593.754 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'conv_layer_Outline_VITIS_LOOP_90_9' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.069 seconds; current allocated memory: 594.375 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.042 seconds; current allocated memory: 594.582 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'conv_layer_Pipeline_VITIS_LOOP_126_16' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_126_16'.
+WARNING: [HLS 200-887] Cannot meet target clock period from 'add' operation 32 bit ('kx', C:/Users/krish/darknet/hls/conv_layer.cpp:130) to 'store' operation 0 bit ('kx_write_ln125', C:/Users/krish/darknet/hls/conv_layer.cpp:125) of variable 'kx', C:/Users/krish/darknet/hls/conv_layer.cpp:130 on local variable 'kx', C:/Users/krish/darknet/hls/conv_layer.cpp:125 (combination delay: 7.39 ns) to honor II or Latency constraint in region 'VITIS_LOOP_126_16'.
+Resolution: For help on HLS 200-887 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-887.html
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 3, loop 'VITIS_LOOP_126_16'
+WARNING: [HLS 200-871] Estimated clock period (7.390 ns) exceeds the target (target clock period: 10.000 ns, clock uncertainty: 2.700 ns, effective delay budget: 7.300 ns).
+Resolution: For help on HLS 200-871 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-871.html
+WARNING: [HLS 200-1016] The critical path in module 'conv_layer_Pipeline_VITIS_LOOP_126_16' consists of the following:
+	'load' operation 32 bit ('kx', C:/Users/krish/darknet/hls/conv_layer.cpp:130) on local variable 'kx', C:/Users/krish/darknet/hls/conv_layer.cpp:125 [88]  (0.000 ns)
+	'add' operation 32 bit ('kx', C:/Users/krish/darknet/hls/conv_layer.cpp:130) [429]  (2.552 ns)
+	'icmp' operation 1 bit ('icmp_ln130', C:/Users/krish/darknet/hls/conv_layer.cpp:130) [430]  (2.552 ns)
+	'select' operation 32 bit ('kx', C:/Users/krish/darknet/hls/conv_layer.cpp:130) [438]  (0.698 ns)
+	'store' operation 0 bit ('kx_write_ln125', C:/Users/krish/darknet/hls/conv_layer.cpp:125) of variable 'kx', C:/Users/krish/darknet/hls/conv_layer.cpp:130 on local variable 'kx', C:/Users/krish/darknet/hls/conv_layer.cpp:125 [440]  (1.588 ns)
+
+Resolution: For help on HLS 200-1016 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1016.html
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.813 seconds; current allocated memory: 599.566 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.104 seconds; current allocated memory: 599.566 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'conv_layer_Pipeline_VITIS_LOOP_133_17_VITIS_LOOP_135_18_VITIS_LOOP_136_19' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_133_17_VITIS_LOOP_135_18_VITIS_LOOP_136_19'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 4, loop 'VITIS_LOOP_133_17_VITIS_LOOP_135_18_VITIS_LOOP_136_19'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.22 seconds; current allocated memory: 601.910 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.082 seconds; current allocated memory: 601.910 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'conv_layer_Outline_VITIS_LOOP_122_15' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.121 seconds; current allocated memory: 601.941 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.046 seconds; current allocated memory: 601.941 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'conv_layer_Pipeline_VITIS_LOOP_142_20_VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_62) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_61) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_60) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_58) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_57) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_56) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_54) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_53) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_52) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_50) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_49) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_48) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_46) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_45) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_44) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_42) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_41) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_40) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_38) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_37) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_36) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_34) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_33) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_32) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_30) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_29) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_28) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_26) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_25) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_24) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_22) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_21) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_20) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_18) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_17) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_16) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_14) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_13) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_12) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_10) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_9) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_8) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_6) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_5) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_4) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_2) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_1) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln156_64) to 3 in order to utilize available DSP registers.
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_142_20_VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23'.
+WARNING: [HLS 200-887] Cannot meet target clock period from 'icmp' operation 1 bit ('icmp_ln146_1', C:/Users/krish/darknet/hls/conv_layer.cpp:146) to 'store' operation 0 bit ('indvar_flatten29_write_ln146', C:/Users/krish/darknet/hls/conv_layer.cpp:146) of variable 'select_ln146_2', C:/Users/krish/darknet/hls/conv_layer.cpp:146 on local variable 'indvar_flatten29' (combination delay: 8.56 ns) to honor II or Latency constraint in region 'VITIS_LOOP_142_20_VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23'.
+Resolution: For help on HLS 200-887 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-887.html
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 12, loop 'VITIS_LOOP_142_20_VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23'
+WARNING: [HLS 200-871] Estimated clock period (8.560 ns) exceeds the target (target clock period: 10.000 ns, clock uncertainty: 2.700 ns, effective delay budget: 7.300 ns).
+Resolution: For help on HLS 200-871 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-871.html
+WARNING: [HLS 200-1016] The critical path in module 'conv_layer_Pipeline_VITIS_LOOP_142_20_VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_s' consists of the following:
+	'load' operation 64 bit ('indvar_flatten29_load', C:/Users/krish/darknet/hls/conv_layer.cpp:146) on local variable 'indvar_flatten29' [130]  (0.000 ns)
+	'icmp' operation 1 bit ('icmp_ln146_1', C:/Users/krish/darknet/hls/conv_layer.cpp:146) [149]  (3.520 ns)
+	'select' operation 1 bit ('select_ln142_2', C:/Users/krish/darknet/hls/conv_layer.cpp:142) [150]  (0.993 ns)
+	'or' operation 1 bit ('or_ln144', C:/Users/krish/darknet/hls/conv_layer.cpp:144) [153]  (0.978 ns)
+	'select' operation 64 bit ('select_ln146_2', C:/Users/krish/darknet/hls/conv_layer.cpp:146) [719]  (1.481 ns)
+	'store' operation 0 bit ('indvar_flatten29_write_ln146', C:/Users/krish/darknet/hls/conv_layer.cpp:146) of variable 'select_ln146_2', C:/Users/krish/darknet/hls/conv_layer.cpp:146 on local variable 'indvar_flatten29' [726]  (1.588 ns)
+
+Resolution: For help on HLS 200-1016 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1016.html
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 2.416 seconds; current allocated memory: 608.324 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.193 seconds; current allocated memory: 608.336 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'conv_layer_Pipeline_VITIS_LOOP_179_29_VITIS_LOOP_180_30_VITIS_LOOP_182_31' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln187) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln185) to 3 in order to utilize available DSP registers.
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_179_29_VITIS_LOOP_180_30_VITIS_LOOP_182_31'.
+WARNING: [HLS 200-887] Cannot meet target clock period from 'icmp' operation 1 bit ('icmp_ln182', C:/Users/krish/darknet/hls/conv_layer.cpp:182) to 'store' operation 0 bit ('c_write_ln182', C:/Users/krish/darknet/hls/conv_layer.cpp:182) of variable 'add_ln182', C:/Users/krish/darknet/hls/conv_layer.cpp:182 on local variable 'c', C:/Users/krish/darknet/hls/conv_layer.cpp:182 (combination delay: 8.35888 ns) to honor II or Latency constraint in region 'VITIS_LOOP_179_29_VITIS_LOOP_180_30_VITIS_LOOP_182_31'.
+Resolution: For help on HLS 200-887 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-887.html
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 20, loop 'VITIS_LOOP_179_29_VITIS_LOOP_180_30_VITIS_LOOP_182_31'
+WARNING: [HLS 200-871] Estimated clock period (8.359 ns) exceeds the target (target clock period: 10.000 ns, clock uncertainty: 2.700 ns, effective delay budget: 7.300 ns).
+Resolution: For help on HLS 200-871 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-871.html
+WARNING: [HLS 200-1016] The critical path in module 'conv_layer_Pipeline_VITIS_LOOP_179_29_VITIS_LOOP_180_30_VITIS_LOOP_182_31' consists of the following:
+	'load' operation 31 bit ('c', C:/Users/krish/darknet/hls/conv_layer.cpp:182) on local variable 'c', C:/Users/krish/darknet/hls/conv_layer.cpp:182 [89]  (0.000 ns)
+	'icmp' operation 1 bit ('icmp_ln182', C:/Users/krish/darknet/hls/conv_layer.cpp:182) [102]  (2.522 ns)
+	'select' operation 1 bit ('select_ln179_4', C:/Users/krish/darknet/hls/conv_layer.cpp:179) [119]  (0.993 ns)
+	'select' operation 31 bit ('select_ln180', C:/Users/krish/darknet/hls/conv_layer.cpp:180) [122]  (0.733 ns)
+	'add' operation 31 bit ('add_ln182', C:/Users/krish/darknet/hls/conv_layer.cpp:182) [444]  (2.522 ns)
+	'store' operation 0 bit ('c_write_ln182', C:/Users/krish/darknet/hls/conv_layer.cpp:182) of variable 'add_ln182', C:/Users/krish/darknet/hls/conv_layer.cpp:182 on local variable 'c', C:/Users/krish/darknet/hls/conv_layer.cpp:182 [459]  (1.588 ns)
+
+Resolution: For help on HLS 200-1016 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1016.html
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.441 seconds; current allocated memory: 610.820 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.11 seconds; current allocated memory: 610.824 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'conv_layer_Pipeline_VITIS_LOOP_166_26_VITIS_LOOP_167_27_VITIS_LOOP_169_28' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln174) to 3 in order to utilize available DSP registers.
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_166_26_VITIS_LOOP_167_27_VITIS_LOOP_169_28'.
+WARNING: [HLS 200-887] Cannot meet target clock period from 'icmp' operation 1 bit ('icmp_ln169', C:/Users/krish/darknet/hls/conv_layer.cpp:169) to 'store' operation 0 bit ('c_2_write_ln169', C:/Users/krish/darknet/hls/conv_layer.cpp:169) of variable 'add_ln169', C:/Users/krish/darknet/hls/conv_layer.cpp:169 on local variable 'c', C:/Users/krish/darknet/hls/conv_layer.cpp:169 (combination delay: 8.38856 ns) to honor II or Latency constraint in region 'VITIS_LOOP_166_26_VITIS_LOOP_167_27_VITIS_LOOP_169_28'.
+Resolution: For help on HLS 200-887 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-887.html
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 19, loop 'VITIS_LOOP_166_26_VITIS_LOOP_167_27_VITIS_LOOP_169_28'
+WARNING: [HLS 200-871] Estimated clock period (8.389 ns) exceeds the target (target clock period: 10.000 ns, clock uncertainty: 2.700 ns, effective delay budget: 7.300 ns).
+Resolution: For help on HLS 200-871 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-871.html
+WARNING: [HLS 200-1016] The critical path in module 'conv_layer_Pipeline_VITIS_LOOP_166_26_VITIS_LOOP_167_27_VITIS_LOOP_169_28' consists of the following:
+	'load' operation 31 bit ('c', C:/Users/krish/darknet/hls/conv_layer.cpp:169) on local variable 'c', C:/Users/krish/darknet/hls/conv_layer.cpp:169 [81]  (0.000 ns)
+	'icmp' operation 1 bit ('icmp_ln169', C:/Users/krish/darknet/hls/conv_layer.cpp:169) [95]  (2.552 ns)
+	'select' operation 1 bit ('select_ln166_4', C:/Users/krish/darknet/hls/conv_layer.cpp:166) [112]  (0.993 ns)
+	'select' operation 31 bit ('select_ln167', C:/Users/krish/darknet/hls/conv_layer.cpp:167) [115]  (0.733 ns)
+	'add' operation 31 bit ('add_ln169', C:/Users/krish/darknet/hls/conv_layer.cpp:169) [275]  (2.522 ns)
+	'store' operation 0 bit ('c_2_write_ln169', C:/Users/krish/darknet/hls/conv_layer.cpp:169) of variable 'add_ln169', C:/Users/krish/darknet/hls/conv_layer.cpp:169 on local variable 'c', C:/Users/krish/darknet/hls/conv_layer.cpp:169 [290]  (1.588 ns)
+
+Resolution: For help on HLS 200-1016 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1016.html
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.537 seconds; current allocated memory: 612.824 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.085 seconds; current allocated memory: 613.188 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'conv_layer' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.27 seconds; current allocated memory: 615.707 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.134 seconds; current allocated memory: 616.879 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'conv_layer_Pipeline_VITIS_LOOP_67_4' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'conv_layer_Pipeline_VITIS_LOOP_67_4' pipeline 'VITIS_LOOP_67_4' pipeline type 'loop pipeline'
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_67_4/m_axi_gmem2_0_ARVALID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_67_4/m_axi_gmem2_0_ARADDR' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_67_4/m_axi_gmem2_0_ARID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_67_4/m_axi_gmem2_0_ARLEN' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_67_4/m_axi_gmem2_0_ARSIZE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_67_4/m_axi_gmem2_0_ARBURST' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_67_4/m_axi_gmem2_0_ARLOCK' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_67_4/m_axi_gmem2_0_ARCACHE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_67_4/m_axi_gmem2_0_ARPROT' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_67_4/m_axi_gmem2_0_ARQOS' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_67_4/m_axi_gmem2_0_ARREGION' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_67_4/m_axi_gmem2_0_ARUSER' to 0.
+INFO: [RTGEN 206-100] Finished creating RTL model for 'conv_layer_Pipeline_VITIS_LOOP_67_4'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 1.47 seconds; current allocated memory: 619.027 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'conv_layer_Pipeline_VITIS_LOOP_72_5_VITIS_LOOP_73_6' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'conv_layer_Pipeline_VITIS_LOOP_72_5_VITIS_LOOP_73_6' pipeline 'VITIS_LOOP_72_5_VITIS_LOOP_73_6' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_5ns_4ns_4ns_9_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'conv_layer_Pipeline_VITIS_LOOP_72_5_VITIS_LOOP_73_6'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.342 seconds; current allocated memory: 624.164 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'conv_layer_Pipeline_VITIS_LOOP_111_14' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'conv_layer_Pipeline_VITIS_LOOP_111_14' pipeline 'VITIS_LOOP_111_14' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'conv_layer_Pipeline_VITIS_LOOP_111_14'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 0.338 seconds; current allocated memory: 627.840 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'conv_layer_Pipeline_VITIS_LOOP_97_11' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'conv_layer_Pipeline_VITIS_LOOP_97_11' pipeline 'VITIS_LOOP_97_11' pipeline type 'loop pipeline'
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_97_11/m_axi_gmem0_0_ARVALID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_97_11/m_axi_gmem0_0_ARADDR' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_97_11/m_axi_gmem0_0_ARID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_97_11/m_axi_gmem0_0_ARLEN' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_97_11/m_axi_gmem0_0_ARSIZE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_97_11/m_axi_gmem0_0_ARBURST' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_97_11/m_axi_gmem0_0_ARLOCK' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_97_11/m_axi_gmem0_0_ARCACHE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_97_11/m_axi_gmem0_0_ARPROT' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_97_11/m_axi_gmem0_0_ARQOS' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_97_11/m_axi_gmem0_0_ARREGION' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_97_11/m_axi_gmem0_0_ARUSER' to 0.
+INFO: [RTGEN 206-100] Finished creating RTL model for 'conv_layer_Pipeline_VITIS_LOOP_97_11'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.314 seconds; current allocated memory: 627.859 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'conv_layer_Pipeline_VITIS_LOOP_102_12' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'conv_layer_Pipeline_VITIS_LOOP_102_12' pipeline 'VITIS_LOOP_102_12' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'conv_layer_Pipeline_VITIS_LOOP_102_12'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.192 seconds; current allocated memory: 628.457 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'conv_layer_Pipeline_VITIS_LOOP_106_13' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'conv_layer_Pipeline_VITIS_LOOP_106_13' pipeline 'VITIS_LOOP_106_13' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'conv_layer_Pipeline_VITIS_LOOP_106_13'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.16 seconds; current allocated memory: 629.039 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'conv_layer_Outline_VITIS_LOOP_90_9' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Generating core module 'mul_31ns_63s_63_5_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'conv_layer_Outline_VITIS_LOOP_90_9'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.209 seconds; current allocated memory: 631.543 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'conv_layer_Pipeline_VITIS_LOOP_126_16' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'conv_layer_Pipeline_VITIS_LOOP_126_16' pipeline 'VITIS_LOOP_126_16' pipeline type 'loop pipeline'
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_126_16/m_axi_gmem1_0_ARVALID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_126_16/m_axi_gmem1_0_ARADDR' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_126_16/m_axi_gmem1_0_ARID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_126_16/m_axi_gmem1_0_ARLEN' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_126_16/m_axi_gmem1_0_ARSIZE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_126_16/m_axi_gmem1_0_ARBURST' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_126_16/m_axi_gmem1_0_ARLOCK' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_126_16/m_axi_gmem1_0_ARCACHE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_126_16/m_axi_gmem1_0_ARPROT' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_126_16/m_axi_gmem1_0_ARQOS' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_126_16/m_axi_gmem1_0_ARREGION' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_layer_Pipeline_VITIS_LOOP_126_16/m_axi_gmem1_0_ARUSER' to 0.
+INFO: [RTGEN 206-100] Finished creating RTL model for 'conv_layer_Pipeline_VITIS_LOOP_126_16'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 1.447 seconds; current allocated memory: 636.570 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'conv_layer_Pipeline_VITIS_LOOP_133_17_VITIS_LOOP_135_18_VITIS_LOOP_136_19' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'conv_layer_Pipeline_VITIS_LOOP_133_17_VITIS_LOOP_135_18_VITIS_LOOP_136_19' pipeline 'VITIS_LOOP_133_17_VITIS_LOOP_135_18_VITIS_LOOP_136_19' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'conv_layer_Pipeline_VITIS_LOOP_133_17_VITIS_LOOP_135_18_VITIS_LOOP_136_19'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 0.924 seconds; current allocated memory: 644.309 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'conv_layer_Outline_VITIS_LOOP_122_15' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Generating core module 'mul_31ns_31ns_62_2_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_62ns_32s_63_5_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'conv_layer_Outline_VITIS_LOOP_122_15'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.755 seconds; current allocated memory: 653.488 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'conv_layer_Pipeline_VITIS_LOOP_142_20_VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'conv_layer_Pipeline_VITIS_LOOP_142_20_VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_s' pipeline 'VITIS_LOOP_142_20_VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_LOOP_148_23' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_16s_16s_32s_33_4_1': 16 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_16s_16s_33s_33_4_1': 16 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_16s_16s_48s_48_4_1': 16 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_9s_4ns_9ns_9_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_16s_16s_32_1_1': 16 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'conv_layer_Pipeline_VITIS_LOOP_142_20_VITIS_LOOP_144_21_VITIS_LOOP_146_22_VITIS_s'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.564 seconds; current allocated memory: 663.586 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'conv_layer_Pipeline_VITIS_LOOP_179_29_VITIS_LOOP_180_30_VITIS_LOOP_182_31' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'conv_layer_Pipeline_VITIS_LOOP_179_29_VITIS_LOOP_180_30_VITIS_LOOP_182_31' pipeline 'VITIS_LOOP_179_29_VITIS_LOOP_180_30_VITIS_LOOP_182_31' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_5ns_4ns_9ns_9_4_1': 2 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_31ns_32ns_63_2_1': 2 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_63s_32ns_63_5_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_33_4_48_1_1': 4 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'conv_layer_Pipeline_VITIS_LOOP_179_29_VITIS_LOOP_180_30_VITIS_LOOP_182_31'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 1.77 seconds; current allocated memory: 678.641 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'conv_layer_Pipeline_VITIS_LOOP_166_26_VITIS_LOOP_167_27_VITIS_LOOP_169_28' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'conv_layer_Pipeline_VITIS_LOOP_166_26_VITIS_LOOP_167_27_VITIS_LOOP_169_28' pipeline 'VITIS_LOOP_166_26_VITIS_LOOP_167_27_VITIS_LOOP_169_28' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_9s_4ns_9ns_9_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_31ns_32ns_63_2_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_31ns_63s_63_5_1': 2 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_33_4_48_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'conv_layer_Pipeline_VITIS_LOOP_166_26_VITIS_LOOP_167_27_VITIS_LOOP_169_28'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 1.18 seconds; current allocated memory: 689.969 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'conv_layer' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+WARNING: [RTGEN 206-101] Design contains AXI ports. Reset is fixed to synchronous and active low.
+INFO: [RTGEN 206-500] Setting interface mode on port 'conv_layer/gmem0' to 'm_axi'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'conv_layer/gmem1' to 'm_axi'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'conv_layer/gmem2' to 'm_axi'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'conv_layer/gmem3' to 'm_axi'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'conv_layer/in_r' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'conv_layer/weights' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'conv_layer/bias' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'conv_layer/out_r' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'conv_layer/C' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'conv_layer/M' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'conv_layer/H' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'conv_layer/W' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'conv_layer/K' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'conv_layer/pad' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'conv_layer/shift' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'conv_layer/leaky' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'conv_layer/pool' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on function 'conv_layer' to 's_axilite & ap_ctrl_hs'.
+INFO: [SYN 201-210] Renamed object name 'conv_layer_short_const_short_const_long_long_const_short_int_int_int_9_RAM_AUTO_1R1W' to 'conv_layer_short_const_short_const_long_long_const_short_int_int_int_9_RAM_AUbkb' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_layer_short_const_short_const_long_long_const_short_int_int_int_8_RAM_AUTO_1R1W' to 'conv_layer_short_const_short_const_long_long_const_short_int_int_int_8_RAM_AUcud' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_layer_short_const_short_const_long_long_const_short_int_int_int_7_RAM_AUTO_1R1W' to 'conv_layer_short_const_short_const_long_long_const_short_int_int_int_7_RAM_AUdEe' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_layer_short_const_short_const_long_long_const_short_int_int_int_6_RAM_AUTO_1R1W' to 'conv_layer_short_const_short_const_long_long_const_short_int_int_int_6_RAM_AUeOg' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_layer_short_const_short_const_long_long_const_short_int_int_int_5_RAM_AUTO_1R1W' to 'conv_layer_short_const_short_const_long_long_const_short_int_int_int_5_RAM_AUfYi' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_layer_short_const_short_const_long_long_const_short_int_int_int_4_RAM_AUTO_1R1W' to 'conv_layer_short_const_short_const_long_long_const_short_int_int_int_4_RAM_AUg8j' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_layer_short_const_short_const_long_long_const_short_int_int_int_3_RAM_AUTO_1R1W' to 'conv_layer_short_const_short_const_long_long_const_short_int_int_int_3_RAM_AUhbi' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_layer_short_const_short_const_long_long_const_short_int_int_int_2_RAM_AUTO_1R1W' to 'conv_layer_short_const_short_const_long_long_const_short_int_int_int_2_RAM_AUibs' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_layer_short_const_short_const_long_long_const_short_int_int_int_1_RAM_AUTO_1R1W' to 'conv_layer_short_const_short_const_long_long_const_short_int_int_int_1_RAM_AUjbC' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_mulmulmulmullayer_short_const_short_const_long_long_const_short_int_int_int_RAM_AUTO_1R1W' to 'conv_mulmulmulmullayer_short_const_short_const_long_long_const_short_int_int_kbM' due to the length limit 80
+INFO: [RTGEN 206-100] Bundling port 'in_r', 'weights', 'bias', 'out_r', 'C', 'M', 'H', 'W', 'K', 'pad', 'shift', 'leaky', 'pool' to AXI-Lite port control.
+INFO: [RTGEN 206-100] Generating core module 'mul_30ns_30ns_60_2_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_31ns_31ns_62_2_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_31ns_63s_63_5_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_31ns_94ns_125_5_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_32ns_32ns_63_2_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_32ns_62ns_94_5_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_32s_32s_32_2_1': 2 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_32s_33s_63_2_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_60ns_32ns_63_5_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'conv_layer'.
+INFO: [RTMG 210-278] Implementing memory 'conv_layer_p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE7acc_buf_0_0_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [RTMG 210-278] Implementing memory 'conv_layer_conv_layer_short_const_short_const_long_long_const_short_int_int_int_7_RAM_AUdEe' using auto RAMs.
+INFO: [RTMG 210-278] Implementing memory 'conv_layer_p_ZZ10conv_layerPKsS0_PKxPsiiiiiiiiiE5w_buf_0_0_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 1.25 seconds; current allocated memory: 708.438 MB.
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 2.121 seconds; current allocated memory: 726.812 MB.
+INFO: [HLS 200-1603] Design has inferred MAXI bursts and missed bursts, see Vitis HLS GUI synthesis summary report for detailed information.
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 2.296 seconds; current allocated memory: 747.590 MB.
+INFO: [VHDL 208-304] Generating VHDL RTL for conv_layer.
+INFO: [VLOG 209-307] Generating Verilog RTL for conv_layer.
+INFO: [HLS 200-790] **** Loop Constraint Status: All loop constraints were satisfied.
+INFO: [HLS 200-789] **** Estimated Fmax: 116.82 MHz
+INFO: [HLS 200-112] Total CPU user time: 23 seconds. Total CPU system time: 13 seconds. Total elapsed time: 72.573 seconds; peak allocated memory: 747.629 MB.
+INFO: [v++ 60-791] Total elapsed time: 0h 1m 17s

@@ -1,0 +1,265 @@
+
+
+================================================================
+== Vitis HLS Report for 'load_tile_Outline_VITIS_LOOP_109_10'
+================================================================
+* Date:           Tue Nov 17 23:17:40 2026
+
+* Version:        2025.1 (Build 6135595 on May 21 2025)
+* Project:        conv_layer
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+---------+----------+------------+
+    |  Clock |  Target | Estimated| Uncertainty|
+    +--------+---------+----------+------------+
+    |ap_clk  |  8.00 ns|  7.390 ns|     2.16 ns|
+    +--------+---------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+------+---------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval  | Pipeline|
+    |   min   |   max   |    min   |    max   | min |  max |   Type  |
+    +---------+---------+----------+----------+-----+------+---------+
+    |      217|     1057|  1.736 us|  8.456 us|  217|  1057|       no|
+    +---------+---------+----------+----------+-----+------+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +---------------------+---------+---------+----------+-----------+-----------+--------+----------+
+        |                     |  Latency (cycles) | Iteration|  Initiation Interval  |  Trip  |          |
+        |      Loop Name      |   min   |   max   |  Latency |  achieved |   target  |  Count | Pipelined|
+        +---------------------+---------+---------+----------+-----------+-----------+--------+----------+
+        |- VITIS_LOOP_109_10  |      216|     1056|   24 ~ 66|          -|          -|  9 ~ 16|        no|
+        +---------------------+---------+---------+----------+-----------+-----------+--------+----------+
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 0
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 0
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 14
+* Pipeline : 0
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 3 
+3 --> 4 
+4 --> 5 
+5 --> 6 
+6 --> 7 
+7 --> 8 
+8 --> 9 
+9 --> 10 
+10 --> 11 
+11 --> 12 
+12 --> 13 
+13 --> 14 
+14 --> 2 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 1.58>
+ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%m = alloca i32 1" [C:/Users/krish/darknet/hls/conv_layer.cpp:109]   --->   Operation 15 'alloca' 'm' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%woff = alloca i32 1" [C:/Users/krish/darknet/hls/conv_layer.cpp:108]   --->   Operation 16 'alloca' 'woff' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%K_read = read i32 @_ssdm_op_Read.ap_auto.i32, i32 %K"   --->   Operation 17 'read' 'K_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%zext_ln109_read = read i31 @_ssdm_op_Read.ap_auto.i31, i31 %zext_ln109"   --->   Operation 18 'read' 'zext_ln109_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 19 [1/1] (0.00ns)   --->   "%weights_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %weights"   --->   Operation 19 'read' 'weights_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 20 [1/1] (0.00ns)   --->   "%wlen_read = read i32 @_ssdm_op_Read.ap_auto.i32, i32 %wlen"   --->   Operation 20 'read' 'wlen_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 21 [1/1] (0.00ns)   --->   "%mul_ln107_read = read i35 @_ssdm_op_Read.ap_auto.i35, i35 %mul_ln107"   --->   Operation 21 'read' 'mul_ln107_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 22 [1/1] (0.00ns)   --->   "%sext_ln45_2_read = read i32 @_ssdm_op_Read.ap_auto.i32, i32 %sext_ln45_2"   --->   Operation 22 'read' 'sext_ln45_2_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 23 [1/1] (0.00ns)   --->   "%wrow_cast_read = read i32 @_ssdm_op_Read.ap_auto.i32, i32 %wrow_cast"   --->   Operation 23 'read' 'wrow_cast_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 24 [1/1] (0.00ns)   --->   "%m_valid_read = read i32 @_ssdm_op_Read.ap_auto.i32, i32 %m_valid"   --->   Operation 24 'read' 'm_valid_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 25 [1/1] (0.00ns)   --->   "%sext_ln109_read = read i32 @_ssdm_op_Read.ap_auto.i32, i32 %sext_ln109"   --->   Operation 25 'read' 'sext_ln109_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 26 [1/1] (0.00ns)   --->   "%zext_ln109_cast = zext i31 %zext_ln109_read"   --->   Operation 26 'zext' 'zext_ln109_cast' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 27 [1/1] (0.00ns)   --->   "%wrow_cast_cast = sext i32 %wrow_cast_read"   --->   Operation 27 'sext' 'wrow_cast_cast' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 28 [1/1] (0.00ns)   --->   "%sext_ln109_cast = sext i32 %sext_ln109_read"   --->   Operation 28 'sext' 'sext_ln109_cast' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 29 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i16 %gmem1, void @empty_32, i32 0, i32 0, void @empty_33, i32 0, i32 864, void @empty_18, void @empty_35, void @empty_33, i32 16, i32 16, i32 16, i32 16, void @empty_33, void @empty_33, i32 4294967295, i32 0, i32 0"   --->   Operation 29 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 30 [1/1] (1.58ns)   --->   "%store_ln108 = store i37 %sext_ln109_cast, i37 %woff" [C:/Users/krish/darknet/hls/conv_layer.cpp:108]   --->   Operation 30 'store' 'store_ln108' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 31 [1/1] (1.58ns)   --->   "%store_ln109 = store i5 0, i5 %m" [C:/Users/krish/darknet/hls/conv_layer.cpp:109]   --->   Operation 31 'store' 'store_ln109' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 32 [1/1] (0.00ns)   --->   "%br_ln0 = br void %VITIS_LOOP_113_11"   --->   Operation 32 'br' 'br_ln0' <Predicate = true> <Delay = 0.00>
+
+State 2 <SV = 1> <Delay = 4.34>
+ST_2 : Operation 33 [1/1] (0.00ns)   --->   "%m_1 = load i5 %m" [C:/Users/krish/darknet/hls/conv_layer.cpp:109]   --->   Operation 33 'load' 'm_1' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 34 [1/1] (0.00ns)   --->   "%zext_ln109_1 = zext i5 %m_1" [C:/Users/krish/darknet/hls/conv_layer.cpp:109]   --->   Operation 34 'zext' 'zext_ln109_1' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 35 [1/1] (2.55ns)   --->   "%icmp_ln109 = icmp_slt  i32 %zext_ln109_1, i32 %m_valid_read" [C:/Users/krish/darknet/hls/conv_layer.cpp:109]   --->   Operation 35 'icmp' 'icmp_ln109' <Predicate = true> <Delay = 2.55> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.55> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 36 [1/1] (1.78ns)   --->   "%add_ln109 = add i5 %m_1, i5 1" [C:/Users/krish/darknet/hls/conv_layer.cpp:109]   --->   Operation 36 'add' 'add_ln109' <Predicate = true> <Delay = 1.78> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.78> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 37 [1/1] (0.00ns)   --->   "%br_ln109 = br i1 %icmp_ln109, void %return.loopexit.exitStub, void %VITIS_LOOP_113_11.split" [C:/Users/krish/darknet/hls/conv_layer.cpp:109]   --->   Operation 37 'br' 'br_ln109' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 38 [1/1] (0.00ns)   --->   "%woff_load = load i37 %woff" [C:/Users/krish/darknet/hls/conv_layer.cpp:125]   --->   Operation 38 'load' 'woff_load' <Predicate = (icmp_ln109)> <Delay = 0.00>
+ST_2 : Operation 39 [1/1] (0.00ns)   --->   "%trunc_ln109 = trunc i5 %m_1" [C:/Users/krish/darknet/hls/conv_layer.cpp:109]   --->   Operation 39 'trunc' 'trunc_ln109' <Predicate = (icmp_ln109)> <Delay = 0.00>
+ST_2 : Operation 40 [1/1] (0.00ns)   --->   "%shl_ln1 = bitconcatenate i38 @_ssdm_op_BitConcatenate.i38.i37.i1, i37 %woff_load, i1 0" [C:/Users/krish/darknet/hls/conv_layer.cpp:108]   --->   Operation 40 'bitconcatenate' 'shl_ln1' <Predicate = (icmp_ln109)> <Delay = 0.00>
+ST_2 : Operation 41 [1/1] (0.00ns)   --->   "%sext_ln108 = sext i38 %shl_ln1" [C:/Users/krish/darknet/hls/conv_layer.cpp:108]   --->   Operation 41 'sext' 'sext_ln108' <Predicate = (icmp_ln109)> <Delay = 0.00>
+ST_2 : Operation 42 [1/1] (3.52ns)   --->   "%add_ln108 = add i64 %sext_ln108, i64 %weights_read" [C:/Users/krish/darknet/hls/conv_layer.cpp:108]   --->   Operation 42 'add' 'add_ln108' <Predicate = (icmp_ln109)> <Delay = 3.52> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 3.52> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 43 [1/1] (0.00ns)   --->   "%trunc_ln5 = partselect i63 @_ssdm_op_PartSelect.i63.i64.i32.i32, i64 %add_ln108, i32 1, i32 63" [C:/Users/krish/darknet/hls/conv_layer.cpp:113]   --->   Operation 43 'partselect' 'trunc_ln5' <Predicate = (icmp_ln109)> <Delay = 0.00>
+ST_2 : Operation 44 [1/1] (2.75ns)   --->   "%add_ln125 = add i37 %wrow_cast_cast, i37 %woff_load" [C:/Users/krish/darknet/hls/conv_layer.cpp:125]   --->   Operation 44 'add' 'add_ln125' <Predicate = (icmp_ln109)> <Delay = 2.75> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.75> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 45 [1/1] (1.58ns)   --->   "%store_ln108 = store i37 %add_ln125, i37 %woff" [C:/Users/krish/darknet/hls/conv_layer.cpp:108]   --->   Operation 45 'store' 'store_ln108' <Predicate = (icmp_ln109)> <Delay = 1.58>
+ST_2 : Operation 46 [1/1] (1.58ns)   --->   "%store_ln109 = store i5 %add_ln109, i5 %m" [C:/Users/krish/darknet/hls/conv_layer.cpp:109]   --->   Operation 46 'store' 'store_ln109' <Predicate = (icmp_ln109)> <Delay = 1.58>
+ST_2 : Operation 47 [1/1] (0.00ns)   --->   "%ret_ln0 = ret"   --->   Operation 47 'ret' 'ret_ln0' <Predicate = (!icmp_ln109)> <Delay = 0.00>
+
+State 3 <SV = 2> <Delay = 5.84>
+ST_3 : Operation 48 [1/1] (0.00ns)   --->   "%sext_ln113 = sext i63 %trunc_ln5" [C:/Users/krish/darknet/hls/conv_layer.cpp:113]   --->   Operation 48 'sext' 'sext_ln113' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 49 [1/1] (0.00ns)   --->   "%gmem1_addr = getelementptr i16 %gmem1, i64 %sext_ln113" [C:/Users/krish/darknet/hls/conv_layer.cpp:113]   --->   Operation 49 'getelementptr' 'gmem1_addr' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 50 [8/8] (5.84ns)   --->   "%empty = readreq i1 @_ssdm_op_ReadReq.m_axi.p1i16, i16 %gmem1_addr, i64 %zext_ln109_cast" [C:/Users/krish/darknet/hls/conv_layer.cpp:113]   --->   Operation 50 'readreq' 'empty' <Predicate = true> <Delay = 5.84> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 6> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+
+State 4 <SV = 3> <Delay = 5.84>
+ST_4 : Operation 51 [7/8] (5.84ns)   --->   "%empty = readreq i1 @_ssdm_op_ReadReq.m_axi.p1i16, i16 %gmem1_addr, i64 %zext_ln109_cast" [C:/Users/krish/darknet/hls/conv_layer.cpp:113]   --->   Operation 51 'readreq' 'empty' <Predicate = true> <Delay = 5.84> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 6> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+
+State 5 <SV = 4> <Delay = 5.84>
+ST_5 : Operation 52 [6/8] (5.84ns)   --->   "%empty = readreq i1 @_ssdm_op_ReadReq.m_axi.p1i16, i16 %gmem1_addr, i64 %zext_ln109_cast" [C:/Users/krish/darknet/hls/conv_layer.cpp:113]   --->   Operation 52 'readreq' 'empty' <Predicate = true> <Delay = 5.84> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 6> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+
+State 6 <SV = 5> <Delay = 5.84>
+ST_6 : Operation 53 [5/8] (5.84ns)   --->   "%empty = readreq i1 @_ssdm_op_ReadReq.m_axi.p1i16, i16 %gmem1_addr, i64 %zext_ln109_cast" [C:/Users/krish/darknet/hls/conv_layer.cpp:113]   --->   Operation 53 'readreq' 'empty' <Predicate = true> <Delay = 5.84> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 6> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+
+State 7 <SV = 6> <Delay = 5.84>
+ST_7 : Operation 54 [4/8] (5.84ns)   --->   "%empty = readreq i1 @_ssdm_op_ReadReq.m_axi.p1i16, i16 %gmem1_addr, i64 %zext_ln109_cast" [C:/Users/krish/darknet/hls/conv_layer.cpp:113]   --->   Operation 54 'readreq' 'empty' <Predicate = true> <Delay = 5.84> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 6> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+
+State 8 <SV = 7> <Delay = 5.84>
+ST_8 : Operation 55 [3/8] (5.84ns)   --->   "%empty = readreq i1 @_ssdm_op_ReadReq.m_axi.p1i16, i16 %gmem1_addr, i64 %zext_ln109_cast" [C:/Users/krish/darknet/hls/conv_layer.cpp:113]   --->   Operation 55 'readreq' 'empty' <Predicate = true> <Delay = 5.84> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 6> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+
+State 9 <SV = 8> <Delay = 5.84>
+ST_9 : Operation 56 [2/8] (5.84ns)   --->   "%empty = readreq i1 @_ssdm_op_ReadReq.m_axi.p1i16, i16 %gmem1_addr, i64 %zext_ln109_cast" [C:/Users/krish/darknet/hls/conv_layer.cpp:113]   --->   Operation 56 'readreq' 'empty' <Predicate = true> <Delay = 5.84> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 6> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+
+State 10 <SV = 9> <Delay = 5.84>
+ST_10 : Operation 57 [1/8] (5.84ns)   --->   "%empty = readreq i1 @_ssdm_op_ReadReq.m_axi.p1i16, i16 %gmem1_addr, i64 %zext_ln109_cast" [C:/Users/krish/darknet/hls/conv_layer.cpp:113]   --->   Operation 57 'readreq' 'empty' <Predicate = true> <Delay = 5.84> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 6> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+
+State 11 <SV = 10> <Delay = 4.14>
+ST_11 : Operation 58 [2/2] (4.14ns)   --->   "%call_ln113 = call void @load_tile_Pipeline_VITIS_LOOP_113_11, i32 %wlen_read, i32 %K_read, i16 %gmem1, i63 %trunc_ln5, i16 %wb_15_3, i16 %wb_15_2, i16 %wb_15_1, i16 %wb_15_0, i16 %wb_14_3, i16 %wb_14_2, i16 %wb_14_1, i16 %wb_14_0, i16 %wb_13_3, i16 %wb_13_2, i16 %wb_13_1, i16 %wb_13_0, i16 %wb_12_3, i16 %wb_12_2, i16 %wb_12_1, i16 %wb_12_0, i16 %wb_11_3, i16 %wb_11_2, i16 %wb_11_1, i16 %wb_11_0, i16 %wb_10_3, i16 %wb_10_2, i16 %wb_10_1, i16 %wb_10_0, i16 %wb_9_3, i16 %wb_9_2, i16 %wb_9_1, i16 %wb_9_0, i16 %wb_8_3, i16 %wb_8_2, i16 %wb_8_1, i16 %wb_8_0, i16 %wb_7_3, i16 %wb_7_2, i16 %wb_7_1, i16 %wb_7_0, i16 %wb_6_3, i16 %wb_6_2, i16 %wb_6_1, i16 %wb_6_0, i16 %wb_5_3, i16 %wb_5_2, i16 %wb_5_1, i16 %wb_5_0, i16 %wb_4_3, i16 %wb_4_2, i16 %wb_4_1, i16 %wb_4_0, i16 %wb_3_3, i16 %wb_3_2, i16 %wb_3_1, i16 %wb_3_0, i16 %wb_2_3, i16 %wb_2_2, i16 %wb_2_1, i16 %wb_2_0, i16 %wb_1_3, i16 %wb_1_2, i16 %wb_1_1, i16 %wb_1_0, i16 %wb_0_3, i16 %wb_0_2, i16 %wb_0_1, i16 %wb_0_0, i4 %trunc_ln109" [C:/Users/krish/darknet/hls/conv_layer.cpp:113]   --->   Operation 58 'call' 'call_ln113' <Predicate = true> <Delay = 4.14> <CoreType = "Generic">   --->   Generic Core
+
+State 12 <SV = 11> <Delay = 0.00>
+ST_12 : Operation 59 [1/2] (0.00ns)   --->   "%call_ln113 = call void @load_tile_Pipeline_VITIS_LOOP_113_11, i32 %wlen_read, i32 %K_read, i16 %gmem1, i63 %trunc_ln5, i16 %wb_15_3, i16 %wb_15_2, i16 %wb_15_1, i16 %wb_15_0, i16 %wb_14_3, i16 %wb_14_2, i16 %wb_14_1, i16 %wb_14_0, i16 %wb_13_3, i16 %wb_13_2, i16 %wb_13_1, i16 %wb_13_0, i16 %wb_12_3, i16 %wb_12_2, i16 %wb_12_1, i16 %wb_12_0, i16 %wb_11_3, i16 %wb_11_2, i16 %wb_11_1, i16 %wb_11_0, i16 %wb_10_3, i16 %wb_10_2, i16 %wb_10_1, i16 %wb_10_0, i16 %wb_9_3, i16 %wb_9_2, i16 %wb_9_1, i16 %wb_9_0, i16 %wb_8_3, i16 %wb_8_2, i16 %wb_8_1, i16 %wb_8_0, i16 %wb_7_3, i16 %wb_7_2, i16 %wb_7_1, i16 %wb_7_0, i16 %wb_6_3, i16 %wb_6_2, i16 %wb_6_1, i16 %wb_6_0, i16 %wb_5_3, i16 %wb_5_2, i16 %wb_5_1, i16 %wb_5_0, i16 %wb_4_3, i16 %wb_4_2, i16 %wb_4_1, i16 %wb_4_0, i16 %wb_3_3, i16 %wb_3_2, i16 %wb_3_1, i16 %wb_3_0, i16 %wb_2_3, i16 %wb_2_2, i16 %wb_2_1, i16 %wb_2_0, i16 %wb_1_3, i16 %wb_1_2, i16 %wb_1_1, i16 %wb_1_0, i16 %wb_0_3, i16 %wb_0_2, i16 %wb_0_1, i16 %wb_0_0, i4 %trunc_ln109" [C:/Users/krish/darknet/hls/conv_layer.cpp:113]   --->   Operation 59 'call' 'call_ln113' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+
+State 13 <SV = 12> <Delay = 1.58>
+ST_13 : Operation 60 [2/2] (1.58ns)   --->   "%call_ln109 = call void @load_tile_Pipeline_VITIS_LOOP_119_12_VITIS_LOOP_121_13_VITIS_LOOP_122_14, i32 %sext_ln45_2_read, i35 %mul_ln107_read, i16 %wb_0_0, i16 %wb_0_1, i16 %wb_0_2, i16 %wb_0_3, i16 %wb_1_0, i16 %wb_1_1, i16 %wb_1_2, i16 %wb_1_3, i16 %wb_2_0, i16 %wb_2_1, i16 %wb_2_2, i16 %wb_2_3, i16 %wb_3_0, i16 %wb_3_1, i16 %wb_3_2, i16 %wb_3_3, i16 %wb_4_0, i16 %wb_4_1, i16 %wb_4_2, i16 %wb_4_3, i16 %wb_5_0, i16 %wb_5_1, i16 %wb_5_2, i16 %wb_5_3, i16 %wb_6_0, i16 %wb_6_1, i16 %wb_6_2, i16 %wb_6_3, i16 %wb_7_0, i16 %wb_7_1, i16 %wb_7_2, i16 %wb_7_3, i16 %wb_8_0, i16 %wb_8_1, i16 %wb_8_2, i16 %wb_8_3, i16 %wb_9_0, i16 %wb_9_1, i16 %wb_9_2, i16 %wb_9_3, i16 %wb_10_0, i16 %wb_10_1, i16 %wb_10_2, i16 %wb_10_3, i16 %wb_11_0, i16 %wb_11_1, i16 %wb_11_2, i16 %wb_11_3, i16 %wb_12_0, i16 %wb_12_1, i16 %wb_12_2, i16 %wb_12_3, i16 %wb_13_0, i16 %wb_13_1, i16 %wb_13_2, i16 %wb_13_3, i16 %wb_14_0, i16 %wb_14_1, i16 %wb_14_2, i16 %wb_14_3, i16 %wb_15_0, i16 %wb_15_1, i16 %wb_15_2, i16 %wb_15_3, i4 %trunc_ln109" [C:/Users/krish/darknet/hls/conv_layer.cpp:109]   --->   Operation 60 'call' 'call_ln109' <Predicate = true> <Delay = 1.58> <CoreType = "Generic">   --->   Generic Core
+
+State 14 <SV = 13> <Delay = 0.00>
+ST_14 : Operation 61 [1/1] (0.00ns)   --->   "%speclooptripcount_ln110 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 9, i64 16, i64 12" [C:/Users/krish/darknet/hls/conv_layer.cpp:110]   --->   Operation 61 'speclooptripcount' 'speclooptripcount_ln110' <Predicate = true> <Delay = 0.00>
+ST_14 : Operation 62 [1/1] (0.00ns)   --->   "%specloopname_ln109 = specloopname void @_ssdm_op_SpecLoopName, void @empty_37" [C:/Users/krish/darknet/hls/conv_layer.cpp:109]   --->   Operation 62 'specloopname' 'specloopname_ln109' <Predicate = true> <Delay = 0.00>
+ST_14 : Operation 63 [1/2] (0.00ns)   --->   "%call_ln109 = call void @load_tile_Pipeline_VITIS_LOOP_119_12_VITIS_LOOP_121_13_VITIS_LOOP_122_14, i32 %sext_ln45_2_read, i35 %mul_ln107_read, i16 %wb_0_0, i16 %wb_0_1, i16 %wb_0_2, i16 %wb_0_3, i16 %wb_1_0, i16 %wb_1_1, i16 %wb_1_2, i16 %wb_1_3, i16 %wb_2_0, i16 %wb_2_1, i16 %wb_2_2, i16 %wb_2_3, i16 %wb_3_0, i16 %wb_3_1, i16 %wb_3_2, i16 %wb_3_3, i16 %wb_4_0, i16 %wb_4_1, i16 %wb_4_2, i16 %wb_4_3, i16 %wb_5_0, i16 %wb_5_1, i16 %wb_5_2, i16 %wb_5_3, i16 %wb_6_0, i16 %wb_6_1, i16 %wb_6_2, i16 %wb_6_3, i16 %wb_7_0, i16 %wb_7_1, i16 %wb_7_2, i16 %wb_7_3, i16 %wb_8_0, i16 %wb_8_1, i16 %wb_8_2, i16 %wb_8_3, i16 %wb_9_0, i16 %wb_9_1, i16 %wb_9_2, i16 %wb_9_3, i16 %wb_10_0, i16 %wb_10_1, i16 %wb_10_2, i16 %wb_10_3, i16 %wb_11_0, i16 %wb_11_1, i16 %wb_11_2, i16 %wb_11_3, i16 %wb_12_0, i16 %wb_12_1, i16 %wb_12_2, i16 %wb_12_3, i16 %wb_13_0, i16 %wb_13_1, i16 %wb_13_2, i16 %wb_13_3, i16 %wb_14_0, i16 %wb_14_1, i16 %wb_14_2, i16 %wb_14_3, i16 %wb_15_0, i16 %wb_15_1, i16 %wb_15_2, i16 %wb_15_3, i4 %trunc_ln109" [C:/Users/krish/darknet/hls/conv_layer.cpp:109]   --->   Operation 63 'call' 'call_ln109' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+ST_14 : Operation 64 [1/1] (0.00ns)   --->   "%br_ln109 = br void %VITIS_LOOP_113_11" [C:/Users/krish/darknet/hls/conv_layer.cpp:109]   --->   Operation 64 'br' 'br_ln109' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Timing violations
+============================================================
+Target clock period: 8.000ns, clock uncertainty: 2.160ns.
+
+ <State 1>: 1.588ns
+The critical path consists of the following:
+	'alloca' operation 37 bit ('woff', C:/Users/krish/darknet/hls/conv_layer.cpp:108) [76]  (0.000 ns)
+	'store' operation 0 bit ('store_ln108', C:/Users/krish/darknet/hls/conv_layer.cpp:108) of variable 'sext_ln109_cast' on local variable 'woff', C:/Users/krish/darknet/hls/conv_layer.cpp:108 [90]  (1.588 ns)
+
+ <State 2>: 4.343ns
+The critical path consists of the following:
+	'load' operation 37 bit ('woff_load', C:/Users/krish/darknet/hls/conv_layer.cpp:125) on local variable 'woff', C:/Users/krish/darknet/hls/conv_layer.cpp:108 [100]  (0.000 ns)
+	'add' operation 37 bit ('add_ln125', C:/Users/krish/darknet/hls/conv_layer.cpp:125) [113]  (2.755 ns)
+	'store' operation 0 bit ('store_ln108', C:/Users/krish/darknet/hls/conv_layer.cpp:108) of variable 'add_ln125', C:/Users/krish/darknet/hls/conv_layer.cpp:125 on local variable 'woff', C:/Users/krish/darknet/hls/conv_layer.cpp:108 [114]  (1.588 ns)
+
+ <State 3>: 5.840ns
+The critical path consists of the following:
+	'getelementptr' operation 16 bit ('gmem1_addr', C:/Users/krish/darknet/hls/conv_layer.cpp:113) [109]  (0.000 ns)
+	bus request operation ('empty', C:/Users/krish/darknet/hls/conv_layer.cpp:113) on port 'gmem1' (C:/Users/krish/darknet/hls/conv_layer.cpp:113) [110]  (5.840 ns)
+
+ <State 4>: 5.840ns
+The critical path consists of the following:
+	bus request operation ('empty', C:/Users/krish/darknet/hls/conv_layer.cpp:113) on port 'gmem1' (C:/Users/krish/darknet/hls/conv_layer.cpp:113) [110]  (5.840 ns)
+
+ <State 5>: 5.840ns
+The critical path consists of the following:
+	bus request operation ('empty', C:/Users/krish/darknet/hls/conv_layer.cpp:113) on port 'gmem1' (C:/Users/krish/darknet/hls/conv_layer.cpp:113) [110]  (5.840 ns)
+
+ <State 6>: 5.840ns
+The critical path consists of the following:
+	bus request operation ('empty', C:/Users/krish/darknet/hls/conv_layer.cpp:113) on port 'gmem1' (C:/Users/krish/darknet/hls/conv_layer.cpp:113) [110]  (5.840 ns)
+
+ <State 7>: 5.840ns
+The critical path consists of the following:
+	bus request operation ('empty', C:/Users/krish/darknet/hls/conv_layer.cpp:113) on port 'gmem1' (C:/Users/krish/darknet/hls/conv_layer.cpp:113) [110]  (5.840 ns)
+
+ <State 8>: 5.840ns
+The critical path consists of the following:
+	bus request operation ('empty', C:/Users/krish/darknet/hls/conv_layer.cpp:113) on port 'gmem1' (C:/Users/krish/darknet/hls/conv_layer.cpp:113) [110]  (5.840 ns)
+
+ <State 9>: 5.840ns
+The critical path consists of the following:
+	bus request operation ('empty', C:/Users/krish/darknet/hls/conv_layer.cpp:113) on port 'gmem1' (C:/Users/krish/darknet/hls/conv_layer.cpp:113) [110]  (5.840 ns)
+
+ <State 10>: 5.840ns
+The critical path consists of the following:
+	bus request operation ('empty', C:/Users/krish/darknet/hls/conv_layer.cpp:113) on port 'gmem1' (C:/Users/krish/darknet/hls/conv_layer.cpp:113) [110]  (5.840 ns)
+
+ <State 11>: 4.140ns
+The critical path consists of the following:
+	'call' operation 0 bit ('call_ln113', C:/Users/krish/darknet/hls/conv_layer.cpp:113) to 'load_tile_Pipeline_VITIS_LOOP_113_11' [111]  (4.140 ns)
+
+ <State 12>: 0.000ns
+The critical path consists of the following:
+
+ <State 13>: 1.588ns
+The critical path consists of the following:
+	'call' operation 0 bit ('call_ln109', C:/Users/krish/darknet/hls/conv_layer.cpp:109) to 'load_tile_Pipeline_VITIS_LOOP_119_12_VITIS_LOOP_121_13_VITIS_LOOP_122_14' [112]  (1.588 ns)
+
+ <State 14>: 0.000ns
+The critical path consists of the following:
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+N/A
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+  - Chain level:
+	State 1
+	State 2
+	State 3
+	State 4
+	State 5
+	State 6
+	State 7
+	State 8
+	State 9
+	State 10
+	State 11
+	State 12
+	State 13
+	State 14
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+N/A

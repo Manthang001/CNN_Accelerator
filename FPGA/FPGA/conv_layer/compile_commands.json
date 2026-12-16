@@ -1,0 +1,27 @@
+[
+  {
+    "directory": "C:\\Users\\krish\\FPGA\\conv_layer",
+    "arguments": [
+      "D:\\xilinx\\2025.1\\Vitis\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=D:\\xilinx\\2025.1\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=D:\\xilinx\\2025.1\\Vitis\\common\\technology\\autopilot",
+      "-fhlstoplevel=conv_layer",
+      "-c",
+      "C:/Users/krish/darknet/hls/conv_layer.cpp"
+    ],
+    "file": "C:/Users/krish/darknet/hls/conv_layer.cpp"
+  },
+  {
+    "directory": "C:\\Users\\krish\\FPGA\\conv_layer",
+    "arguments": [
+      "D:\\xilinx\\2025.1\\Vitis\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=D:\\xilinx\\2025.1\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls-tb",
+      "-hls-sim-headers-dir=D:\\xilinx\\2025.1\\Vitis\\include",
+      "-c",
+      "C:/Users/krish/darknet/hls/tb_conv.cpp"
+    ],
+    "file": "C:/Users/krish/darknet/hls/tb_conv.cpp"
+  }
+]
