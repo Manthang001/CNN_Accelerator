@@ -1,6 +1,0 @@
-INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/krish/FPGA/FPGA_Lab_Exam/Q03_pass_lock/pass_lock.v" into library xil_defaultlib
-INFO: [VRFC 10-311] analyzing module pass_lock
-INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/krish/FPGA/FPGA_Lab_Exam/Q03_pass_lock/tb_pass_lock.v" into library xil_defaultlib
-INFO: [VRFC 10-311] analyzing module tb_pass_lock
-INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/krish/FPGA/lab_exam/q3/q3.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
-INFO: [VRFC 10-311] analyzing module glbl
